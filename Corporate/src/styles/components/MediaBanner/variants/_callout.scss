@@ -1,0 +1,45 @@
+.callout {
+  .callout-rectangle {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: absolute;
+    background-color: $gpn-theme-bright;
+    width: px-to-rem(112);
+    height: px-to-rem(112);
+    top: 0;
+    border-bottom-right-radius: 100%;
+    @include media-breakpoint-up(lg) {
+      width: 182px;
+      height: 182px;
+    }
+
+    .callout-title,
+    .callout-tag {
+      padding-left: gpn-spacing-size('sm', 'xxs');
+      @include media-breakpoint-up(md) {
+        padding-left: gpn-spacing-size('sm', 'xs');
+      }
+    }
+
+    .callout-title {
+      @extend %h-lg;
+    }
+
+    .callout-tag {
+      @extend %p-sm;
+    }
+  }
+}
+
+&.medium-color {
+  .callout-rectangle {
+    background-color: $gpn-theme-medium;
+  }
+}
+
+&.bright-color {
+  .callout-rectangle {
+    background-color: $gpn-theme-bright;
+  }
+}

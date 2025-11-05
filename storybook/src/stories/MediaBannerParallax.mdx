@@ -1,0 +1,87 @@
+import {
+  ArgTypes,
+  Canvas,
+  Title,
+  Meta,
+  Source,
+  Story,
+  Controls,
+} from "@storybook/blocks";
+import * as MediaBannerParallaxStories from "./MediaBannerParallax.stories";
+
+<Meta of={MediaBannerParallaxStories} />
+<Title>ID9 - Media Banner Parallax</Title>
+<div
+class="doc-links"
+>
+  <div>
+    [See Demo](?path=/story/components-mediabannerparallax--default)
+  </div>
+  <div>
+   <p><a href="https://www.figma.com/design/gW1nS52aKSycB2EIEZwV6x/Core-Foundations?node-id=6383-76011" target="_blank" rel="noopener noreferrer" class='mid-link'>Figma</a></p>
+  </div>
+  <div>
+  <p><a href="https://buildguide-edge-r.gpn.saas.dataweavers.io/en-us/banners/media-banners/parallax?path=Banners&path=Media+Banners&path=Parallax" target="_blank" rel="noopener noreferrer">Build Guide</a></p>
+  </div>
+</div>
+
+<div class="document-story">
+<Story of={MediaBannerParallaxStories.Default} />
+</div>
+
+## How to add Media Banner Parallax
+
+-	Add a new page or open any existing page where you want to add media banner parallax
+-	When we click on add a new component on page then one modal is opening **Select a Rendering** - 
+    - Select the **Banner** group.
+    -	Select Media Banner component.
+    - <img src="/documentation/MediaBanner/showgroup.png" /> 
+-	Create a data source in the data folder or we will select existing one also.
+    - You Can refer to this screenshot : 
+    - <img src="/documentation/MediaBanner/datasource.png" />
+-	Click on Brow / Title / Tag / Detail - to update the text
+-	Click on MainImage - to update the Image
+- For Editing some fields like font size of text , background color , image variant of component then you need to follow below steps - 
+    - Click on the component in experience editor then you show a **Bar**. Like this - <img src="/documentation/MediaBannerParallax/bar.png" />
+    - Select **Bucket** icon from bar.
+    - Then modal is open in that we have different sections.
+        - For Background Color ,Image Variant and Component variants we have **Styling** name Section.
+        - For Font Size Change we have **Copy Overrides** name Section.
+        - For Adding some additional functionality we have **Styles** name sections.
+- If we want to change title , tag and detail font size - 
+    - Go to Component Copy Overrides Section.
+    - Select as per your requirement we have some options  xxs, xs, sm, md, lg, xl, xxl.
+    - <img src="/documentation/fontsize.png" />
+- If we want to change background color , ImageVariant , reverse layout (display the content section on the left and the media section on the right or vice versa) and variant of component then follow these steps - 
+    - Go to styling.
+    - Select Background color variant as per your requirement.    
+    - <img src="/documentation/MediaBanner/background.png" />
+    - Select any image variant as per your choice - 
+    - <img src="/documentation/MediaBanner/imagevariant.png" />
+    - Checked reverse-layout option in **Media Banner** which is present in Styles section. Please refer screenshot : <img src="/documentation/MediaBanner/reverse.png" />
+    - Select any variant , We have these 4 variants 
+      - OffsetCenter4by7
+      - OffsetCenter5by5
+      - OffsetCenter6by5
+      - OffsetOuter4by5
+      - OffsetOuter5by5
+    - <img src="/documentation/MediaBanner/defaultvar.png" />       
+- For adding **Parallax** Effect in media banner component - 
+    - Go to Styles section.
+    - Select Parallax option. Refer below screenshot     - <img src="/documentation/MediaBannerParallax/parallax.png" /> 
+- In this component we have option to add **lottie**.For configuration of lottie follow these steps -
+    - Go to datasource folder which you created or select existing one.
+    - In right section , when you scroll little down there is one section **Content Lottie**.
+    - In that section there is one field **Lottie Json Data**. <img src="/documentation/lottie.png" />
+    - Add your lottie json data in that field.  
+    - Note : Lottie we will add from content editor only not from experience editor.
+-	Save and see your page in preview.
+
+## Props
+
+
+<ArgTypes of={MediaBannerParallaxStories} />
+
+## Source code
+
+<Source of={MediaBannerParallaxStories.Default} />

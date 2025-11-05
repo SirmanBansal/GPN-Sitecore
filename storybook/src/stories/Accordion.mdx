@@ -1,0 +1,65 @@
+import {
+  ArgTypes,
+  Canvas,
+  Title,
+  Meta,
+  Source,
+  Story,
+  Controls,
+} from "@storybook/blocks";
+import * as AccordionStories from "./Accordion.stories";
+
+<Meta of={AccordionStories} />
+<Title>ID19 - Accordion</Title>
+<div
+class="doc-links"
+>
+  <div>
+    [See Demo](?path=/story/components-accordion--default)
+  </div>
+  <div>
+   <p><a href="https://www.figma.com/design/gW1nS52aKSycB2EIEZwV6x/Core-Foundations?node-id=4056-18719" target="_blank" rel="noopener noreferrer" class='mid-link'>Figma</a></p>
+  </div>
+  <div>
+  <p><a href="https://buildguide-edge-r.gpn.saas.dataweavers.io/en-us/lists/accordion" target="_blank" rel="noopener noreferrer">Build Guide</a></p>
+  </div>
+</div>
+
+<Story of={AccordionStories.Default} />
+
+## How to add Accordion
+-	Add a new page or open any existing page where you want to add Accordion component.
+-	When we click on add a new component on page then one modal is opening **Select a Rendering** - 
+    - Select the **Accordion** group.
+    - Select Accordion component
+    - <img src="/documentation/Accordion/showgroup.png" />
+-	Create a data source in the data folder or we will select existing one also.
+    - You can refer to this screenshot : 
+    - <img src="/documentation/Accordion/datasource.png" />
+-	Click on Title - to update the Text
+- In Accordion We have two fiels.
+    - Click on TrayHeading / TrayContent - to update the Text
+- For Editing some fields like font size of text and background color of component then you need to follow below steps - 
+    - Click on the component in experience editor then you show a **Bar**. Like this - <img src="/documentation/Accordion/bar.png" />
+    - Select **Bucket** icon from bar.
+    - Then modal is open in that we have different sections.
+        - For Background Color we have **Styling** name Section.
+        - For Font Size Change we have **Form Overrides** name Section.
+- If we want to change **Background Color** then follow these steps - 
+    - Go to styling.
+    - Select Background Color as per your choice.
+    - <img src="/documentation/Accordion/background.png" />
+- If we want to change Title font sizes - 
+    - Go to Component Form Overrides Section.
+    - Select as per your requirement we have some options  xxs, xs, sm, md, lg, xl, xxl.
+    - <img src="/documentation/fontsize.png" />
+-	Save and see your page in preview.
+
+## Props
+
+
+<ArgTypes of={AccordionStories} />
+
+## Source code
+
+<Source of={AccordionStories.Default} />

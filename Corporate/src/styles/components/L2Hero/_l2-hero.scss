@@ -1,0 +1,34 @@
+.l2-hero {
+  .copy-section {
+    @include gpn-spacing([ 'padding-top', 'padding-bottom'], 'xxl');
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: gpn-spacing-size('sm', 'xs');
+
+    .brow {
+      order: -1;
+      @extend %h-brow;
+    }
+
+    .title,
+    .title p {
+      @extend %h-xl;
+    }
+
+    .tag {
+      @extend %p-md;
+    }
+
+    // Ensuring the CTA is fixed in its designated story; the related code will be moved there.
+    > .cta-list {
+      display: flex;
+      margin-top: gpn-spacing-size('sm', 'xs');
+      gap: gpn-spacing-size('sm', 'sm');
+    }
+  }
+
+  @import './L2HeroVariants/variants';
+  @import '../../styles/hero/styles';
+}

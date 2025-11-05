@@ -1,0 +1,69 @@
+import {
+  ArgTypes,
+  Canvas,
+  Title,
+  Meta,
+  Source,
+  Story,
+  Controls,
+} from "@storybook/blocks";
+import * as L4HeroStories from "./L4Hero.stories";
+
+<Meta of={L4HeroStories} />
+<Title>ID13 - L4 Hero</Title>
+<div
+class="doc-links"
+>
+  <div>
+    [See Demo](?path=/story/components-l4-hero--default-l-4-hero)
+  </div>
+  <div>
+   <p><a href="https://www.figma.com/design/gW1nS52aKSycB2EIEZwV6x/Core-Foundations?node-id=6393-76243" target="_blank" rel="noopener noreferrer" class='mid-link'>Figma</a></p>
+  </div>
+  <div>
+  <p><a href="https://buildguide-edge-r.gpn.saas.dataweavers.io/en-us/heroes/l4-hero?path=Heroes" target="_blank" rel="noopener noreferrer">Build Guide</a></p>
+  </div>
+</div>
+
+<Story of={L4HeroStories.DefaultL4Hero} />
+
+## How to add L4 Hero
+
+-	Add a new page or open any existing page where you want to add L4 Hero component.
+-	When we click on add a new component on page then one modal is opening **Select a Rendering** - 
+    - Select the **Hero** group.
+    - Select L4 Hero component
+    - <img src="/documentation/L4Hero/showgroup.png" />
+-	Create a data source in the data folder or we will select existing one also.
+    - You can refer to this screenshot : 
+    - <img src="/documentation/L4Hero/datasource.png" />
+-	Click on Title / Tag - to update the Text
+-	For Re-ordering CTA'S we need to follow these steps - 
+    - Click on any CTA which we need to re order. 
+    - Then one Bar is open named **MOVE CTA ITEM**.
+    - You see two  &#8595; and &#8593; for moving cta up or down. Just select as per your requirement.Please refer this screenshot. <img src="/documentation/L4Hero/movecta.png" />
+- For Editing some fields like font size of text and background color of component then you need to follow below steps - 
+    - Click on the component in experience editor then you show a **Bar**. Like this - <img src="/documentation/L4Hero/bar.png" />
+    - Select **Bucket** icon from bar.
+    - Then modal is open in that we have different sections.
+        - For Background Color we have **Styling** name Section.
+        - For Font Size Change we have **Form Overrides** name Section.
+- If we want to change **Background Color** then follow these steps - 
+    - Go to styling.
+    - Select Background Color as per your choice.
+    - <img src="/documentation/L4Hero/background.png" />
+- If we want to change Title / Tag font sizes - 
+    - Go to Component Form Overrides Section.
+    - Select as per your requirement we have some options  xxs, xs, sm, md, lg, xl, xxl.
+    - <img src="/documentation/fontsize.png" />
+-	Save and see your page in preview.
+
+
+## Props
+
+
+<ArgTypes of={L4HeroStories} />
+
+## Source code
+
+<Source of={L4HeroStories.DefaultL4Hero} />

@@ -1,0 +1,76 @@
+import {
+  ArgTypes,
+  Canvas,
+  Title,
+  Meta,
+  Source,
+  Story,
+  Controls,
+} from "@storybook/blocks";
+import * as ContentCardStories from "./ContentCard.stories";
+
+<Meta of={ContentCardStories} />
+<Title>ID18 - Content Card</Title>
+<div
+class="doc-links"
+>
+  <div>
+    [See Demo](?path=/story/components-content-cards--dynamic-content-cards)
+  </div>
+  <div>
+   <p><a href="https://www.figma.com/design/gW1nS52aKSycB2EIEZwV6x/Core-Foundations?node-id=6393-76248&t=oPN5jgiXTe0jmUcf-0" target="_blank" rel="noopener noreferrer" class='mid-link'>Figma</a></p>
+  </div>
+  <div>
+  <p><a href="https://buildguide-edge-r.gpn.saas.dataweavers.io/en-us/cards/content-cards" target="_blank" rel="noopener noreferrer">Build Guide</a></p>
+  </div>
+</div>
+
+<Story of={ContentCardStories.DynamicContentCards} />
+
+## How to add Content Card
+
+-	Add a new page or open any existing page where you want to add content cards.
+-	When we click on add a new component on page then one modal is opening **Select a Rendering** - 
+    - Select the **Content Cards** group.
+    -	Select Content Cards component.
+    - <img src="/documentation/ContentCard/showgroup.png" /> 
+-	Create a data source in the data folder or we will select existing one also.
+    - You Can refer to this screenshot : 
+    - <img src="/documentation/ContentCard/datasource.png" />
+-	Click on Title / Tag - to update the text
+- Click on Individual card to reorder , delete or add the card.Below are steps - 
+    - There are different signs visible if you click on individual card like + sign which is for Add new card , &#8595; and &#8593; sign for reorder and &#215; sign for delete the card.
+- For Editing some fields like font size of text ,background color and variant of component then you need to follow below steps - 
+    - Click on the component in experience editor then you show a **Bar**. Like this - <img src="/documentation/ContentCard/bar.png" />
+    - Select **Bucket** icon from bar.
+    - Then modal is open in that we have different sections.
+        - For Background Color and variants we have **Styling** name Section.
+        - For Font Size Change we have **Copy Overrides** name Section.
+- If we want to change title and tag font size - 
+    - Go to Component Copy Overrides Section.
+    - Select as per your requirement we have some options  xxs, xs, sm, md, lg, xl, xxl.
+    - <img src="/documentation/fontsize.png" />
+- If we want to change background color and variant of component then follow these steps - 
+    - Go to styling.
+    - Select Background color variant as per your requirement.    
+    - <img src="/documentation/ContentCard/background.png" />
+    - Select any variant , We have these 4 variants 
+      - 2Cardinarow
+      - 3Cardinarow
+      - 4Cardinarow
+      - 5Cardinarow
+      - <img src="/documentation/ContentCard/2cards.png" />
+      - <img src="/documentation/ContentCard/3cards.png" />
+      - <img src="/documentation/ContentCard/4cards.png" />
+      - <img src="/documentation/ContentCard/5cards.png" />
+- If we want to add CTA in our cards then we have option in **Styling** name Section as **TypeCard**.So in dropdown there is one value names as **action**, Just select it.     
+-	Save and see your page in preview.
+
+## Props
+
+
+<ArgTypes of={ContentCardStories} />
+
+## Source code
+
+<Source of={ContentCardStories.DynamicContentCards} />

@@ -1,0 +1,10 @@
+.content-wrapper {
+    display: flex;
+
+    .left-section, .right-section {
+        @include make-col(12);
+        @include media-breakpoint-up(md) {
+            @include make-col(6);
+        }
+    }
+}

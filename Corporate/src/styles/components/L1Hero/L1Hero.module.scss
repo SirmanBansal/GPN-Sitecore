@@ -1,0 +1,32 @@
+.l1hero {
+  .bg-media {
+    z-index: $gpn-theme-zindex-l1-heroes-bg-media;
+  }
+
+  .hero-container {
+    z-index: $gpn-theme-zindex-l1-heroes-content;
+  }
+
+  .copy-section {
+    display: flex;
+    flex-direction: column;
+    gap: gpn-spacing-size('sm', 'xs');
+
+    .brow {
+      order: -1;
+      @extend %h-brow;
+    }
+
+    .tag {
+      @extend %p-lead;
+    }
+  }
+
+  @import './variants/variants';
+}
+
+.editing-mode {
+  .l1hero {
+    padding: 4rem 0rem;
+  }
+}

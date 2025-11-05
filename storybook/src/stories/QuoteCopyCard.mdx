@@ -1,0 +1,71 @@
+import {
+  ArgTypes,
+  Canvas,
+  Title,
+  Meta,
+  Source,
+  Story,
+  Controls,
+} from "@storybook/blocks";
+import * as QuoteCopyCardStories from "./QuoteCopyCard.stories";
+
+<Meta of={QuoteCopyCardStories} />
+<Title>ID31 - Quote Copy Card</Title>
+<div
+class="doc-links"
+>
+  <div>
+    [See Demo](?path=/story/components-quotecopycard--dynamic-quote-copy-card)
+  </div>
+  <div>
+   <p><a href="https://www.figma.com/design/gW1nS52aKSycB2EIEZwV6x/Core-Foundations?node-id=6393-76246" target="_blank" rel="noopener noreferrer" class='mid-link'>Figma</a></p>
+  </div>
+  <div>
+  <p><a href="https://buildguide-edge-r.gpn.saas.dataweavers.io/en-us/testimonials/quote-copy-card" target="_blank" rel="noopener noreferrer">Build Guide</a></p>
+  </div>
+</div>
+
+<Story of={QuoteCopyCardStories.DynamicQuoteCopyCard} />
+
+
+## How to add Quote Copy Card
+-	Add a new page or open any existing page where you want to add Quote Copy Card component.
+-	When we click on add a new component on page then one modal is opening **Select a Rendering** - 
+    - Select the **Testimonials** group.
+    - Select Quote Copy Card component
+    - <img src="/documentation/QuoteCopyCard/showgroup.png" />
+-	Create a data source in the data folder or we will select existing one also.
+    - You can refer to this screenshot : 
+    - <img src="/documentation/QuoteCopyCard/datasource.png" />
+-	Click on Title / Tag / Quote / Quote Author / Quote Author Tag- to update the Text
+-	Click on MainImage - to update the Image
+- For Editing some fields like font size of text and background color of component then you need to follow below steps - 
+    - Click on the component in experience editor then you show a **Bar**. Like this - <img src="/documentation/QuoteCopyCard/bar.png" />
+    - Select **Bucket** icon from bar.
+    - Then modal is open in that we have different sections.
+        - For Background Color we have **Styling** name Section.
+        - For Font Size Change we have **Form Overrides** name Section.
+- If we want to change **Background Color** then follow these steps - 
+    - Go to styling.
+    - Select Background Color as per your choice.
+    - <img src="/documentation/QuoteCopyCard/background.png" />
+- If we want to change Title / Tag font sizes - 
+    - Go to Component Form Overrides Section.
+    - Select as per your requirement we have some options  xxs, xs, sm, md, lg, xl, xxl.
+    - <img src="/documentation/fontsize.png" />
+- In this component we have option to add **lottie**.For configuration of lottie follow these steps -
+    - Go to datasource folder which you created or select existing one.
+    - In right section , when you scroll little down there is one section **Content Lottie**.
+    - In that section there is one field **Lottie Json Data**. <img src="/documentation/lottie.png" />
+    - Add your lottie json data in that field.    
+    - Note : Lottie we will add from content editor only not from experience editor.    
+-	Save and see your page in preview.
+
+## Props
+
+
+<ArgTypes of={QuoteCopyCardStories} />
+
+## Source code
+
+<Source of={QuoteCopyCardStories.DynamicQuoteCopyCard} />

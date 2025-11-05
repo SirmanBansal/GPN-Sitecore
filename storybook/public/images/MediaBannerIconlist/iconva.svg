@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" fill="none" data-inject-url="https://gpn-sc-p-cm.dataweavers.io/-/media/feature/gpn/enterprise-components/iconography/authentication-engine.svg" class="svgicon">
+<title>Authentication Engine</title><g clip-path="url(#clip0_1_5312--inject-45)">
+<mask id="path-2-inside-1_1_5312--inject-45" fill="white">
+<path d="M0 48C0 21.4903 21.4903 0 48 0C74.5097 0 96 21.4903 96 48C96 74.5097 74.5097 96 48 96C21.4903 96 0 74.5097 0 48Z"></path>
+</mask>
+<rect class="svg-icon-background" width="100%" height="100%" x="0" y="0" rx="100%" ry="100%" fill="#2668FF"></rect>
+<path class="svg-icon-activation" d="M42 60C48.6274 60 54 54.6274 54 48C54 41.3726 48.6274 36 42 36C35.3726 36 30 41.3726 30 48C30 54.6274 35.3726 60 42 60Z" fill="#14E8FF"></path>
+<path class="svg-icon-line" d="M43.6343 26.2348V21.0579H35.8689V26.1054C32.1994 26.6503 28.7123 28.0611 25.6962 30.2211L22.3116 26.8302L16.8305 32.3112L20.215 35.7021C18.0868 38.695 16.6925 42.1465 16.1447 45.7778H11.2266V53.5432H16.2612C16.865 56.9886 18.2338 60.2547 20.2668 63.1011L16.7595 66.6085L22.2276 72.0508L23.9101 70.3683L25.7155 68.5563C25.7155 68.5563 31.876 71.9472 35.254 72.5426V77.5772H43.0194V72.6267C46.6428 72.0671 50.0847 70.6664 53.0692 68.5369L56.4536 71.9214L61.9348 66.4403L58.5439 63.0558C60.2191 60.7122 61.4475 58.0797 62.1677 55.2904" stroke="white" stroke-width="3" stroke-miterlimit="10" stroke-linecap="round"></path>
+<path class="svg-icon-line" d="M49.6143 34.9186C50.2842 30.6589 52.4513 26.7777 55.7262 23.9725C59.0011 21.1673 63.169 19.622 67.4811 19.6143C69.8549 19.6134 72.2055 20.0803 74.3988 20.9883C76.592 21.8963 78.5848 23.2276 80.2633 24.9061C81.9418 26.5846 83.2731 28.5774 84.1811 30.7706C85.0891 32.9639 85.5561 35.3145 85.5552 37.6883" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+<path class="svg-icon-line" d="M85.5547 37.6886C85.5556 40.0624 85.0885 42.413 84.1805 44.6062C83.2725 46.7995 81.9413 48.7923 80.2628 50.4708C78.5843 52.1492 76.5915 53.4805 74.3982 54.3885C72.205 55.2965 69.8543 55.7635 67.4806 55.7626C62.777 55.7717 58.2568 53.939 54.8877 50.6568" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+<path class="svg-icon-line" d="M67.6437 41.6553C70.4171 41.6553 72.6653 39.4071 72.6653 36.6337C72.6653 33.8603 70.4171 31.6121 67.6437 31.6121C64.8703 31.6121 62.6221 33.8603 62.6221 36.6337C62.6221 39.4071 64.8703 41.6553 67.6437 41.6553Z" stroke="white" stroke-width="3" stroke-miterlimit="10" stroke-linecap="round"></path>
+<path class="svg-icon-line" d="M77.1679 52.3132C77.1679 49.8074 76.1726 47.4043 74.4008 45.6325C72.6289 43.8606 70.2258 42.8652 67.7201 42.8652V42.8652C65.2138 42.8652 62.8099 43.8604 61.037 45.6321C59.2642 47.4037 58.2673 49.8068 58.2656 52.3132" stroke="white" stroke-width="3" stroke-miterlimit="10" stroke-linecap="round"></path>
+<path class="svg-icon-line" d="M33.3047 46.347L37.7957 52.3264C38.0392 52.6533 38.3504 52.9239 38.708 53.1195C39.0657 53.3152 39.4612 53.4315 39.8678 53.4604C40.2745 53.4892 40.6826 53.43 41.0643 53.2868C41.4459 53.1436 41.7922 52.9198 42.0795 52.6305L55.8761 38.8081" stroke="white" stroke-width="3" stroke-miterlimit="10"></path>
+</g>
+<defs>
+<clipPath id="clip0_1_5312--inject-45">
+<rect class="svg-icon-fill" width="96" height="96" fill="white"></rect>
+</clipPath>
+</defs>
+</svg>

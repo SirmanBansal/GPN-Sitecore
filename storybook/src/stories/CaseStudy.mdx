@@ -1,0 +1,67 @@
+import {
+  ArgTypes,
+  Canvas,
+  Title,
+  Meta,
+  Source,
+  Story,
+  Controls,
+} from "@storybook/blocks";
+import * as CaseStudyStories from "./CaseStudy.stories";
+
+<Meta of={CaseStudyStories} />
+<Title>ID41 - Case Study</Title>
+<div
+class="doc-links"
+>
+  <div>
+    [See Demo](?path=/story/components-casestudy--dynamic-case-study)
+  </div>
+  <div>
+   <p><a href="https://www.figma.com/design/gW1nS52aKSycB2EIEZwV6x/Core-Foundations?node-id=6765-52829&t=1MIhJhwKbRpHZcCb-0" target="_blank" rel="noopener noreferrer" class='mid-link'>Figma</a></p>
+  </div>
+  <div>
+  <p><a href="https://buildguide-edge-r.gpn.saas.dataweavers.io/en-us/Case%20study" target="_blank" rel="noopener noreferrer">Build Guide</a></p>
+  </div>
+</div>
+
+<Story of={CaseStudyStories.DynamicCaseStudy} />
+
+
+## How to add Case Study
+
+-	Add a new page or open any existing page where you want to add case study component
+-	When we click on add a new component on page then one modal is opening **Select a Rendering** - 
+    - Select the **Case Study** group.
+    -	Select Case Study component
+    - <img src="/documentation/CaseStudy/showgroup.png" />
+-	Create a data source in the data folder or we will select existing one also.
+    - You can refer to this screenshot : 
+    - <img src="/documentation/CaseStudy/datasource.png" />
+-	Click on Title / Tag - to update the Text
+-	Click on MainImage / Logo - to update the Image
+- For Editing some fields like font size of text , logo variant , foreground color and background color of component then you need to follow below steps - 
+    - Click on the component in experience editor then you show a **Bar**. Like this - <img src="/documentation/CaseStudy/bar.png" />
+    - Select **Bucket** icon from bar.
+    - Then modal is open in that we have different sections.
+        - For Logo Variant, Foreground Color and Background Color we have **Styling** name Section.
+        - For Font Size Change we have **Copy Overrides** name Section.
+- If we want to change logo variant, foreground color and background color of component then follow these steps - 
+    - Go to styling.
+    -	Select Background Color and Foreground Color Variant as per your choice.
+    - Select Image Variant as per your choice we have two options - square ad rectangle.
+    - <img src="/documentation/CaseStudy/background.png" />
+- If we want to change Title / Tag font sizes - 
+    - Go to Component Copy Overrides Section.
+    - Select as per your requirement we have some options  xxs, xs, sm, md, lg, xl, xxl.
+    - <img src="/documentation/fontsize.png" />
+-	Save and see your page in preview.
+
+## Props
+
+
+<ArgTypes of={CaseStudyStories} />
+
+## Source code
+
+<Source of={CaseStudyStories.DynamicCaseStudy} />

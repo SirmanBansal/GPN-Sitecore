@@ -1,0 +1,71 @@
+import {
+  ArgTypes,
+  Canvas,
+  Title,
+  Meta,
+  Source,
+  Story,
+  Controls,
+} from "@storybook/blocks";
+import * as ContentStatStories from "./ContentStat.stories";
+
+<Meta of={ContentStatStories} />
+<Title>ID22 - Content Stats</Title>
+<div
+class="doc-links"
+>
+  <div>
+    [See Demo](?path=/story/components-content-stats--default)
+  </div>
+  <div>
+   <p><a href="https://www.figma.com/design/gW1nS52aKSycB2EIEZwV6x/Core-Foundations?node-id=4067-20766&t=o7Nmj9TKYzWOc7jh-0" target="_blank" rel="noopener noreferrer" class='mid-link'>Figma</a></p>
+  </div>
+  <div>
+  <p><a href="https://buildguide-edge-r.gpn.saas.dataweavers.io/en-us/Content%20Stats" target="_blank" rel="noopener noreferrer">Build Guide</a></p>
+  </div>
+</div>
+
+<Story of={ContentStatStories.Default} />
+
+## How To Add Content Stat Component
+
+-	Add a new page or open any existing page where you want to add content stat
+-	When we click on add a new component on page then one modal is opening **Select a Rendering** - 
+    - Select the **Content stats** group.
+    -	Select Content Stats component.
+    - <img src="/documentation/ContentStats/showgroup.png" /> 
+-	Create a data source in the data folder or we will select existing one also.
+    - You Can refer to this screenshot : 
+    - <img src="/documentation/ContentStats/datasource.png" />
+-	Click on ListTitle / Title - to update the text
+- Click on Individual Stat to reorder , delete or add the stat.Below are steps - 
+    - There are different signs visible if you click on individual stat like + sign which is for Add new stat , &#8595; and &#8593; sign for reorder and &#215; sign for delete the stat.
+- For Editing some fields like font size of text ,background color and variant of component then you need to follow below steps - 
+    - Click on the component in experience editor then you show a **Bar**. Like this - <img src="/documentation/ContentStats/fontsizeoption.png" />
+    - Select **Bucket** icon from bar.
+    - Then modal is open in that we have different sections.
+        - For Background Color and variants we have **Styling** name Section.
+        - For Font Size Change we have **Copy Overrides** name Section.
+- If we want to change title and tag font size - 
+    - Go to Component Copy Overrides Section.
+    - Select as per your requirement we have some options  xxs, xs, sm, md, lg, xl, xxl.
+    - <img src="/documentation/fontsize.png" />
+- If we want to change background color and variant of component then follow these steps - 
+    - Go to styling.
+    - Select Background color variant - Base or as per your requirement.
+    - <img src="/documentation/backgroundcolor.png" />
+    - Select any variant , We have these 4 variants 
+      - ThreeInARow
+      - FourInARow
+      - FiveInARow
+      - SixInARow
+    - <img src="/documentation/ContentStats/Picture2.png" />
+-	Save and see your page in preview.
+
+## Props
+
+<ArgTypes of={ContentStatStories} />
+
+## Source code
+
+<Source of={ContentStatStories.Default} />

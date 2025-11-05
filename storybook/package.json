@@ -1,0 +1,52 @@
+{
+  "name": "storybook",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build",
+    "chromatic": "npx chromatic --project-token=chpt_1e4b2e126329555 --exit-zero-on-changes"
+  },
+  "dependencies": {
+    "@sitecore-jss/sitecore-jss-nextjs": "^22.4.0",
+    "aos": "^2.3.4",
+    "js-cookie": "^3.0.5",
+    "next": "14.2.23",
+    "react": "^18",
+    "react-dom": "^18",
+    "sass": "^1.85.1"
+  },
+  "devDependencies": {
+    "@chromatic-com/storybook": "^3.2.6",
+    "@storybook/addon-essentials": "^8.6.9",
+    "@storybook/addon-interactions": "^8.6.9",
+    "@storybook/addon-onboarding": "^8.6.9",
+    "@storybook/addon-viewport": "^8.6.12",
+    "@storybook/blocks": "^8.6.9",
+    "@storybook/nextjs": "^8.6.9",
+    "@storybook/react": "^8.6.9",
+    "@storybook/test": "^8.6.9",
+    "@types/aos": "^3.0.7",
+    "@types/node": "^20.17.23",
+    "@types/postcss-import": "^14.0.3",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "autoprefixer": "^10.4.21",
+    "chromatic": "^13.1.2",
+    "css-loader": "^7.1.2",
+    "eslint": "^8",
+    "eslint-config-next": "14.2.23",
+    "eslint-plugin-storybook": "^0.12.0",
+    "postcss": "^8.5.1",
+    "postcss-loader": "^8.1.1",
+    "sass-loader": "^16.0.4",
+    "slick-carousel": "^1.8.1",
+    "storybook": "^8.6.9",
+    "tailwindcss": "^3.4.1",
+    "typescript": "^5"
+  }
+}

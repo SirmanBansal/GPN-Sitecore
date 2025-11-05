@@ -1,0 +1,57 @@
+&.split-page {
+  overflow: hidden;
+  .component-content {
+    .copy-section {
+      @include make-col(12);
+      @include gpn-spacing([ 'padding-top', 'padding-bottom'], 'xxl');
+      display: flex;
+      flex-direction: column;
+      gap: gpn-spacing-size('sm', 'sm');
+      @include media-breakpoint-up(lg) {
+        @include make-col(6);
+        gap: gpn-spacing-size('lg', 'md');
+      }
+
+      .title,
+      .title p {
+        @extend %h-md;
+        @include gpn-spacing('margin-bottom', 'xs');
+      }
+
+      .details {
+        @extend %p-md;
+        p {
+          @include gpn-spacing('margin-bottom', 'xs');
+        }
+      }
+    }
+
+    .ec-form-section {
+      @include make-col(12);
+      @include gpn-spacing([ 'padding-top', 'padding-bottom'], 'xxl');
+      @include media-breakpoint-up(lg) {
+        @include make-col(6);
+        position: relative;
+        @each $theme, $details in $gpn-theme-colour-themes {
+          &.bg-#{$theme} {
+            &::before {
+              content: '';
+              background-color: map-get($details, 'background');
+              position: absolute;
+              height: 100%;
+              left: 100%;
+              width: 50%;
+              top: 0;
+            }
+          }
+        }
+      }
+      .ec-sc-form-wrapper {
+        @include make-col-offset(0);
+        @include media-breakpoint-up(lg) {
+          @include make-col-offset(2);
+        }
+      }
+    }
+  }
+}

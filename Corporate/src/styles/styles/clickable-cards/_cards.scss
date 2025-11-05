@@ -1,0 +1,43 @@
+.ec-clickable-card {
+  position: relative;
+  
+  .ec-card-link-overlay {
+    z-index: $gpn-theme-zindex-clickable-card-base;
+    
+    &::after {
+      position: absolute;
+      inset: 0;
+      content: ' ';
+    }
+  }
+  
+  &:hover {
+    cursor: pointer;
+    .title {
+      color: $gpn-theme-base;
+    }
+  }
+
+  a:not([class*='ec-card-link-overlay']) {
+    z-index: $gpn-theme-zindex-clickable-card-show;
+    position: relative;
+  }
+}
+
+.editing-mode {
+  .ec-clickable-card {
+    position: static;
+    
+    .ec-card-link-overlay {
+      display: none;
+      
+      &::after {
+        display: none;
+      }
+    }
+    
+    a:not([class*='ec-card-link-overlay']) {
+      position: static;
+    }
+  }
+}

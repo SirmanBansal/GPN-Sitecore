@@ -1,0 +1,102 @@
+.promo-card-component {
+  @include gpn-spacing('padding-top', 'lg');
+  @include gpn-spacing('padding-bottom', 'md');
+
+  .promo-card-row {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .promo-card-wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: stretch;
+
+    :has(a) {
+      text-decoration: none;
+      &:hover {
+        cursor: pointer;
+        img {
+          transform: map-get($gpn-theme-promo-card, 'animation-transform');
+          transition: map-get($gpn-theme-promo-card, 'animation-transition');
+        }
+      }
+    }
+    &.two-in-row {
+      @include make-col(12);
+      @include media-breakpoint-up(md) {
+        @include make-col(6);
+      }
+    }
+    &.three-in-row {
+      @include make-col(12);
+      @include media-breakpoint-up(md) {
+        @include make-col(6);
+      }
+      @include media-breakpoint-up(lg) {
+        @include make-col(4);
+      }
+    }
+    &.four-in-row {
+      @include make-col(12);
+      @include media-breakpoint-up(md) {
+        @include make-col(6);
+      }
+      @include media-breakpoint-up(lg) {
+        @include make-col(3);
+      }
+    }
+
+    @include gpn-spacing('margin-bottom', 'md');
+
+    .promo-card {
+      text-decoration: none;
+      color: map-get($gpn-theme-promo-card, 'promo-card-color');
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      position: relative;
+    }
+  }
+
+  .card-inner {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+
+    .media-content {
+      width: 100%;
+      overflow: hidden;
+    }
+  }
+
+  img,
+  video {
+    width: 100%;
+    height: auto;
+    aspect-ratio: map-get($gpn-theme-promo-card, 'media-aspect-ratio');
+  }
+
+  .text-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    @include gpn-spacing('padding', 'sm');
+    flex-grow: 1;
+
+    .title {
+      @include gpn-spacing('margin-bottom', 'xs');
+    }
+
+    .description {
+      @include gpn-spacing('margin-bottom', 'xs');
+      @extend %p-md;
+    }
+
+    .cta {
+      margin-top: auto;
+    }
+  }
+  @import '../../styles/clickable-cards/background';
+}

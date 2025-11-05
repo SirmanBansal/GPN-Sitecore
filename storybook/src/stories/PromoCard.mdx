@@ -1,0 +1,67 @@
+import {
+  ArgTypes,
+  Canvas,
+  Title,
+  Meta,
+  Source,
+  Story,
+  Controls,
+} from "@storybook/blocks";
+import * as PromoCardStories from "./PromoCard.stories";
+
+<Meta of={PromoCardStories} />
+<Title>ID23 - Promo Card</Title>
+<div
+class="doc-links"
+>
+  <div>
+    [See Demo](?path=/story/components-promo-card--two-cards)
+  </div>
+  <div>
+   <p><a href="https://www.figma.com/design/gW1nS52aKSycB2EIEZwV6x/Core-Foundations?node-id=6393-76248" target="_blank" rel="noopener noreferrer" class='mid-link'>Figma</a></p>
+  </div>
+  <div>
+  <p><a href="https://buildguide-edge-r.gpn.saas.dataweavers.io/en-us/cards/promo-cards" target="_blank" rel="noopener noreferrer">Build Guide</a></p>
+  </div>
+</div>
+
+<Story of={PromoCardStories.TwoCards} />
+
+## How to add Promo Card
+-	Add a new page or open any existing page where you want to add promo card component.
+-	When we click on add a new component on page then one modal is opening **Select a Rendering** - 
+    - Select the **Promo Cards** group.
+    - Select Promo Card component
+    - <img src="/documentation/PromoCard/showgroup.png" />
+-	Create a data source in the data folder or we will select existing one also.
+    - You can refer to this screenshot : 
+    - <img src="/documentation/PromoCard/datasource.png" />
+-	Click on Title / Tag - to update the Text
+-	Click on MainImage/EditVideo - to update the Image/Video respectively.
+- For Editing some fields like font sizes of text and background color of component then you need to follow below steps - 
+    - Click on the component in experience editor then you show a **Bar**. Like this - <img src="/documentation/PromoCard/bar.png" />
+    - Select **Bucket** icon from bar.
+    - Then modal is open in that we have different sections.
+        - For Component Variant Change and Background Color we have **Styling** name Section.
+        - For Font Size Change we have **Copy Overrides** name Section.
+- If we want to change **Component Variant and Background Color** then follow these steps - 
+    - Go to styling.
+    - Select Background Color Variant as per your choice.
+    - <img src="/documentation/PromoCard/background.png" />
+    - Select Variant as per your requirement
+    - <img src="/documentation/PromoCard/defvar.png" />
+- If we want to change Title / Tag font sizes - 
+    - Go to Component Copy Overrides Section.
+    - Select as per your requirement we have some options  xxs, xs, sm, md, lg, xl, xxl.
+    - <img src="/documentation/fontsize.png" />
+-	Save and see your page in preview.
+
+
+## Props
+
+
+<ArgTypes of={PromoCardStories} />
+
+## Source code
+
+<Source of={PromoCardStories.TwoCards} />

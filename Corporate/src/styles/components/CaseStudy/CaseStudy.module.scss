@@ -1,0 +1,105 @@
+.case-study {
+  .container {
+    .copy-section {
+      @include make-col(12);
+
+      @include media-breakpoint-up(lg) {
+        @include make-col(6);
+      }
+
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      @include gpn-spacing([ 'padding-top', 'padding-bottom'], 'xxl');
+
+      @include media-breakpoint-up(lg) {
+        padding-top: 0;
+        padding-bottom: 0;
+      }
+
+      .copy-wrapper {
+        @include make-col(10);
+        @include make-col-offset(1);
+
+        @include media-breakpoint-up(lg) {
+          @include make-col(8);
+          @include make-col-offset(2);
+        }
+
+        display: flex;
+        flex-direction: column;
+        gap: gpn-spacing-size('sm', 'xs');
+        justify-content: center;
+
+        .logo {
+          width: map-get($gpn-theme-case-study, 'logo-width');
+          height: auto;
+          aspect-ratio: map-get($gpn-theme-case-study, 'logo-image-aspect-ratio');
+          margin-bottom: gpn-spacing-size('sm', 'xxs');
+
+          @include media-breakpoint-up(lg) {
+            margin-bottom: gpn-spacing-size('sm', 'xs');
+          }
+        }
+
+        &.square {
+          .logo {
+            aspect-ratio: map-get($gpn-theme-case-study, 'logo-image-square-aspect-ratio');
+          }
+        }
+
+        &.rectangle {
+          .logo {
+            aspect-ratio: map-get($gpn-theme-case-study, 'logo-image-rectangle-aspect-ratio');
+          }
+        }
+
+        .title,
+        .title p {
+          @extend %h-lg;
+        }
+
+        .tag {
+          @extend %p-lg;
+        }
+
+        .cta-list {
+          margin-top: gpn-spacing-size('sm', 'xs');
+        }
+      }
+    }
+
+    .media-section {
+      min-height: map-get($gpn-theme-case-study, 'media-min-height-sm');
+      padding: 0;
+      overflow: hidden;
+      @include make-col(12);
+
+      @include media-breakpoint-up(md) {
+        min-height: map-get($gpn-theme-case-study, 'media-min-height-md');
+      }
+
+      @include media-breakpoint-up(lg) {
+        min-height: map-get($gpn-theme-case-study, 'media-min-height-lg');
+        @include make-col(6);
+      }
+
+      img,
+      video {
+        margin-top: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: 0% 0%;
+      }
+
+      img {
+        @include transition(map-get($gpn-theme-case-study, 'media-transition'));
+
+        &:hover {
+          transform: map-get($gpn-theme-case-study, 'media-transform');
+        }
+      }
+    }
+  }
+}

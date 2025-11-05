@@ -1,0 +1,146 @@
+.image-inset-testimonial {
+  .parallax.inset-image {
+    @include gpn-spacing([ 'margin-bottom'], 'xxxl');
+    @include media-breakpoint-up(md) {
+      margin-bottom: calc(
+        #{map-get($gpn-theme-image-inset-testimonial, 'content-section-top-position')} + var(
+            --content-section-height,
+            0px
+          ) - #{map-get($gpn-theme-image-inset-testimonial, 'content-image-desktop-min-height')} + #{map-get(
+            $gpn-theme-image-inset-testimonial,
+            'margin-bottom-tablet'
+          )}
+      );
+    }
+    @include media-breakpoint-up(lg) {
+      margin-bottom: calc(
+        #{map-get($gpn-theme-image-inset-testimonial, 'content-section-top-position')} + var(
+            --content-section-height,
+            0px
+          ) - #{map-get($gpn-theme-image-inset-testimonial, 'content-image-desktop-min-height')} + #{map-get(
+            $gpn-theme-image-inset-testimonial,
+            'margin-bottom-desktop'
+          )}
+      );
+    }
+
+    .content-wrapper {
+      @include make-col(12);
+      .content-section {
+        @include media-breakpoint-up(md) {
+          @include make-col(8);
+          @include make-col-offset(2);
+        }
+      }
+    }
+
+    .content-wrapper {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .media-container {
+      position: relative;
+      min-height: map-get($gpn-theme-image-inset-testimonial, 'content-image-mobile-height');
+
+      .bg-media {
+        background-repeat: no-repeat;
+        background-size: map-get($gpn-theme-image-inset-testimonial, 'media-background-size');
+        height: map-get($gpn-theme-image-inset-testimonial, 'content-image-mobile-height');
+        z-index: unset;
+
+        // Mobile background image and position
+        background-image: var(--bg-image-mobile);
+        background-position: var(--focus-x-mobile) var(--focus-y-mobile);
+
+        // Tablet background image and position
+        @include media-breakpoint-up(md) {
+          background-image: var(--bg-image-tablet);
+          background-position: var(--focus-x-tablet) var(--focus-y-tablet);
+        }
+
+        // Desktop background image and position
+        @include media-breakpoint-up(lg) {
+          background-image: var(--bg-image-desktop);
+          background-position: var(--focus-x-desktop) var(--focus-y-desktop);
+        }
+      }
+
+      @include media-breakpoint-up(md) {
+        height: map-get($gpn-theme-image-inset-testimonial, 'content-image-desktop-min-height');
+        .bg-media {
+          height: map-get($gpn-theme-image-inset-testimonial, 'content-image-desktop-min-height');
+        }
+      }
+    }
+
+    .content-section {
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      background-color: map-get(
+        $gpn-theme-image-inset-testimonial,
+        'content-section-default-background'
+      );
+      @include gpn-spacing([ 'gap'], 'sm');
+      @include gpn-spacing([ 'padding'], 'xl');
+      transition: map-get($gpn-theme-image-inset-testimonial, 'content-section-transition-mobile');
+
+      @include media-breakpoint-up(md) {
+        position: absolute;
+        top: map-get($gpn-theme-image-inset-testimonial, 'content-section-top-position');
+        transition: map-get(
+          $gpn-theme-image-inset-testimonial,
+          'content-section-transition-tablet'
+        );
+        height: fit-content;
+
+        @include parallax-set(
+          $animation-name: map-get($gpn-theme-image-inset-testimonial, 'content-section-animation')
+        );
+        animation-timeline: scroll();
+      }
+
+      .quote {
+        @extend %p-lg;
+      }
+
+      .attribution {
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+
+        @include media-breakpoint-up(lg) {
+          flex-direction: row;
+          align-items: center;
+          gap: gpn-spacing-size('lg', 'xxs');
+        }
+      }
+
+      .author {
+        @extend %p-lead;
+      }
+
+      .tag {
+        @extend %p-md;
+      }
+
+      .logo {
+        max-width: map-get($gpn-theme-image-inset-testimonial, 'logo-max-width');
+        max-height: map-get($gpn-theme-image-inset-testimonial, 'logo-max-height');
+      }
+
+      &::before {
+        content: '';
+        background-image: map-get(
+          $gpn-theme-image-inset-testimonial,
+          'content-section-quote-image'
+        );
+        background-size: cover;
+        width: map-get($gpn-theme-image-inset-testimonial, 'quote-icon-width');
+        min-height: map-get($gpn-theme-image-inset-testimonial, 'quote-icon-height');
+      }
+    }
+  }
+}

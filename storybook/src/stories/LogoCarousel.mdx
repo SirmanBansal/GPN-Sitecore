@@ -1,0 +1,70 @@
+import {
+  ArgTypes,
+  Canvas,
+  Title,
+  Meta,
+  Source,
+  Story,
+  Controls,
+} from "@storybook/blocks";
+import * as LogoCarouselStories from "./LogoCarousel.stories";
+
+<Meta of={LogoCarouselStories} />
+<Title>ID17: Logo Carousel</Title>
+<div
+class="doc-links"
+>
+  <div>
+    [See Demo](?path=/story/components-logocarousel--small-6-x-carousel)
+  </div>
+  <div>
+   <p><a href="https://www.figma.com/design/gW1nS52aKSycB2EIEZwV6x/Core-Foundations?node-id=6774-59443&t=NAdQw7MeVQUV82xH-0" target="_blank" rel="noopener noreferrer" class='mid-link'>Figma</a></p>
+  </div>
+  <div>
+  <p><a href="https://buildguide-edge-r.gpn.saas.dataweavers.io/en-us/carousels/logo-carousels" target="_blank" rel="noopener noreferrer">Build Guide</a></p>
+  </div>
+</div>
+
+<Story of={LogoCarouselStories.Small6xCarousel} />
+
+## How To Add Logo Carousel
+
+-	Add a new page or open any existing page where you want to add logo carousel
+-	When we click on add a new component on page then one modal is opening **Select a Rendering** - 
+    - Select the **Logo Carousel** group.
+    - Select Logo Carousel component.
+    - <img src="/documentation/LogoCarousel/showgroup.png" /> 
+-	Create a data source in the data folder or we will select existing one also.
+    - You Can refer to this screenshot : 
+    - <img src="/documentation/LogoCarousel/datasource.png" />
+-	Click on Image - to update the image.  Please follow this steps - 
+    - Click on image then you show some bar where some options are present like 
+        - First option is for **Choose a image**
+        - Second option is for **Modify image appearance**
+        - Third option is for **Remove the image**
+        - Select option as per your requirement <img src="/documentation/ContentLogoGrid/mainimage.png" />
+    - If you want to update the image , choose first option then modal is open where you will be able to edit image and choose any image as per your choice.<img src="/documentation/chooseimage.png" />
+- Click on Individual Logo to reorder , delete or add the logo.Below are steps - 
+    - There are different signs visible if you click on individual logo like + sign which is for Add new stat , &#8595; and &#8593; sign for reorder and &#215; sign for delete the logo.
+- For Editing some fields like background color and variant of component then you need to follow below steps - 
+    - Click on the component in experience editor then you show a **Bar**. Like this - <img src="/documentation/LogoCarousel/Bar.png" />
+    - Select **Bucket** icon from bar.
+    - Then modal is open in that we have different sections.
+        - For Background Color and variants we have **Styling** name Section.
+- If we want to change background color and variant of component then follow these steps - 
+    - Go to styling.
+    - Select Background color variant - Base or as per your requirement.
+    - <img src="/documentation//LogoCarousel/background.png" />
+    - Select variant as per your requirement.
+    - <img src="/documentation/LogoCarousel/defvar.png" />
+-	Save and see your page in preview.
+
+
+## Props
+
+
+<ArgTypes of={LogoCarouselStories} />
+
+## Source code
+
+<Source of={LogoCarouselStories.Small6xCarousel} />

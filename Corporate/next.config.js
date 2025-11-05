@@ -1,0 +1,109 @@
+const jssConfig = require('./src/temp/config');
+const plugins = require('./src/temp/next-config-plugins') || {};
+const i18nLocales = require('./i18nLocales.json');
+
+const publicUrl = jssConfig.publicUrl;
+
+/**
+ * @type {import('next').NextConfig}
+ */
+const nextConfig = {
+  output: 'standalone',
+  // Set assetPrefix to our public URL
+  assetPrefix: publicUrl,
+
+  // Allow specifying a distinct distDir when concurrently running app in a container
+  distDir: process.env.NEXTJS_DIST_DIR || '.next',
+
+  // Make the same PUBLIC_URL available as an environment variable on the client bundle
+  env: {
+    PUBLIC_URL: publicUrl,
+  },
+
+  i18n: {
+    // These are all the locales you want to support in your application.
+    // These should generally match (or at least be a subset of) those in Sitecore.
+    locales: i18nLocales,
+    // This is the locale that will be used when visiting a non-locale
+    // prefixed path e.g. `/styleguide`.
+    defaultLocale: jssConfig.defaultLanguage,
+  },
+
+  // Enable React Strict Mode
+  reactStrictMode: true,
+
+  // disable default in-memory caching disable for Next.js v14.1.x
+  cacheMaxMemorySize: 0,
+
+  experimental: {
+    instrumentationHook: true, // used for sending logs etc to application insights
+    serverComponentsExternalPackages: [
+      '@azure/monitor-opentelemetry',
+      '@opentelemetry/exporter-jaeger',
+    ],
+  },
+
+  // Dataweavers - On demand regeneration
+  transpilePackages: ['@dataweavers/on-demand-regeneration.nextjs'],
+
+  // use this configuration to ensure that only images from the whitelisted domains
+  // can be served from the Next.js Image Optimization API
+  // see https://nextjs.org/docs/app/api-reference/components/image#remotepatterns
+  images: {
+    dangerouslyAllowSVG: true,
+    contentDispositionType: 'attachment',
+    contentSecurityPolicy: "default-src 'self'; script-src 'none'; sandbox;",
+    domains: [jssConfig.sitecoreApiHost.replace('https://', '')],
+  },
+
+  async rewrites() {
+    // When in connected mode we want to proxy Sitecore paths off to Sitecore
+    return [
+      // Sitemap rewrite
+      {
+        source: '/:locale-sitemap.xml',
+        destination: '/api/sitemap?locale=:locale',
+      },
+
+      {
+        source: '/api/jss/:path*',
+        destination: `${jssConfig.sitecoreApiHost}/api/jss/:path*`,
+      },
+      // API endpoints
+      {
+        source: '/sitecore/api/:path*',
+        destination: `${jssConfig.sitecoreApiHost}/sitecore/api/:path*`,
+      },
+      // media items
+      {
+        source: '/-/:path*',
+        destination: `${jssConfig.sitecoreApiHost}/-/:path*`,
+      },
+      // healthz check
+      {
+        source: '/healthz',
+        destination: '/api/healthz',
+      },
+      // rewrite for Sitecore service pages
+      {
+        source: '/sitecore/service/:path*',
+        destination: `${jssConfig.sitecoreApiHost}/sitecore/service/:path*`,
+      },
+      {
+        source: '/layouts/system/:path*',
+        destination: `${jssConfig.sitecoreApiHost}/layouts/system/:path*`,
+      },
+    ];
+  },
+};
+
+module.exports = () => {
+  // let nextConfig = {
+  //   webpack: (config, options) => {
+  //     config.resolve.alias['@'] = path.resolve(__dirname, 'src');
+  //     return config;
+  //   }
+  // };
+  // Run the base config through any configured plugins
+  return Object.values(plugins).reduce((acc, plugin) => plugin(acc), nextConfig);
+};

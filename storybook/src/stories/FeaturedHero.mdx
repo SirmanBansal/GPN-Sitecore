@@ -1,0 +1,70 @@
+import {
+  ArgTypes,
+  Canvas,
+  Title,
+  Meta,
+  Source,
+  Story,
+  Controls,
+} from "@storybook/blocks";
+import * as FeaturedHeroStories from "./FeaturedHero.stories";
+
+<Meta of={FeaturedHeroStories} />
+<Title>ID32 - Featured Hero</Title>
+<div
+class="doc-links"
+>
+  <div>
+    [See Demo](?path=/story/components-featuredhero--default)
+  </div>
+  <div>
+   <p><a href="https://www.figma.com/design/gW1nS52aKSycB2EIEZwV6x/Core-Foundations?node-id=4229-56139&t=1MIhJhwKbRpHZcCb-0" target="_blank" rel="noopener noreferrer" class='mid-link'>Figma</a></p>
+  </div>
+  <div>
+  <p><a href="https://buildguide-edge-r.gpn.saas.dataweavers.io/en-us/featured-hero" target="_blank" rel="noopener noreferrer">Build Guide</a></p>
+  </div>
+</div>
+
+<Story of={FeaturedHeroStories.Default} />
+
+## How to add Featured Hero
+
+-	Add a new page or open any existing page where you want to add Featured Hero component.
+-	When we click on add a new component on page then one modal is opening **Select a Rendering** - 
+    - Select the **Featured Hero** group.
+    - Select Featured Hero component
+    - <img src="/documentation/FeaturedHero/showgroup.png" />
+-	Create a data source in the data folder or we will select existing one also.
+    - You can refer to this screenshot : 
+    - <img src="/documentation/FeaturedHero/datasource.png" />
+-	Click on Title / Tag - to update the Text
+-	Click on MainImage / Edit Video - to update the Image / Video
+- For Editing some fields like font size of text and background color of component then you need to follow below steps - 
+    - Click on the component in experience editor then you show a **Bar**. Like this - <img src="/documentation/FeaturedHero/bar.png" />
+    - Select **Bucket** icon from bar.
+    - Then modal is open in that we have different sections.
+        - For Background Color we have **Styling** name Section.
+        - For Font Size Change we have **Form Overrides** name Section.
+- If we want to change **Background Color** then follow these steps - 
+    - Go to styling.
+    - Select Background Color as per your choice.
+    - Select Hero Background Color as per your choice.
+    - <img src="/documentation/FeaturedHero/background.png" />
+- If we want to change Title / Tag font sizes - 
+    - Go to Component Form Overrides Section.
+    - Select as per your requirement we have some options  xxs, xs, sm, md, lg, xl, xxl.
+    - <img src="/documentation/fontsize.png" />
+- We have also one option of Edit the **Background Image**.Just follow these steps - 
+    - Click in the component then you see one **Bar** named edit background image.
+    - Click on edit / pencil looking icon then you see a different images so choose as per your requirement.
+    <img src="/documentation/FeaturedHero/editbackground.png" />
+-	Save and see your page in preview.
+
+## Props
+
+
+<ArgTypes of={FeaturedHeroStories} />
+
+## Source code
+
+<Source of={FeaturedHeroStories.Default} />

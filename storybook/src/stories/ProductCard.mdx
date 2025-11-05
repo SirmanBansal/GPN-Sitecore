@@ -1,0 +1,76 @@
+import {
+  ArgTypes,
+  Canvas,
+  Title,
+  Meta,
+  Source,
+  Story,
+  Controls,
+} from "@storybook/blocks";
+import * as ProductCardStories from "./ProductCard.stories";
+
+<Meta of={ProductCardStories} />
+<Title>ID14 - Product Card</Title>
+<div
+class="doc-links"
+>
+  <div>
+    [See Demo](?path=/story/components-product-card--two-cards)
+  </div>
+  <div>
+   <p><a href="https://www.figma.com/design/gW1nS52aKSycB2EIEZwV6x/Core-Foundations?node-id=4068-23043&t=HMpoSqzmM0DjPIhx-4" target="_blank" rel="noopener noreferrer" class='mid-link'>Figma</a></p>
+  </div>
+  <div>
+  <p><a href="https://buildguide-edge-r.gpn.saas.dataweavers.io/en-us/cards/product-cards" target="_blank" rel="noopener noreferrer">Build Guide</a></p>
+  </div>
+</div>
+
+<Story of={ProductCardStories.TwoCards} />
+
+## How to add Product Card
+-	Add a new page or open any existing page where you want to add product card component.
+-	When we click on add a new component on page then one modal is opening **Select a Rendering** - 
+    - Select the **Product Cards** group.
+    - Select Product Card component
+    - <img src="/documentation/ProductCard/showgroup.png" />
+-	Create a data source in the data folder or we will select existing one also.
+    - You can refer to this screenshot : 
+    - <img src="/documentation/ProductCard/datasource.png" />
+-	Click on Title / Tag - to update the Text
+-	Click on MainImage - to update the Image
+- Click on CTA to update the cta's value. Please follow these Steps
+    - For edit cta links when we click on cta then some bar will show named as **CTA Links**.
+    - Choose first option to edit the cta links and edit the link properties.<img src="/documentation/ProductCard/ctaee.png" />
+    - If you want to edit cta title then you need to go in the content editor. Please follow below steps-
+      - First click on last option from bar **More** and select edit related item option.<img src="/documentation/ProductCard/ctaee2.png" />
+      - Then this option open the content editor and in that we have CTA field section from that we will be able to change CTA title.
+      - In content editor we have both option to edit the cta title and cta link also. <img src="/documentation/ProductCard/ctatitle.png" /> 
+- Click on Individual card to reorder , delete or add the card.Below are steps - 
+    - There are different signs visible if you click on individual card like + sign which is for add new card , &#8595; and &#8593; sign for reorder and &#215; sign for delete the card.
+- For Editing some fields like font size of text and background color of component then you need to follow below steps - 
+    - Click on the component in experience editor then you show a **Bar**. Like this - <img src="/documentation/ProductCard/bar.png" />
+    - Select **Bucket** icon from bar.
+    - Then modal is open in that we have different sections.
+        - For Component Variant Change ,Background Color and Card Background Color we have **Styling** name Section.
+        - For Font Size Change we have **Copy Overrides** name Section.
+- If we want to change **Component Variant ,Background Color and Card Background Color** then follow these steps - 
+    - Go to styling.
+    - Select Background Color and Card Background Color Variant as per your choice.
+    - <img src="/documentation/ProductCard/background.png" />
+    - Select Variant as per your requirement.
+    - <img src="/documentation/ProductCard/defvar.png" />
+- If we want to change Title / Tag font sizes - 
+    - Go to Component Copy Overrides Section.
+    - Select as per your requirement we have some options  xxs, xs, sm, md, lg, xl, xxl.
+    - <img src="/documentation/fontsize.png" />
+-	Save and see your page in preview.
+
+
+## Props
+
+
+<ArgTypes of={ProductCardStories} />
+
+## Source code
+
+<Source of={ProductCardStories.TwoCards} />

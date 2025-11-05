@@ -1,0 +1,39 @@
+.small-6x {
+  .image-wrapper {
+    width: map-get(
+      map-get(map-get($gpn-theme-logo-carousel, 'small-6x'), 'mobile'),
+      'width'
+    ) !important;
+    height: map-get(
+      map-get(map-get($gpn-theme-logo-carousel, 'small-6x'), 'mobile'),
+      'height'
+    ) !important;
+    @include media-breakpoint-up(md) {
+      width: map-get(
+        map-get(map-get($gpn-theme-logo-carousel, 'small-6x'), 'tablet'),
+        'width'
+      ) !important;
+      height: map-get(
+        map-get(map-get($gpn-theme-logo-carousel, 'small-6x'), 'tablet'),
+        'height'
+      ) !important;
+    }
+  }
+  .slick-track {
+    gap: map-get(map-get(map-get($gpn-theme-logo-carousel, 'small-6x'), 'mobile'), 'gap');
+    @include media-breakpoint-up(md) {
+      gap: map-get(map-get(map-get($gpn-theme-logo-carousel, 'small-6x'), 'tablet'), 'gap');
+    }
+  }
+
+  @include media-breakpoint-down(md) {
+    .slick-track {
+      .slick-slide {
+        width: map-get(
+          map-get(map-get($gpn-theme-logo-carousel, 'small-6x'), 'mobile'),
+          'width'
+        ) !important;
+      }
+    }
+  }
+}

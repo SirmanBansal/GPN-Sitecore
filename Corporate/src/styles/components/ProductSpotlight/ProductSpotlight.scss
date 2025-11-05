@@ -1,0 +1,204 @@
+.product-spotlight {
+  .price-offer {
+    @include make-col(12);
+
+    @include media-breakpoint-up(md) {
+      @include make-col(10);
+      @include make-col-offset(1);
+    }
+
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    @include gpn-spacing([ 'padding-top', 'padding-bottom'], 'xxl');
+
+    .price-offer-intro {
+      display: flex;
+      flex-direction: column;
+      text-align: center;
+      gap: gpn-spacing-size('sm', 'sm');
+      @include gpn-spacing([ 'padding-top', 'padding-bottom'], 'lg');
+
+      .title {
+        @extend %h-lg;
+      }
+
+      .tag,
+      .details {
+        &,
+        p {
+          @extend %p-sm;
+        }
+      }
+    }
+
+    .price-offer-content {
+      display: flex;
+      @include gpn-spacing([ 'gap'], 'sm');
+      flex-direction: column;
+
+      @include media-breakpoint-up(lg) {
+        flex-direction: row;
+      }
+
+      .product {
+        @include make-col(12);
+
+        @include media-breakpoint-up(md) {
+          @include make-col(8);
+          @include make-col-offset(2);
+        }
+
+        @include media-breakpoint-up(lg) {
+          @include make-col(3);
+          @include make-col-offset(0);
+        }
+
+        display: flex;
+        flex-direction: column;
+        gap: gpn-spacing-size('sm', 'sm');
+        background: $gpn-theme-white;
+        border-radius: $gpn-theme-radius-lg;
+        @include gpn-spacing('padding', 'lg');
+
+        .product-price-highlight {
+          @extend %p-statistic;
+          font-weight: $gpn-theme-font-weight-light;
+          color: $gpn-theme-base;
+          line-height: normal;
+
+          .scWebEditInput {
+            font-weight: inherit;
+            color: inherit;
+            line-height: inherit;
+          }
+        }
+
+        .product-price-subtitle {
+          @extend %p-md;
+        }
+
+        .product-detail-highlight {
+          @extend %p-xl;
+          color: $gpn-theme-base;
+
+          .scWebEditInput {
+            color: $gpn-theme-base;
+          }
+        }
+
+        .product-detail-subtitle {
+          @extend %p-lg;
+        }
+      }
+
+      .spotlight {
+        @include make-col(12);
+
+        @include media-breakpoint-up(md) {
+          @include make-col(8);
+          @include make-col-offset(2);
+        }
+        @include media-breakpoint-up(lg) {
+          @include make-col(9);
+          @include make-col-offset(0);
+        }
+
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        background: $gpn-theme-white;
+        border-radius: map-get($gpn-theme-plan-price-card, 'spotlight-border-radius');
+
+        @include media-breakpoint-up(lg) {
+          flex-direction: inherit;
+          flex-wrap: nowrap;
+        }
+
+        .list {
+          @include make-col(12);
+          @include media-breakpoint-up(lg) {
+            @include make-col(5);
+          }
+
+          display: flex;
+          flex-direction: column;
+          gap: gpn-spacing-size('sm', 'sm');
+
+          @include gpn-spacing([ 'padding'], 'lg');
+
+          .check-marked-list {
+            @include gpn-spacing('padding-left', 'lg');
+            @include gpn-spacing('padding-top', 'md');
+            li {
+              @extend %p-md;
+            }
+          }
+        }
+
+        .cta-wrapper {
+          display: flex;
+        }
+
+        .image-wrapper {
+          @include make-col(12);
+          @include media-breakpoint-up(md) {
+            @include make-col(12);
+          }
+          @include media-breakpoint-up(lg) {
+            @include make-col(7);
+          }
+          background-image: var(--bg-image-mobile);
+          // Tablet background image and position
+          @include media-breakpoint-up(md) {
+            background-image: var(--bg-image-tablet);
+          }
+
+          // Desktop background image and position
+          @include media-breakpoint-up(lg) {
+            background-image: var(--bg-image-desktop);
+          }
+          background-repeat: no-repeat;
+          background-position: right bottom;
+          height: map-get($gpn-theme-plan-price-card, 'image-height');
+          align-content: center;
+
+          @include media-breakpoint-up(lg) {
+            background-position: right top;
+            height: auto;
+            align-content: center;
+          }
+
+          img {
+            position: relative;
+            width: 100%;
+            max-width: 48.3rem;
+
+            @include media-breakpoint-up(lg) {
+              display: flex;
+              justify-content: flex-end;
+              align-items: center;
+              position: relative;
+              bottom: map-get($gpn-theme-plan-price-card, 'image-position-bottom');
+              right: map-get($gpn-theme-plan-price-card, 'image-position-right');
+            }
+          }
+        }
+      }
+
+      @include media-breakpoint-up(lg) {
+        &:not(.has-price-details) {
+          .spotlight {
+            width: calc(100% + gpn-spacing-size('lg', 'sm'));
+          }
+          .list {
+            @include make-col(7);
+          }
+          .image-wrapper {
+            @include make-col(5);
+          }
+        }
+      }
+    }
+  }
+}

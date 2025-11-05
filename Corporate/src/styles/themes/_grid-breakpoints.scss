@@ -1,0 +1,17 @@
+// ================
+// Grid breakpoints
+// ================
+
+$gpn-theme-grid-breakpoints: (
+  xs: 0,
+  sm: 390px,
+  md: 768px,
+  lg: 1366px,
+  // xl: 1366px,
+) !default;
+
+$gpn-theme-container-max-widths: (
+  sm: 384px,
+  md: 768px,
+  lg: 1344px
+) !default;

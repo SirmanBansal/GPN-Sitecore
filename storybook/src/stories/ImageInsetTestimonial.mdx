@@ -1,0 +1,75 @@
+import {
+  ArgTypes,
+  Canvas,
+  Title,
+  Meta,
+  Source,
+  Story,
+  Controls,
+} from "@storybook/blocks";
+import * as ImageInsetTestimonialStories from "./ImageInsetTestimonial.stories";
+
+<Meta of={ImageInsetTestimonialStories} />
+<Title>ID43 - Image Inset Testimonial</Title>
+<div
+class="doc-links"
+>
+  <div>
+    [See Demo](?path=/story/components-imageinsettestimonial--default)
+  </div>
+  <div>
+   <p><a href="https://www.figma.com/design/gW1nS52aKSycB2EIEZwV6x/Core-Foundations?node-id=15374-44673&t=uoWXMMo0Kkg2I8Py-4" target="_blank" rel="noopener noreferrer" class='mid-link'>Figma</a></p>
+  </div>
+  <div>
+  <p><a href="https://buildguide-edge-r.gpn.saas.dataweavers.io/en-us/image-inset-testimonial" target="_blank" rel="noopener noreferrer">Build Guide</a></p>
+  </div>
+</div>
+
+<Story of={ImageInsetTestimonialStories.Default} />
+
+## How to add Image Inset Testimonial
+
+-	Add a new page or open any existing page where you want to add Image Inset Testimonial component.
+-	When we click on add a new component on page then one modal is opening **Select a Rendering** - 
+    - Select the **Image Inset Testimonial** group.
+    - Select Image Inset Testimonial component
+    - <img src="/documentation/imageinsettestimonial/showgroup.png" />
+-	Create a data source in the data folder or we will select existing one also.
+    - You can refer to this screenshot : 
+    - <img src="/documentation/ImageInsetTestimonial/datasource.png" />
+-	Click on Quote / QuoteAuthor / QuoteAuthortag - to update the Text
+-	Click on Logo - to update the Logo Image
+- For Editing some fields like font size of text and background color of component then you need to follow below steps - 
+    - Click on the component in experience editor then you show a **Bar**. Like this - <img src="/documentation/ImageInsetTestimonial/bar.png" />
+    - Select **Bucket** icon from bar.
+    - Then modal is open in that we have different sections.
+        - For Background Color we have **Styling** name Section.
+        - For Font Size Change we have **Form Overrides** name Section.
+- If we want to change **Background Color** then follow these steps - 
+    - Go to styling.
+    - Select Background Color as per your choice.
+    - <img src="/documentation/ImageInsetTestimonial/background.png" />
+- If we want to change Quote / QuoteAuthor / QuoteAuthortag font sizes - 
+    - Go to Component Form Overrides Section.
+    - Select as per your requirement we have some options  xxs, xs, sm, md, lg, xl, xxl.
+    - <img src="/documentation/fontsize.png" />
+- We have also one option of Edit the **Background Image**.Just follow these steps - 
+    - Click in the component then you see one **Bar** named edit background image.
+    - Click on edit / pencil looking icon then you see one modal is open.
+    - In that modal we have some fields to add background desktop image , background tablet image and background mobile image.
+    - In that fields just click on browse and add/edit images as per your requirement.
+    <img src="/documentation/ImageInsetTestimonial/editbackground.png" />
+- If we want to change text block background color then follow this steps : 
+    - Go to datasource path.
+    - In that just scroll down and go to **TextBackgroundColor** and select color as per your requirement.
+    - Please refer this screenshot - <img src="/documentation/ImageInsetTestimonial/textbackground.png" />
+-	Save and see your page in preview.
+
+## Props
+
+
+<ArgTypes of={ImageInsetTestimonialStories} />
+
+## Source code
+
+<Source of={ImageInsetTestimonialStories.Default} />

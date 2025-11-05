@@ -1,0 +1,78 @@
+import {
+  ArgTypes,
+  Canvas,
+  Title,
+  Meta,
+  Source,
+  Story,
+  Controls,
+} from "@storybook/blocks";
+import * as IconCardListStories from "./IconCardList.stories";
+
+<Meta of={IconCardListStories} />
+<Title>ID27 - Icon Card List</Title>
+<div
+class="doc-links"
+>
+  <div>
+    [See Demo](?path=/story/components-iconcardlist--two-in-row-sm-icon)
+  </div>
+  <div>
+   <p><a href="https://www.figma.com/design/gW1nS52aKSycB2EIEZwV6x/Core-Foundations?node-id=4082-27166&t=LkFitFBXAujaV7L9-0" target="_blank" rel="noopener noreferrer" class='mid-link'>Figma</a></p>
+  </div>
+  <div>
+  <p><a href="https://buildguide-edge-r.gpn.saas.dataweavers.io/en-us/cards/icon-cards" target="_blank" rel="noopener noreferrer">Build Guide</a></p>
+  </div>
+</div>
+
+<Story of={IconCardListStories.TwoInRowXlIcon} />
+
+## How To Add Icon Card List
+
+-	Add a new page or open any existing page where you want to add Icon Card List
+-	When we click on add a new component on page then one modal is opening **Select a Rendering** - 
+    - Select the **ICON CARD LIST** group.
+    - Select Icon Card List component.
+    - <img src="/documentation/IconCardList/showgroup.png" /> 
+-	Create a data source in the data folder or we will select existing one also.
+    - You Can refer to this screenshot : 
+    - <img src="/documentation/IconCardList/datasource.png" />
+- Click on Title - to update the text    
+- In Cards we have different fields like image , title , description. So -
+    - Click on Title / Detail - to update the text
+- For update the image. Please follow this steps - **(Only For XL icon variants)**
+    - Click on main image then you show some bar where some options are present like 
+        - First option is for **Choose a image**
+        - Second option is for **Modify image appearance**
+        - Third option is for **Remove the image**
+        - Select option as per your requirement <img src="/documentation/ContentLogoGrid/mainimage.png" />
+    - If you want to update the image , choose first option then modal is open where you will be able to edit image and choose any image as per your choice.<img src="/documentation/chooseimage.png" />
+- Click on Individual Card to reorder , delete or add the card.Below are steps - 
+    - There are different signs visible if you click on individual card like + sign which is for Add new card , &#8595; and &#8593; sign for reorder and &#215; sign for delete the card.
+- For Editing some fields like background color , font sizes and variant of component then you need to follow below steps - 
+    - Click on the component in experience editor then you show a **Bar**. Like this - <img src="/documentation/IconCardList/Bar.png" />
+    - Select **Bucket** icon from bar.
+    - Then modal is open in that we have different sections.
+        - For Background Color and variants we have **Styling** name Section.
+        - For Font Size Change we have **Form Overrides** name Section.
+- If we want to change background color and variant of component then follow these steps - 
+    - Go to styling.
+    - Select Background color variant as per your requirement.
+    - <img src="/documentation/IconCardList/background.png" />
+    - Select Variant as per your requirement.
+    - <img src="/documentation/IconCardList/defvar.png" />
+- If we want to change Card Title / Card Detail font sizes - 
+    - Go to Component Form Overrides Section.
+    - Select as per your requirement we have some options  xxs, xs, sm, md, lg, xl, xxl.
+    - <img src="/documentation/fontsize.png" />    
+-	Save and see your page in preview.
+
+
+## Props
+
+
+<ArgTypes of={IconCardListStories} />
+
+## Source code
+
+<Source of={IconCardListStories.TwoInRowXlIcon} />

@@ -1,0 +1,113 @@
+// Paragraph
+
+// Font weight
+$gpn-theme-p-font-weight-xxs: 400 !default;
+$gpn-theme-p-font-weight-sm: 400 !default;
+$gpn-theme-p-font-weight-md: 400 !default;
+$gpn-theme-p-font-weight-lg: 400 !default;
+$gpn-theme-p-font-weight-xl: 400 !default;
+$gpn-theme-p-font-weight-lead: 700 !default;
+
+// Font sizes
+$gpn-theme-p-font-size-xxs: 12px !default;
+$gpn-theme-p-font-size-sm: 16px !default;
+$gpn-theme-p-font-size-md: 18px !default;
+$gpn-theme-p-font-size-lg: 24px !default;
+$gpn-theme-p-font-size-xl: 40px !default;
+$gpn-theme-p-font-size-lead: 18px !default;
+
+// Line heights
+$gpn-theme-p-line-height-xxs: 16px !default;
+$gpn-theme-p-line-height-sm: 24px !default;
+$gpn-theme-p-line-height-md: 24px !default;
+$gpn-theme-p-line-height-lg: 32px !default;
+$gpn-theme-p-line-height-xl: 48px !default;
+$gpn-theme-p-line-height-lead: 24px !default;
+
+// Paragraph Spacing
+$gpn-theme-p-pg-spacing-xxs: 8px !default;
+$gpn-theme-p-pg-spacing-sm: 16px !default;
+$gpn-theme-p-pg-spacing-md: 16px !default;
+$gpn-theme-p-pg-spacing-lg: 24px !default;
+$gpn-theme-p-pg-spacing-xl: 24px !default;
+$gpn-theme-p-pg-spacing-lead: 16px !default;
+
+// Letter Spacing
+$gpn-theme-p-letter-spacing-xxs: 4px !default;
+$gpn-theme-p-letter-spacing-sm: 8px !default;
+$gpn-theme-p-letter-spacing-md: 8px !default;
+$gpn-theme-p-letter-spacing-lg: 16px !default;
+$gpn-theme-p-letter-spacing-xl: 16px !default;
+$gpn-theme-p-letter-spacing-lead: 2% !default;
+
+// List Spacing
+$gpn-theme-p-list-spacing-xxs: 4px !default;
+$gpn-theme-p-list-spacing-sm: 8px !default;
+$gpn-theme-p-list-spacing-md: 8px !default;
+$gpn-theme-p-list-spacing-lg: 16px !default;
+$gpn-theme-p-list-spacing-xl: 16px !default;
+$gpn-theme-p-list-spacing-lead: 16px !default;
+
+
+// Link weight
+$gpn-theme-p-link-weight-xxs: 500 !default;
+$gpn-theme-p-link-weight-sm: 500 !default;
+$gpn-theme-p-link-weight-md: 500 !default;
+$gpn-theme-p-link-weight-lg: 500 !default;
+$gpn-theme-p-link-weight-xl: 500 !default;
+$gpn-theme-p-link-weight-lead: 700 !default;
+
+// Paragraph font configurations
+$gpn-theme-p-xxs-font: (
+  weight: $gpn-theme-p-font-weight-xxs,
+  desktop-size: $gpn-theme-p-font-size-xxs,   
+  desktop-line-height: $gpn-theme-p-line-height-xxs,   
+  pg-spacing: $gpn-theme-p-pg-spacing-xxs,   
+  list-spacing: $gpn-theme-p-list-spacing-xxs,   
+  link-weight: $gpn-theme-p-link-weight-xxs,
+) !default;
+
+$gpn-theme-p-sm-font: (
+  weight: $gpn-theme-p-font-weight-sm,
+  desktop-size: $gpn-theme-p-font-size-sm,   
+  desktop-line-height: $gpn-theme-p-line-height-sm,   
+  pg-spacing: $gpn-theme-p-pg-spacing-sm,   
+  list-spacing: $gpn-theme-p-list-spacing-sm,   
+  link-weight: $gpn-theme-p-link-weight-sm,
+) !default;
+
+$gpn-theme-p-md-font: (
+  weight: $gpn-theme-p-font-weight-md,
+  desktop-size: $gpn-theme-p-font-size-md,   
+  desktop-line-height: $gpn-theme-p-line-height-md,   
+  pg-spacing: $gpn-theme-p-pg-spacing-md,   
+  list-spacing: $gpn-theme-p-list-spacing-md,   
+  link-weight: $gpn-theme-p-link-weight-md,
+) !default;
+
+$gpn-theme-p-lg-font: (
+  weight: $gpn-theme-p-font-weight-lg,
+  desktop-size: $gpn-theme-p-font-size-lg,   
+  desktop-line-height: $gpn-theme-p-line-height-lg,   
+  pg-spacing: $gpn-theme-p-pg-spacing-lg,   
+  list-spacing: $gpn-theme-p-list-spacing-lg,   
+  link-weight: $gpn-theme-p-link-weight-lg,
+) !default;
+
+$gpn-theme-p-xl-font: (
+  weight: $gpn-theme-p-font-weight-xl,
+  desktop-size: $gpn-theme-p-font-size-xl,   
+  desktop-line-height: $gpn-theme-p-line-height-xl,   
+  pg-spacing: $gpn-theme-p-pg-spacing-xl,   
+  list-spacing: $gpn-theme-p-list-spacing-xl,   
+  link-weight: $gpn-theme-p-link-weight-xl,
+) !default;
+
+$gpn-theme-p-lead-font: (
+  weight: $gpn-theme-p-font-weight-lead,
+  desktop-size: $gpn-theme-p-font-size-lead,   
+  desktop-line-height: $gpn-theme-p-line-height-lead,   
+  pg-spacing: $gpn-theme-p-pg-spacing-lead,   
+  list-spacing: $gpn-theme-p-list-spacing-lead,   
+  link-weight: $gpn-theme-p-link-weight-lead,
+) !default;

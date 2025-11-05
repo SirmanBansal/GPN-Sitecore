@@ -1,0 +1,29 @@
+.circle {
+    img, video {
+        border-radius: 50%;
+    }
+}
+
+.square {
+    aspect-ratio: map-get($gpn-theme-media-banner, "media-section-aspect-ratio");
+
+    img, video {
+        object-fit: cover;
+    }
+}
+
+.callout {
+    aspect-ratio: map-get($gpn-theme-media-banner, "callout-media-section-aspect-ratio");
+
+    img, video {
+        object-fit: cover;
+    }
+}
+
+.widget {
+    aspect-ratio: map-get($gpn-theme-media-banner, "widget-media-section-aspect-ratio");
+
+    img, video {
+        object-fit: cover;
+    }
+}

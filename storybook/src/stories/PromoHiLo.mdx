@@ -1,0 +1,89 @@
+import {
+  ArgTypes,
+  Canvas,
+  Title,
+  Meta,
+  Source,
+  Story,
+  Controls,
+} from "@storybook/blocks";
+import * as PromoHiLoStories from "./PromoHiLo.stories";
+
+<Meta of={PromoHiLoStories} />
+<Title>ID26 - Promo Hi Lo Card</Title>
+<div
+class="doc-links"
+>
+  <div>
+    [See Demo(Default)](?path=/story/components-promohilo--default)
+  </div>
+    <div>
+    [See Demo(Three Card Rounded)](?path=/story/components-promohilo--three-cards-rounded)
+  </div>
+    <div>
+    [See Demo(Four Card Basic)](?path=/story/components-promohilo--four-cards-basic)
+  </div>
+  <div>
+   <p><a href="https://www.figma.com/design/gW1nS52aKSycB2EIEZwV6x/Core-Foundations?node-id=4093-46866&node-type=symbol&t=zk52vnTz0tIijnHH-11" target="_blank" rel="noopener noreferrer" class='mid-link'>Figma</a></p>
+  </div>
+  <div>
+  <p><a href="not-available-currently" target="_blank" rel="noopener noreferrer">Build Guide</a></p>
+  </div>
+</div>
+
+<Story of={PromoHiLoStories.Default} />
+
+## How to add Promo Hi Lo Card 
+
+-	Add a new page or open any existing page where you want to add promo hi lo cards.
+-	When we click on add a new component on page then one modal is opening **Select a Rendering** - 
+    - Select the **Hi Lo Cards** group.
+    -	Select HiLoCards component.
+    - <img src="/documentation/PromoHiLo/showgroup.png" /> 
+-	Create a data source in the data folder or we will select existing one also.
+    - You Can refer to this screenshot : 
+    - <img src="/documentation/PromoHiLo/datasource.png" />
+-	Click on Main Title - to update the Text
+- In Cards we have three fields - 
+    - Click on Title / Tag / Details - to update the Text
+- Click on main image - to update the image.
+- Click on CTA to update the cta's value. Please follow these Steps
+    - For edit cta links when we click on cta then some bar will show named as **CTA Links**.
+    - Choose first option to edit the cta links and edit the link properties.<img src="/documentation/ProductCard/ctaee.png" />
+    - If you want to edit cta title then you need to go in the content editor. Please follow below steps-
+      - First click on last option from bar **More** and select edit related item option.<img src="/documentation/ProductCard/ctaee2.png" />
+      - Then this option open the content editor and in that we have CTA field section from that we will be able to change CTA title.
+      - In content editor we have both option to edit the cta title and cta link also. <img src="/documentation/ProductCard/ctatitle.png" /> 
+- Click on Individual card to reorder , delete or add the card.Below are steps - 
+    - There are different signs visible if you click on individual card like + sign which is for Add new card , &#8595; and &#8593; sign for reorder and &#215; sign for delete the card.
+- For Editing some fields like font size of text ,background color and variant of component then you need to follow below steps - 
+    - Click on the component in experience editor then you show a **Bar**. Like this - <img src="/documentation/PromoHiLo/bar.png" />
+    - Select **Bucket** icon from bar.
+    - Then modal is open in that we have different sections.
+        - For Background Color and variants we have **Styling** name Section.
+        - For Font Size Change we have **Copy Overrides** name Section.
+- If we want to change title / tag / details font size - 
+    - Go to Component Copy Overrides Section.
+    - Select as per your requirement we have some options  xxs, xs, sm, md, lg, xl, xxl.
+    - <img src="/documentation/fontsize.png" />
+- If we want to change background color and variant of component then follow these steps - 
+    - Go to styling.
+    - Select Background color variant as per your requirement.    
+    - <img src="/documentation/PromoHiLo/background.png" />
+    - Select any variant , We have these 4 variants 
+      - FourInARow
+      - FourInARowAction
+      - ThreeInARow
+      - <img src="/documentation/PromoHiLo/defvar.png" />
+- If we want to add CTA in our cards then we have option in **Styling** name Section as **CardType**.So in dropdown there is one value names as **action**, Just select it.**This will work for only FourInARowAction variant**     
+-	Save and see your page in preview.
+
+
+## Props
+
+
+<ArgTypes of={PromoHiLoStories} />
+
+## Source code
+
+<Source of={PromoHiLoStories.Default} />

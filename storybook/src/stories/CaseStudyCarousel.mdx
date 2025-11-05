@@ -1,0 +1,68 @@
+import {
+  ArgTypes,
+  Canvas,
+  Title,
+  Meta,
+  Source,
+  Story,
+  Controls,
+} from "@storybook/blocks";
+import * as CaseStudyCarouselStories from "./CaseStudyCarousel.stories";
+
+<Meta of={CaseStudyCarouselStories} />
+<Title>ID50 - Case Study Carousel</Title>
+<div
+class="doc-links"
+>
+  <div>
+    [See Demo](?path=/story/components-casestudycarousel--default-case-study)
+  </div>
+  <div>
+   <p><a href="https://www.figma.com/design/gW1nS52aKSycB2EIEZwV6x/Core-Foundations?node-id=15374-45453&t=GwoIE0uIaBG01Xuv-0" target="_blank" rel="noopener noreferrer" class='mid-link'>Figma</a></p>
+  </div>
+  <div>
+  <p><a href="https://buildguide-edge-r.gpn.saas.dataweavers.io/en-us/case-study-carousel?path=Case+Study+Carousel" target="_blank" rel="noopener noreferrer">Build Guide</a></p>
+  </div>
+</div>
+
+<Story of={CaseStudyCarouselStories.DefaultCaseStudy} />
+
+
+## How to add Case Study Carousel
+
+-	Add a new page or open any existing page where you want to add case study carousel component.
+-	When we click on add a new component on page then one modal is opening **Select a Rendering** - 
+    - Select the **Case Study Carousel** group.
+    -	Select Case Study Carousel component.
+    - <img src="/documentation/CaseStudyCar/showgroup.png" /> 
+-	Create a data source in the data folder or we will select existing one also.
+    - You Can refer to this screenshot : 
+    - <img src="/documentation/CaseStudyCar/datasource.png" />
+-	Click on Title / Detail - to update the text.
+- In this component we have two slick sliders -
+    - In First Slider's Item we have overlay logo and category tag.
+        -	Click on Overlay logo / category - to update the fields. (Same goes for other slider item's)
+    - In Second Slider's Item we have background image or we say logo image , detail , owner name , owner address.
+        - Click on background image / details / owner name / owner address - to update the fields.(Same goes for other slider item's)
+- Click on Individual Content Item to reorder , delete or add the item.Below are steps - 
+    - There are different signs visible if you click on individual item like + sign which is for Add new content item , &#8595; and &#8593; sign for reorder and &#215; sign for delete the content item. (This step is for both the slick sliders)
+- For Editing some fields like Background Color then you need to follow below steps - 
+    - Click on the component in experience editor then you show a **Bar**. Like this - <img src="/documentation/CaseStudyCar/bar.png" />
+    - Select **Bucket** icon from bar.
+    - Then modal is open in that we have different sections.
+        - For Background Color we have **Styling** name Section.
+- If we want to change background color of component then follow these steps - 
+    - Go to styling.
+    - Select Background color variant as per your requirement.
+    - <img src="/documentation/CaseStudyCar/background.png" />
+-	Save and see your page in preview.
+
+
+## Props
+
+
+<ArgTypes of={CaseStudyCarouselStories} />
+
+## Source code
+
+<Source of={CaseStudyCarouselStories.DefaultCaseStudy} />

@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+.sbdocs-title {
+  font-size: 48px !important;
+  font-weight: 300 !important;
+  font-family: "DM Sans", sans-serif !important;
+  line-height: 1 !important;
+}
+
+.imageparallaxtextblock,
+.mediaparallax {
+  height: 200vh;
+  padding: 100px 0;
+}
+
+.document-story .imageparallaxtextblock,
+.document-story .mediaparallax {
+  height: auto;
+  padding: 0;
+}
+
+ol,
+ul {
+  list-style: auto;
+}
+
+.doc-links {
+  display: flex;
+  gap: 10px;
+  font-size: 0.8rem !important;
+  color: #666;
+  margin-top: 0.25rem !important;
+}
+
+.doc-links .mid-link {
+  border-right: 1px solid #ddd;
+  border-left: 1px solid #ddd;
+  padding: 0 10px;
+}

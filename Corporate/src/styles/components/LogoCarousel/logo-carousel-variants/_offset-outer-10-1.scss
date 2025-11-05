@@ -1,0 +1,30 @@
+.offset-outer-10-1 {
+  .image-wrapper {
+    width: map-get(
+      map-get(map-get($gpn-theme-logo-carousel, 'offset-outer-10-1'), 'mobile'),
+      'width'
+    ) !important;
+    height: map-get(
+      map-get(map-get($gpn-theme-logo-carousel, 'offset-outer-10-1'), 'mobile'),
+      'height'
+    ) !important;
+  }
+  .slick-track {
+    gap: map-get(map-get(map-get($gpn-theme-logo-carousel, 'offset-outer-10-1'), 'mobile'), 'gap');
+  }
+  @include media-breakpoint-up(lg) {
+    @include make-col-offset(1, 12);
+    @include make-col(10);
+  }
+
+  @include media-breakpoint-down(md) {
+    .slick-track {
+      .slick-slide {
+        width: map-get(
+          map-get(map-get($gpn-theme-logo-carousel, 'offset-outer-10-1'), 'mobile'),
+          'width'
+        ) !important;
+      }
+    }
+  }
+}

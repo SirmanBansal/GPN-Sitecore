@@ -1,0 +1,146 @@
+.modal {
+  padding: 0 !important; // Require to override default padding
+
+  &::before {
+    content: '';
+    display: block;
+    width: 100%;
+    height: 100%;
+    background-color: map-get($gpn-theme-modal, 'modal-background-mask-color-mobile');
+    position: absolute;
+    z-index: -1;
+
+    @include media-breakpoint-up(lg) {
+      background-color: map-get($gpn-theme-modal, 'modal-background-mask-color-desktop');
+      opacity: 0.6;
+    }
+  }
+
+  .modal-dialog {
+    max-width: map-get($gpn-theme-modal, 'modal-dialog-maxWidth');
+
+    .modal-content {
+      outline: none;
+      border: none;
+      border-radius: 0;
+      background-color: $gpn-theme-white;
+
+      .modal-header {
+        position: relative;
+        width: 100%;
+        height: map-get($gpn-theme-modal, 'modal-header-height');
+        border: none;
+
+        .btn-close {
+          position: absolute;
+          left: auto;
+          top: map-get($gpn-theme-modal, 'close-btn-position', 'top');
+          right: map-get($gpn-theme-modal, 'close-btn-position', 'right');
+          background-image: map-get($gpn-theme-modal, 'close-btn-icon', 'lightMode');
+          width: map-get($gpn-theme-modal, 'close-btn-size', 'width');
+          height: map-get($gpn-theme-modal, 'close-btn-size', 'height');
+          opacity: 1;
+          background-size: cover;
+          background-position: center;
+          background-repeat: no-repeat;
+        }
+      }
+
+      .modal-body {
+        height: map-get($gpn-theme-modal, 'modal-body-height', 'desktop');
+        min-height: max-content;
+
+        > iframe {
+          min-width: 100%;
+          min-height: 100%;
+          background: transparent;
+        }
+
+        .spinner-box {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          min-height: map-get($gpn-theme-modal, 'spinner-box-height');
+
+          .spinner-border {
+            border-left-color: map-get($gpn-theme-modal, 'spinner-border-color', 'lightMode');
+            border-bottom-color: map-get($gpn-theme-modal, 'spinner-border-color', 'lightMode');
+            border-top-color: map-get($gpn-theme-modal, 'spinner-border-color', 'lightMode');
+          }
+        }
+      }
+    }
+  }
+
+  @each $theme, $details in $gpn-theme-colour-themes {
+    @if (is-dark-theme-colour($theme)) {
+      &.bg-#{$theme} {
+        background: transparent !important; //Required to remove the bg-<dark-colors> getting applied on the modal background.
+
+        .modal-dialog {
+          .modal-content {
+            .modal-header {
+              background: map-get($details, 'background');
+              .btn-close {
+                background-image: map-get($gpn-theme-modal, 'close-btn-icon', 'darkMode');
+              }
+            }
+            .modal-body {
+              background: map-get($details, 'background');
+              .spinner-box {
+                .spinner-border {
+                  border-left-color: map-get($gpn-theme-modal, 'spinner-border-color', 'darkMode');
+                  border-bottom-color: map-get(
+                    $gpn-theme-modal,
+                    'spinner-border-color',
+                    'darkMode'
+                  );
+                  border-top-color: map-get($gpn-theme-modal, 'spinner-border-color', 'darkMode');
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  &.split-base-white-theme {
+    &::before {
+      background-color: map-get($gpn-theme-modal, 'split-base-white-theme-background-mobile');
+    }
+
+    @include media-breakpoint-up(lg) {
+      &::before {
+        background-color: map-get($gpn-theme-modal, 'split-base-white-theme-background-desktop');
+      }
+
+      .modal-dialog {
+        .modal-content {
+          .modal-header {
+            background: map-get($gpn-theme-modal, 'split-base-white-theme-modal-background');
+          }
+          .modal-body {
+            background: map-get($gpn-theme-modal, 'split-base-white-theme-modal-background');
+          }
+        }
+      }
+    }
+  }
+
+  @include media-breakpoint-down(md) {
+    .modal-dialog {
+      margin: 0;
+
+      .modal-content {
+        .modal-body {
+          height: map-get($gpn-theme-modal, 'modal-body-height', 'tablet');
+        }
+      }
+    }
+  }
+}
+
+.modal-open {
+  display: block;
+}

@@ -1,0 +1,29 @@
+.xtrasmall-8x {
+  .image-wrapper {
+    width: map-get(
+      map-get(map-get($gpn-theme-logo-carousel, 'xtrasmall-8x'), 'mobile'),
+      'width'
+    ) !important;
+    height: map-get(
+      map-get(map-get($gpn-theme-logo-carousel, 'xtrasmall-8x'), 'mobile'),
+      'height'
+    ) !important;
+  }
+  .slick-track {
+    gap: map-get(map-get(map-get($gpn-theme-logo-carousel, 'xtrasmall-8x'), 'mobile'), 'gap');
+    @include media-breakpoint-up(md) {
+      gap: map-get(map-get(map-get($gpn-theme-logo-carousel, 'xtrasmall-8x'), 'tablet'), 'gap');
+    }
+  }
+
+  @include media-breakpoint-down(md) {
+    .slick-track {
+      .slick-slide {
+        width: map-get(
+          map-get(map-get($gpn-theme-logo-carousel, 'xtrasmall-8x'), 'mobile'),
+          'width'
+        ) !important;
+      }
+    }
+  }
+}

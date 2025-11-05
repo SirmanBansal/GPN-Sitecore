@@ -1,0 +1,77 @@
+import {
+  ArgTypes,
+  Canvas,
+  Title,
+  Meta,
+  Source,
+  Story,
+  Controls,
+} from "@storybook/blocks";
+import * as FormInPageStories from "./FormInPage.stories";
+
+<Meta of={FormInPageStories} />
+<Title>ID12 - Form In Page</Title>
+<div
+class="doc-links"
+>
+  <div>
+    [See Demo](?path=/story/components-forminpage--wide-form-in-page)
+  </div>
+  <div>
+   <p><a href="https://www.figma.com/design/gW1nS52aKSycB2EIEZwV6x/Core-Foundations?node-id=4067-10682&m=dev" target="_blank" rel="noopener noreferrer" class='mid-link'>Figma</a></p>
+  </div>
+  <div>
+  <p><a href="#currently_not_available_prod_url" target="_blank" rel="noopener noreferrer">Build Guide</a></p>
+  </div>
+</div>
+
+<Story of={FormInPageStories.WideFormInPage} />
+
+## How to add Form In Page
+
+-	Add a new page or open any existing page where you want to add Form In Page.
+-	When we click on add a new component on page then one modal is opening **Select a Rendering** - 
+    - Select the **Forms** group.
+    -	Select Form In Page component.
+    - <img src="/documentation/FormInPage/showgroup.png" />
+-	Create a data source in the data folder or we will select existing one also.
+    - You can refer to this screenshot : 
+    - <img src="/documentation/FormInPage/datasource.png" />
+-	Click on Title / Tag (only for wide variant) / Detail - to update the Text     
+- For Editing some fields like form section background color , background color , font sizes and variant of component then you need to follow below steps - 
+    - Click on the component in experience editor then you show a **Bar**. Like this - <img src="/documentation/FormInPage/bar.png" />
+    - Select **Bucket** icon from bar.
+    - Then modal is open in that we have different sections.
+        - For Form Section Background Color, Background Color and variants we have **Styling** name Section.
+        - For Font Size Change we have **Form Overrides** name Section.
+- If we want to change Title / Tag / Details font sizes - 
+    - Go to Component Form Overrides Section.
+    - Select as per your requirement we have some options  xxs, xs, sm, md, lg, xl, xxl.
+    - <img src="/documentation/fontsize.png" />          
+- If we want to change background color and variant of component then follow these steps - 
+    - Go to styling.
+    - Select Background color variant as per your requirement.
+    - Select Form Section Background color variant as per your requirement.
+    - <img src="/documentation/FormInPage/background.png" />
+    - Select any variant from the dropdown list.
+      - <img src="/documentation/FormInPage/defvar.png" /> 
+- When you select variant and save the changes. Then you see some placeholders.
+-	When we click on placeholders and then you see there is one option to add a new component on page click on that then one modal is opening **Select a Rendering** - 
+    - Select the **Forms** group.
+    -	Select Headless Form component.
+    - <img src="/documentation/FormInPage/showgroup2.png" /> 
+-	After adding headless form we need to add **form** in the component. For that please follow these steps - 
+    - Just go on the datasource section in properties and click on the browse to choose the form.
+    - Then you see different forms as per your requirement select one.
+    - You Can refer to this screenshot : <img src="/documentation/FormInPage/datasource3.png" /> 
+    - **Same Steps follow if you want to change the form**.     
+-	Save and see your page in preview.
+
+## Props
+
+
+<ArgTypes of={FormInPageStories} />
+
+## Source code
+
+<Source of={FormInPageStories.WideFormInPage} />

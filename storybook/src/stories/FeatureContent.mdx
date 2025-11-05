@@ -1,0 +1,65 @@
+import {
+  ArgTypes,
+  Canvas,
+  Title,
+  Meta,
+  Source,
+  Story,
+  Controls,
+} from "@storybook/blocks";
+import * as FeatureContentStories from "./FeatureContent.stories";
+
+<Meta of={FeatureContentStories} />
+<Title>ID36 - Feature Content</Title>
+<div
+class="doc-links"
+>
+  <div>
+    [See Demo](?path=/story/components-featurecontent--default)
+  </div>
+  <div>
+   <p><a href="https://www.figma.com/design/gW1nS52aKSycB2EIEZwV6x/Core-Foundations?node-id=4083-30469&t=YkkHOKlUjkMnndQK-0" target="_blank" rel="noopener noreferrer" class='mid-link'>Figma</a></p>
+  </div>
+  <div>
+  <p><a href="https://buildguide-edge-r.gpn.saas.dataweavers.io/en-us/Charts/Feature%20content" target="_blank" rel="noopener noreferrer">Build Guide</a></p>
+  </div>
+</div>
+
+<Story of={FeatureContentStories.Default} />
+
+## How to add Feature content
+
+-	Add a new page or open any existing page where you want to add Feature Content component.
+-	When we click on add a new component on page then one modal is opening **Select a Rendering** - 
+    - Select the **Feature Content** group.
+    - Select Feature Content component
+    - <img src="/documentation/FeatureContent/showgroup.png" />
+-	Create a data source in the data folder or we will select existing one also.
+    - You can refer to this screenshot : 
+    - <img src="/documentation/FeatureContent/datasource.png" />
+-	Click on Title / Tag / Brow / Details- to update the Text
+- In Right section, Click on ChartTitle / ChartTag / ChartRTE / ChartFootNote - to update the field.
+- For Editing some fields like font size of text and background color of component then you need to follow below steps - 
+    - Click on the component in experience editor then you show a **Bar**. Like this - <img src="/documentation/FeatureContent/bar.png" />
+    - Select **Bucket** icon from bar.
+    - Then modal is open in that we have different sections.
+        - For Background Color we have **Styling** name Section.
+        - For Font Size Change we have **Form Overrides** name Section.
+- If we want to change **Background Color** then follow these steps - 
+    - Go to styling.
+    - Select Background Color as per your choice.
+    - <img src="/documentation/FeatureContent/background.png" />
+- If we want to change Title / Tag / Details font sizes - 
+    - Go to Component Form Overrides Section.
+    - Select as per your requirement we have some options  xxs, xs, sm, md, lg, xl, xxl.
+    - <img src="/documentation/fontsize.png" />
+-	Save and see your page in preview.
+
+## Props
+
+
+<ArgTypes of={FeatureContentStories} />
+
+## Source code
+
+<Source of={FeatureContentStories.Default} />

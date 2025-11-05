@@ -1,0 +1,38 @@
+.logo-carousel {
+  @include gpn-spacing('padding-top' 'padding-bottom', 'xxl');
+
+  .logo-carousel_container {
+    @include make-col(12);
+
+    .image-wrapper {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto;
+      aspect-ratio: map-get($gpn-theme-logo-carousel, 'aspect-ratio');
+
+      img {
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+      }
+    }
+
+    .slick-track {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      .slick-slide {
+        display: flex;
+        height: auto;
+        align-items: center;
+        justify-content: center;
+      }
+    }
+  }
+
+  @import './logo-carousel-variants/variants.scss';
+}

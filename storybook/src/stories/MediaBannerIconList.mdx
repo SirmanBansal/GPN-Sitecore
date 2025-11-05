@@ -1,0 +1,72 @@
+import {
+  ArgTypes,
+  Canvas,
+  Title,
+  Meta,
+  Source,
+  Story,
+  Controls,
+} from "@storybook/blocks";
+import * as MediaBannerIconListStories from "./MediaBannerIconList.stories";
+
+<Meta of={MediaBannerIconListStories} />
+<Title>ID11 - Media Banner Icon List</Title>
+<div
+class="doc-links"
+>
+  <div>
+    [See Demo](?path=/story/components-media-banner-icon-list--default-media-banner-icon-list)
+  </div>
+  <div>
+   <p><a href="#Not_available_in_user_story" target="_blank" rel="noopener noreferrer" class='mid-link'>Figma</a></p>
+  </div>
+  <div>
+  <p><a href="https://buildguide-edge-r.gpn.saas.dataweavers.io/en-us/banners/media-banner-icon-list" target="_blank" rel="noopener noreferrer">Build Guide</a></p>
+  </div>
+</div>
+
+<Story of={MediaBannerIconListStories.DefaultMediaBannerIconList} />
+
+
+## How to add Media Banner Icon List
+
+-	Add a new page or open any existing page where you want to add media banner icon list
+-	When we click on add a new component on page then one modal is opening **Select a Rendering** - 
+    - Select the **Banner** group.
+    - Select Media Banner Icon list component.
+    - <img src="/documentation/MediaBannerIconList/showgroup.png" /> 
+-	Create a data source in the data folder or we will select existing one also.
+    - You Can refer to this screenshot : 
+    - <img src="/documentation/MediaBannerIconList/datasource.png" />
+-	Click on  Title / Tag / Icon Title / Icon Tag - to update the text
+-	Click on main image - to update the image.Please follow this steps -  
+    - Click on image then you show some bar where some options are present like 
+        - First option is for **Choose a image**
+        - Second option is for **Modify image appearance**
+        - Third option is for **Remove the image**
+        - Select option as per your requirement <img src="/documentation/MediaBannerIconList/mainimage.png" />
+    - If you want to update the image , choose first option then modal is open where you will be able to edit image and choose any image as per your choice.<img src="/documentation/chooseimage.png" />
+-	For Re-ordering CTA'S we need to follow these steps - 
+    - Click on any CTA which we need to re order. 
+    - Then one bar is open named **MOVE CTA ITEM**.
+    - You see two  &#8595; and &#8593; for moving cta up or down. Just select as per your requirement.Please refer this screenshot. <img src="/documentation/MediaBannerIconList/movecta.png" />
+- For editing some fields like  background color and image variant  then you need to follow below steps - 
+    - Click on the component in experience editor then you show a **Bar**. Like this - <img src="/documentation/MediaBannerIconList/bar.png" />
+    - Select **Bucket** icon from bar.
+    - Then modal is open in that we have different sections.
+        - For background color and image variant we have **Styling** name section.
+- If we want to change background color and ImageVariant then follow these steps - 
+    - Go to styling.
+    - Select background color variant as per your requirement.    
+    - Select any image variant as per your choice - 
+    - <img src="/documentation/MediaBannerIconList/background.png" />
+- Save and see your page in preview.
+
+## Props
+
+
+<ArgTypes of={MediaBannerIconListStories} />
+
+## Source code
+
+<Source of={MediaBannerIconListStories.DefaultMediaBannerIconList} /> 

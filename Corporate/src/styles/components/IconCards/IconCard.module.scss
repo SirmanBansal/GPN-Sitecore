@@ -1,0 +1,140 @@
+.icon-card-component {
+  @include gpn-spacing([ 'padding-top', 'padding-bottom'], 'lg');
+
+  .container {
+    display: flex;
+    flex-direction: column;
+    gap: gpn-spacing-size('sm', 'xxl');
+    align-items: center;
+    .list-title {
+      @extend %h-md;
+    }
+  }
+
+  .icon-card-row {
+    justify-content: center;
+
+    .icon-card-wrapper {
+      .icon-card {
+        &.ec-clickable-card {
+          cursor: pointer;
+        }
+
+        .media-section {
+          @include gpn-spacing([ 'margin-bottom'], 'sm');
+          display: flex;
+          justify-content: center;
+
+          .icon-image {
+            width: px-to-rem(256);
+            height: px-to-rem(160);
+          }
+          svg {
+            width: px-to-rem(96);
+            height: px-to-rem(96);
+          }
+        }
+
+        .copy-section {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          text-align: center;
+          gap: gpn-spacing-size('sm', 'xs');
+
+          .title {
+            @extend %h-sm;
+          }
+
+          .details {
+            @extend %p-sm;
+            @include gpn-spacing([ 'margin-bottom'], 'xs');
+          }
+        }
+      }
+
+      &.two-in-row {
+        @include make-col(12);
+
+        @include media-breakpoint-up(md) {
+          @include make-col(6);
+        }
+
+        @include media-breakpoint-up(lg) {
+          @include make-col(4);
+
+          &:nth-child(odd) {
+            margin-left: 16.66666667%;
+          }
+
+          &:nth-child(even) {
+            margin-right: auto;
+          }
+        }
+      }
+
+      &.left-icon {
+        .media-section {
+          justify-content: center;
+
+          @include media-breakpoint-up(md) {
+            justify-content: left;
+          }
+        }
+      }
+
+      &.horizontal-icon {
+        .icon-card {
+          @include media-breakpoint-up(md) {
+            display: flex;
+          }
+
+          .media-section {
+            justify-content: left;
+          }
+        }
+      }
+
+      &.three-in-row {
+        @include make-col(12);
+
+        @include media-breakpoint-up(md) {
+          @include make-col(6);
+        }
+
+        @include media-breakpoint-up(lg) {
+          @include make-col(4);
+        }
+      }
+
+      &.four-in-row {
+        @include make-col(12);
+
+        @include media-breakpoint-up(md) {
+          @include make-col(6);
+        }
+
+        @include media-breakpoint-up(lg) {
+          @include make-col(3);
+        }
+      }
+    }
+  }
+
+  @each $theme, $colour in $gpn-theme-colour-themes {
+    @if is-dark-theme-colour($theme) {
+      &.bg-#{$theme} {
+        .icon-card-wrapper {
+          .copy-section {
+            .details {
+              color: map-get($colour, 'text-on-dark-theme');
+            }
+          }
+        }
+      }
+    }
+  }
+
+  @import '../../styles/clickable-cards/background';
+}

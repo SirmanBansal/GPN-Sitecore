@@ -1,0 +1,67 @@
+import {
+  ArgTypes,
+  Canvas,
+  Title,
+  Meta,
+  Source,
+  Story,
+  Controls,
+} from "@storybook/blocks";
+import * as CopyBannerStories from "./CopyBanner.stories";
+
+<Meta of={CopyBannerStories} />
+<Title>ID15 - Copy Banner</Title>
+<div
+class="doc-links"
+>
+  <div>
+    [See Demo](?path=/story/components-copybanner--dynamic-copy-banner)
+  </div>
+  <div>
+   <p><a href="https://www.figma.com/design/gW1nS52aKSycB2EIEZwV6x/Core-Foundations?node-id=6383-76012&node-type=canvas&t=WJTbEn4BMM32EBru-0" target="_blank" rel="noopener noreferrer" class='mid-link'>Figma</a></p>
+  </div>
+  <div>
+  <p><a href="https://buildguide-edge-r.gpn.saas.dataweavers.io/en-us/banners/copy-banner" target="_blank" rel="noopener noreferrer">Build Guide</a></p>
+  </div>
+</div>
+
+<Story of={CopyBannerStories.DynamicCopyBanner} />
+
+## How to add copy banner
+-	Add a new page or open any existing page where you want to add copy banner component.
+-	When we click on add a new component on page then one modal is opening **Select a Rendering** - 
+    - Select the **Copy Banner** group.
+    - Select Copy Banner component
+    - <img src="/documentation/CopyBanner/showgroup.png" />
+-	Create a data source in the data folder or we will select existing one also.
+    - You can refer to this screenshot : 
+    - <img src="/documentation/CopyBanner/datasource.png" />
+-	Click on Title / Tag / Details - to update the text
+-	Click on MainImage - to update the image
+- For editing some fields like font size of text , padding and background color of component then you need to follow below steps - 
+    - Click on the component in experience editor then you show a **Bar**. like this - <img src="/documentation/CopyBanner/bar.png" />
+    - Select **Bucket** icon from bar.
+    - Then modal is open in that we have different sections.
+        - For background color and padding we have **Styling** name Section.
+        - For font size change we have **Copy Overrides** name Section.
+- If we want to change **Background Color and Padding** then follow these steps - 
+    - Go to styling.
+    - Select background color as per your choice. <img src="/documentation/CopyBanner/background.png" />
+    - Select padding value as per your requirement. We have two dropdown for padding.
+      - Padding top : If we want to add some space above the content.
+      - Padding bottom : If we want to add some space below the content.
+      - We have some options in that dropdown xxs, xs, sm, md, lg, xl, xxl.<img src="/documentation/CopyBanner/padding.png" />
+- If we want to change Title / Tag / Details font sizes - 
+    - Go to component copy overrides section.
+    - Select as per your requirement we have some options  xxs, xs, sm, md, lg, xl, xxl.
+    - <img src="/documentation/fontsize.png" />
+-	Save and see your page in preview.
+
+## Props
+
+
+<ArgTypes of={CopyBannerStories} />
+
+## Source code
+
+<Source of={CopyBannerStories.DynamicCopyBanner} />

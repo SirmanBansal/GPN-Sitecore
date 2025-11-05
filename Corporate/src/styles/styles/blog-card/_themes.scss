@@ -1,0 +1,9 @@
+@each $theme, $details in $gpn-theme-colour-themes {
+  &.bg-#{$theme},
+  .bg-#{$theme} & {
+    .breadcrumb-text .tag,
+    .breadcrumb-text .tag a {
+      color: get-theme-colour-for($theme, $details) !important;
+    }
+  }
+}

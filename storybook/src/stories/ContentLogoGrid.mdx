@@ -1,0 +1,76 @@
+import {
+  ArgTypes,
+  Canvas,
+  Title,
+  Meta,
+  Source,
+  Story,
+  Controls,
+} from "@storybook/blocks";
+import * as ContentLogoGridStories from "./ContentLogoGrid.stories";
+
+<Meta of={ContentLogoGridStories} />
+<Title>ID46 - Content Logo Grid</Title>
+<div
+class="doc-links"
+>
+  <div>
+    [See Demo](?path=/story/components-contentlogogrid--default)
+  </div>
+  <div>
+   <p><a href="https://www.figma.com/design/gW1nS52aKSycB2EIEZwV6x/Core-Foundations?node-id=4079-23982&t=6gFCOrwziJKpaztR-0" target="_blank" rel="noopener noreferrer" class='mid-link'>Figma</a></p>
+  </div>
+  <div>
+  <p><a href="https://buildguide-edge-r.gpn.saas.dataweavers.io/en-us/Content-Logo-Grid" target="_blank" rel="noopener noreferrer">Build Guide</a></p>
+  </div>
+</div>
+
+<Story of={ContentLogoGridStories.Default} />
+
+## How to add Content Logo Grid : 
+
+- Add a new page or open any existing page where you want to add Content Logo Grid component
+- When we click on add a new component on page then one modal is opening **Select a Rendering** - 
+    - Select the **Content Logo Grid** group.
+    -	Select Content Logo Grid component
+    - <img src="/documentation/ContentLogoGrid/showgroup.png" />
+- Create a data source in the data folder or we will select existing one also.
+    - You can refer to this screenshot : 
+    - <img src="/documentation/ContentLogoGrid/datasource.png" />
+- Click on Title / Detail - to update the Text
+- For update the image. Please follow this steps - 
+    - Click on main image then you show some bar where some options are present like 
+        - First option is for **Choose a image**
+        - Second option is for **Modify image appearance**
+        - Third option is for **Remove the image**
+        - Select option as per your requirement <img src="/documentation/ContentLogoGrid/mainimage.png" />
+    - If you want to update the image , choose first option then modal is open where you will be able to edit image and choose any image as per your choice.<img src="/documentation/chooseimage.png" />
+- For reorder , delete or add the logo image.Please follow below steps - 
+    - When we click on above the image.
+    - You see one bar named **Move Logo Image**
+    - There are different signs visible on Bar like + sign which is for Add new image , &#8595; and &#8593; sign for reorder and &#215; sign for delete the image.
+    - You can refer this image : <img src="/documentation/ContentLogoGrid/movelogo.png" />
+- For Editing some fields like font size of text and background color of component then you need to follow below steps - 
+    - Click on the component in experience editor then you show a **Bar**. Like this - <img src="/documentation/ContentLogoGrid/bar.png" />
+    - Select **Bucket** icon from bar.
+    - Then modal is open in that we have different sections.
+        - For Background Color we have **Styling** name Section.
+        - For Font Size Change we have **Copy Overrides** name Section.
+- If we want to change background color of component then follow these steps - 
+    - Go to styling.
+    -	Select Background Color Variant as per your choice.
+    - <img src="/documentation/ContentLogoGrid/background.png" />
+- If we want to change Title / Detail font sizes - 
+    - Go to Component Copy Overrides Section.
+    - Select as per your requirement we have some options  xxs, xs, sm, md, lg, xl, xxl.
+    - <img src="/documentation/fontsize.png" />
+-	Save and see your page in preview.
+
+## Props
+
+
+<ArgTypes of={ContentLogoGridStories} />
+
+## Source code
+
+<Source of={ContentLogoGridStories.Default} />

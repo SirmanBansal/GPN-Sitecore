@@ -1,0 +1,54 @@
+&.tall-wide-video {
+  .container-fluid {
+    position: relative;
+    display: flex;
+    align-items: center;
+    color: map-get($gpn-theme-heroes, 'l1-tall-wide-container-color');
+    height: map-get($gpn-theme-heroes, 'l1-tall-wide-mobile-height');
+    padding: 0;
+    @include media-breakpoint-up(md) {
+      height: map-get($gpn-theme-heroes, 'l1-tall-wide-container-height');
+    }
+
+    .background-video {
+      position: absolute;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .container {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100%;
+    }
+
+    .media-section {
+      position: absolute;
+      height: 100%;
+      width: 100%;
+      overflow: hidden;
+      z-index: $gpn-theme-zindex-heroes-media;
+    }
+
+    .hero-container {
+      @include make-col(12);
+      @include media-breakpoint-up(md) {
+        @include make-col(8);
+      }
+
+      .copy-section {
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+
+        .title {
+          @extend %h-xxl; //figma it is mentioned [web/heading/xxl display]
+          font-weight: $gpn-theme-font-weight-bold;
+        }
+      }
+    }
+  }
+}

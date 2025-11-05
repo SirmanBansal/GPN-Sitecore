@@ -1,0 +1,218 @@
+.footer {
+  @include gpn-spacing([ 'padding-top', 'padding-bottom'], 'xxl');
+
+  .first-row {
+    display: flex;
+    flex-direction: column;
+    @include gpn-spacing([ 'row-gap'], 'xxl');
+
+    @include media-breakpoint-up(md) {
+      flex-direction: row;
+    }
+  }
+
+  // layout
+  .logo-column {
+    @include make-col(12);
+    @include media-breakpoint-up(lg) {
+      @include make-col(4);
+    }
+  }
+
+  .links-column {
+    @include make-col(12);
+    @include media-breakpoint-up(md) {
+      @include make-col(6);
+    }
+    @include media-breakpoint-up(lg) {
+      @include make-col(4);
+    }
+
+    .first-set-links,
+    .second-set-links {
+      @include make-col(12);
+      @include media-breakpoint-up(lg) {
+        @include make-col(6);
+      }
+    }
+  }
+
+  .cta-column {
+    @include make-col(12);
+    @include media-breakpoint-up(md) {
+      @include make-col(3);
+    }
+    @include media-breakpoint-up(lg) {
+      @include make-col(2);
+    }
+  }
+
+  .social-column {
+    @include make-col(12);
+    @include media-breakpoint-up(md) {
+      @include make-col(3);
+    }
+    @include media-breakpoint-up(lg) {
+      @include make-col(2);
+    }
+  }
+
+  .middle-content-section {
+    .left-column,
+    .middle-column,
+    .right-column {
+      @include make-col(12);
+      @include media-breakpoint-up(lg) {
+        @include make-col(4);
+      }
+    }
+  }
+  // end layout
+
+  hr {
+    @include gpn-spacing([ 'margin-top', 'margin-bottom'], 'md');
+    color: $gpn-theme-black;
+  }
+
+  .logo-column {
+    display: flex;
+    flex-direction: column;
+    @include gpn-spacing('gap', 'md');
+
+    img {
+      max-width: 100%;
+    }
+  }
+
+  .links-column,
+  .social-column {
+    ul {
+      padding-left: unset;
+      list-style: none;
+
+      li {
+        font-size: $gpn-theme-p-xs-font-size;
+        @include gpn-spacing('margin-bottom', 'xxs');
+      }
+    }
+    a {
+      text-decoration: none;
+    }
+
+    .second-set-links {
+      margin-top: gpn-spacing-size('md', 'sm');
+
+      @include media-breakpoint-up(lg) {
+        margin-top: 0;
+      }
+    }
+  }
+
+  .social-column {
+    display: flex;
+    flex-direction: column;
+    @include gpn-spacing('gap', 'md');
+  }
+
+  .social-links {
+    img {
+      vertical-align: middle;
+      @include gpn-spacing([ 'margin-right'], 'xxs');
+    }
+
+    .image-text-container {
+      display: flex;
+      align-items: center;
+    }
+  }
+
+  p,
+  span {
+    @extend %p-xs;
+  }
+
+  .middle-content-section {
+    p {
+      @extend %p-md;
+      @include gpn-spacing([ 'margin-bottom'], 'xs');
+    }
+
+    .title {
+      @include gpn-spacing([ 'margin-bottom'], 'xs');
+    }
+
+    gap: $grid-gutter-width;
+    @include media-breakpoint-up(lg) {
+      gap: unset;
+    }
+  }
+
+  .column-title,
+  .cta-title {
+    @extend %h-footer;
+    @include gpn-spacing('margin-bottom', 'sm');
+  }
+
+  .subscribe-cta-text {
+    @extend %p-xs;
+    p {
+      display: inline;
+    }
+
+    a {
+      @include gpn-spacing([ 'margin-left'], 'xxs');
+    }
+  }
+
+  .disclaimer {
+    p {
+      @include gpn-spacing([ 'margin-bottom'], 'xs');
+    }
+  }
+
+  .copyright-container {
+    .links {
+      @include gpn-spacing('margin-left', 'xs');
+
+      @include media-breakpoint-down(sm) {
+        display: block;
+        @include gpn-spacing([ 'margin-top'], 'xxs');
+      }
+    }
+  }
+}
+
+@each $theme, $details in $gpn-theme-colour-themes {
+  .bg-#{$theme} {
+    $textColour: map-get($details, 'text');
+    $linkColour: map-get($details, 'text');
+    $linkHoverColour: lighten($linkColour, 30%);
+
+    @if (is-dark-theme-colour($theme)) {
+      $linkHoverColour: darken($linkColour, 30%);
+    }
+
+    hr {
+      color: map-get($details, 'text');
+    }
+
+    .links-column,
+    .social-column,
+    .middle-content-section {
+      a,
+      a > span,
+      p a,
+      a:not(.btn):not(.link-glow) {
+        @include footerlink($linkColour, $linkHoverColour);
+      }
+    }
+
+    .copyright-container {
+      a,
+      a > span,
+      a:not(.btn):not(.link-glow) {
+        @include link($linkColour, $linkHoverColour);
+      }
+    }
+  }
+}

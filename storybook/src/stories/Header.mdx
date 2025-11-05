@@ -1,0 +1,98 @@
+import {
+  ArgTypes,
+  Canvas,
+  Title,
+  Meta,
+  Source,
+  Story,
+  Controls,
+} from "@storybook/blocks";
+import * as HeaderStories from "./Header.stories";
+
+<Meta of={HeaderStories} />
+<Title>ID2 - Header</Title>
+<div
+class="doc-links"
+>
+  <div>
+    [See Demo](?path=/story/components-header--default-header)
+  </div>
+  <div>
+   <p><a href="https://www.figma.com/design/gW1nS52aKSycB2EIEZwV6x/Core-Foundations?node-id=6393-76241" target="_blank" rel="noopener noreferrer" class='mid-link'>Figma</a></p>
+  </div>
+  <div>
+  <p><a href="https://buildguide-edge-r.gpn.saas.dataweavers.io/en-us" target="_blank" rel="noopener noreferrer">Build Guide</a></p>
+  </div>
+</div>
+
+# Header <img src="/documentation/Header/Header.png" />
+# Sticky Header <img src="/documentation/Header/StickyHeader.png" />
+# Main Menu <img src="/documentation/Header/MenuHeader.png" />
+
+## How to add header in partial design
+
+- This header component  is a common component which adds on every page we created.So we need to add this header component in **Partial Design**.
+- Steps to add header component in partial design 
+  - First create one partial design in **Partial Design** folder in presentation.<img src="/documentation/Header/partialdesign.png" />
+  -	When we click on add a new component on page then one modal is opening **Select a Rendering** - 
+    - Select the **layout** group.
+    - Select **Header** component
+    - <img src="/documentation/Header/showgroup.png" />
+  -	Create a data source in the data folder or we will select existing one also and add placeholder value.
+    - As we know this is header component so we need to add header placeholder i.e. **gpn-headless-header**.
+    - You can refer to this screenshot : 
+    - <img src="/documentation/Header/datasource.png" />  
+- Click on image - to update/add the header logo.
+- For header variant then you need to follow below steps - 
+    - Click on the component in experience editor then you show a **Bar**. Like this - <img src="/documentation/Header/bar.png" />
+    - Select **Bucket** icon from bar.
+    - Then modal is open in that we have different sections.
+        - For variant change we have **Styling** name Section.
+- If we want to change **Component Variant** then follow these steps - 
+    - Go to styling.
+    - Select header variant as per your choice.
+    - <img src="/documentation/Header/variant.png" />
+- In Header we have differnt fields like logo , main menu , utility menu , language switcher , cta , search and alert banner.
+  - If you want to edit these fields. Go to datasource folder in content editor.
+    - Logo <img src="/documentation/Header/logo.png" />  
+    - Menus <img src="/documentation/Header/menus.png" />  
+    - Search List <img src="/documentation/Header/searchlist.png" />  
+    - Alert Banner <img src="/documentation/Header/alertbannersec.png" /> 
+  - In that datasource folder we have all this fields so as per requirement we will edit these fields from content editor and we also edit these fields from experience editor
+    - Edit these fields as per your requirement. <img src="/documentation/Header/ec.png" />    
+- In header we have one major component that is **Alert Banner**.
+  - Steps to create alert banner:
+    - Just add alert banner on right click of datasource folder. <img src="/documentation/Header/alertbanner.png" />
+  - In alert banner we have different fields like 
+    - CTA : In that we have different fields like link , title , modal etc. <img src="/documentation/Header/alertcta.png" />
+    - Alert Banner : In that we have different fields Like
+      - Alert banner text
+      - Time to reset Alert Banner
+      - Start time for Banner
+      - End time for Banner <img src="/documentation/Header/morealert1.png" /> 
+      - Left image
+      - Right image <img src="/documentation/Header/morealert2.png" /> 
+      - Mobile image
+      - Alert background 
+      - Check box for second variant <img src="/documentation/Header/morealert3.png" /> 
+- Save your changes and see partial design in preview.   
+
+### How to add header partial design in page design
+
+- For adding header in the page design. Just follow this simple steps:
+  - Go to page design dolder in presentation.
+  - Right click on folder page design and add one page design. <img src="/documentation/Header/pagedesign.png" />
+  - In page design there is one **Designing Section** in that we have one field named **partial design** where we need to add header partial design.<img src="/documentation/Header/partial.png" />
+- For template to design mappping just click on page design folder then you see some fields related to mapping.Add page design as per requirement. <img src="/documentation/Header/template.png" />
+- Save your changes.
+- So this is the all steps to add header in pages.
+
+
+## Props
+
+
+<ArgTypes of={HeaderStories} />
+
+## Source code
+
+<Source of={HeaderStories.DefaultHeader} />

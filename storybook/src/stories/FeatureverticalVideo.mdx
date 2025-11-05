@@ -1,0 +1,68 @@
+import {
+  ArgTypes,
+  Canvas,
+  Title,
+  Meta,
+  Source,
+  Story,
+  Controls,
+} from "@storybook/blocks";
+import * as FeatureVerticalVideoStories from "./FeatureverticalVideo.stories";
+
+<Meta of={FeatureVerticalVideoStories} />
+<Title>ID37 - Feature Vertical Video</Title>
+<div
+class="doc-links"
+>
+  <div>
+    [See Demo](?path=/story/components-featureverticalvideo--dynamic-feature-vertical-video)
+  </div>
+  <div>
+   <p><a href="https://www.figma.com/design/gW1nS52aKSycB2EIEZwV6x/Core-Foundations?node-id=6768-55877&t=1MIhJhwKbRpHZcCb-0" target="_blank" rel="noopener noreferrer" class='mid-link'>Figma</a></p>
+  </div>
+  <div>
+  <p><a href="not-available-currently" target="_blank" rel="noopener noreferrer">Build Guide</a></p>
+  </div>
+</div>
+
+<Story of={FeatureVerticalVideoStories.DynamicFeatureVerticalVideo} />
+
+## How to add Feature Vertical Video
+
+-	Add a new page or open any existing page where you want to add Feature Vertical Video component.
+-	When we click on add a new component on page then one modal is opening **Select a Rendering** - 
+    - Select the **Feature Vertical Video** group.
+    - Select Feature Vertical Video component
+    - <img src="/documentation/FeatureVertical/showgroup.png" />
+-	Create a data source in the data folder or we will select existing one also.
+    - You can refer to this screenshot : 
+    - <img src="/documentation/FeatureVertical/datasource.png" />
+-	Click on Title / Tag / Subtitle / Details- to update the Text
+-	Click on Edit Video - to update the Image / Video. Please follow these steps to edit video -
+    - When you click on video you see one bar in that one **edit/pencil** icon is there.<img src="/documentation/FeatureVertical/editvideo1.png" />
+    - Just click on that and you see some options to add or edit the video. <img src="/documentation/FeatureVertical/editvideo.png" />
+- For Editing some fields like font size of text and background color of component then you need to follow below steps - 
+    - Click on the component in experience editor then you show a **Bar**. Like this - <img src="/documentation/FeatureVertical/bar.png" />
+    - Select **Bucket** icon from bar.
+    - Then modal is open in that we have different sections.
+        - For Background Color we have **Styling** name Section.
+        - For Font Size Change we have **Form Overrides** name Section.
+- If we want to change **Background Color** then follow these steps - 
+    - Go to styling.
+    - Select Background Color as per your choice.
+    - <img src="/documentation/FeaturedHero/background.png" />
+- If we want to change Title / Tag / Deatils font sizes - 
+    - Go to Component Form Overrides Section.
+    - Select as per your requirement we have some options  xxs, xs, sm, md, lg, xl, xxl.
+    - <img src="/documentation/fontsize.png" />
+-	Save and see your page in preview.
+
+
+## Props
+
+
+<ArgTypes of={FeatureVerticalVideoStories} />
+
+## Source code
+
+<Source of={FeatureVerticalVideoStories.DynamicFeatureVerticalVideo} />

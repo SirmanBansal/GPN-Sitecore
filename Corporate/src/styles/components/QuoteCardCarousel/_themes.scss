@@ -1,0 +1,14 @@
+@each $theme, $details in $gpn-theme-colours {
+  $quoteCardTheme: map-get($gpn-theme-quote-cards, $theme);
+  @if $quoteCardTheme != null {
+    &.bg-#{$theme} {
+      .slick-dots {
+        li {
+          button {
+            background-color: map-get($quoteCardTheme, 'background');
+          }
+        }
+      }
+    }
+  }
+}

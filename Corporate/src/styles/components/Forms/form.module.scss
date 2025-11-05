@@ -1,0 +1,120 @@
+form.sitecore-forms {
+  .form-errors {
+    display: none;
+  }
+
+  .form-control {
+    @extend %p-sm;
+    height: map-get($gpn-theme-forms, 'form-input-box-height');
+    border: 1px solid map-get($gpn-theme-forms, 'form-control-border-color');
+    border-radius: map-get($gpn-theme-forms, 'form-input-box-radius');
+    padding: map-get($gpn-theme-forms, 'form-group-padding-top-bottom')
+      map-get($gpn-theme-forms, 'form-group-padding-left-right');
+
+    &:focus {
+      border: 2px solid map-get($gpn-theme-forms, 'form-control-border-color-focus');
+    }
+
+    &.custom-select {
+      background: map-get($gpn-theme-forms, 'dropdown-bg-color') $gpn-theme-icon-nav-down-base
+        map-get($gpn-theme-forms, 'dropdown-background-posiion');
+      appearance: none;
+      padding: map-get($gpn-theme-forms, 'form-group-padding-top-bottom')
+        map-get($gpn-theme-forms, 'form-group-padding-left-right');
+
+      //List Box or Multi select
+      &[size] {
+        height: auto;
+      }
+
+      option {
+        background-color: map-get($gpn-theme-forms, 'dropdown-bg-color');
+      }
+    }
+  }
+
+  label {
+    display: flex;
+    @extend %label-xs-bold;
+    gap: gpn-spacing-size('sm', 'xs');
+    @include gpn-spacing('margin-bottom', 'xxxs');
+
+    input[type='checkbox'] {
+      width: map-get($gpn-theme-forms, 'checkbox-input-width');
+      height: map-get($gpn-theme-forms, 'checkbox-input-height');
+    }
+
+    input[type='radio'] {
+      width: map-get($gpn-theme-forms, 'radio-input-width');
+      height: map-get($gpn-theme-forms, 'radio-input-height');
+    }
+
+    &.invalid + .form-control {
+      box-shadow: none;
+      color: map-get($gpn-theme-forms, 'form-validation-color');
+      border: 2px solid map-get($gpn-theme-forms, 'form-validation-color');
+
+      &:focus {
+        box-shadow: none;
+      }
+    }
+  }
+
+  .form-group {
+    @include gpn-spacing('margin-bottom', 'sm');
+
+    input {
+      padding: map-get($gpn-theme-forms, 'form-group-padding-top-bottom')
+        map-get($gpn-theme-forms, 'form-group-padding-left-right');
+    }
+
+    input[type='submit'] {
+      padding: map-get($gpn-theme-forms, 'submit-btn-padding-top-bottom')
+        map-get($gpn-theme-forms, 'submit-btn-padding-left-right');
+    }
+  }
+
+  //Icon Used for input type buttons to place icons on right
+  .form-group {
+    &.has-icon-input {
+      i {
+        position: absolute;
+        right: 10%;
+        top: 33%;
+        color: map-get($gpn-theme-forms, 'form-group-icon-color');
+      }
+
+      &.is-hovered {
+        i {
+          color: map-get($gpn-theme-forms, 'form-group-icon-color-on-hover');
+        }
+      }
+    }
+  }
+
+  .form-group {
+    .invalid p {
+      font-weight: map-get($gpn-theme-forms, 'validation-error-form-weight');
+      display: block;
+      margin-top: map-get($gpn-theme-forms, 'validation-error-margin-top');
+      color: map-get($gpn-theme-forms, 'form-validation-color');
+      font-size: map-get($gpn-theme-forms, 'validation-error-font-size');
+      line-height: map-get($gpn-theme-forms, 'validation-error-line-height');
+    }
+
+    option:disabled {
+      color: map-get($gpn-theme-forms, 'disabled-option-color');
+    }
+  }
+}
+
+.recaptcha-error {
+  span {
+    font-weight: map-get($gpn-theme-forms, 'validation-error-form-weight');
+    display: block;
+    margin-top: map-get($gpn-theme-forms, 'validation-error-margin-top');
+    color: map-get($gpn-theme-forms, 'form-validation-color');
+    font-size: map-get($gpn-theme-forms, 'validation-error-font-size');
+    line-height: map-get($gpn-theme-forms, 'validation-error-line-height');
+  }
+}

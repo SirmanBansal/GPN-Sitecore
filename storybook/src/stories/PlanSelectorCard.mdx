@@ -1,0 +1,66 @@
+import {
+  ArgTypes,
+  Canvas,
+  Title,
+  Meta,
+  Source,
+  Story,
+  Controls,
+} from "@storybook/blocks";
+import * as PlanSelectorCardStories from "./PlanSelectorCard.stories";
+
+<Meta of={PlanSelectorCardStories} />
+<Title>ID49 - Plan Selector Card</Title>
+<div
+class="doc-links"
+>
+  <div>
+    [See Demo](?path=/story/components-plan-selector-cards--three-in-row-story)
+  </div>
+  <div>
+   <p><a href="https://www.figma.com/design/gW1nS52aKSycB2EIEZwV6x/Core-Foundations?node-id=4070-23925&t=GnvP06KwBQDEV75C-0" target="_blank" rel="noopener noreferrer" class='mid-link'>Figma</a></p>
+  </div>
+  <div>
+  <p><a href="https://buildguide-edge-r.gpn.saas.dataweavers.io/en-us/cards/plan-selector-card" target="_blank" rel="noopener noreferrer">Build Guide</a></p>
+  </div>
+</div>
+
+<Story of={PlanSelectorCardStories.ThreeInRowStory} />
+
+## How to add Plan Selector Card
+-	Add a new page or open any existing page where you want to add plan selector card component.
+-	When we click on add a new component on page then one modal is opening **Select a Rendering** - 
+    - Select the **Plan Selector Cards** group.
+    - Select Plan Selector Card component
+    - <img src="/documentation/PlanSelectorCard/showgroup.png" />
+-	Create a data source in the data folder or we will select existing one also.
+    - You can refer to this screenshot : 
+    - <img src="/documentation/PlanSelectorCard/datasource.png" />
+-	Click on Main Title / Disclaimer - to update the Text
+- In Cards we have four fields - 
+    - Click on Title / Tag / Details / Details2 - to update the Text
+- For Editing some fields like font size of text and background color of component then you need to follow below steps - 
+    - Click on the component in experience editor then you show a **Bar**. Like this - <img src="/documentation/PlanSelectorCard/bar.png" />
+    - Select **Bucket** icon from bar.
+    - Then modal is open in that we have different sections.
+        - For Component Variant Change we have **Styling** name Section.
+        - For Font Size Change we have **Copy Overrides** name Section.
+- If we want to change **Component Variant** then follow these steps - 
+    - Go to styling.
+    - Select Variant as per your requirement.
+    - <img src="/documentation/PlanSelectorCard/defvar.png" />
+- If we want to change Title / Tag / Details font sizes - 
+    - Go to Component Copy Overrides Section.
+    - Select as per your requirement we have some options  xxs, xs, sm, md, lg, xl, xxl.
+    - <img src="/documentation/fontsize.png" />
+-	Save and see your page in preview.
+
+
+## Props
+
+
+<ArgTypes of={PlanSelectorCardStories} />
+
+## Source code
+
+<Source of={PlanSelectorCardStories.ThreeInRowStory} />

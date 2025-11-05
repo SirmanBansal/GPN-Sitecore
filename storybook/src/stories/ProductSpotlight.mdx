@@ -1,0 +1,79 @@
+import {
+  ArgTypes,
+  Canvas,
+  Title,
+  Meta,
+  Source,
+  Story,
+  Controls,
+} from "@storybook/blocks";
+import * as ProductSpotlightStories from "./ProductSpotlight.stories";
+
+<Meta of={ProductSpotlightStories} />
+<Title>ID45 - Product Spotlight</Title>
+<div
+class="doc-links"
+>
+  <div>
+    [Two Column With Price Detail](?path=/story/components-productspotlight--two-column-with-price-details)
+  </div>
+    <div>
+    [Two Column Without Price Detail](?path=/story/components-productspotlight--two-column-without-price-details)
+  </div>
+  <div>
+   <p><a href="https://www.figma.com/design/gW1nS52aKSycB2EIEZwV6x/Core-Foundations?node-id=6383-76011" target="_blank" rel="noopener noreferrer" class='mid-link'>Figma</a></p>
+  </div>
+  <div>
+  <p><a href="https://buildguide-edge-r.gpn.saas.dataweavers.io/en-us/product-spotlight?path=Product+Spotlight" target="_blank" rel="noopener noreferrer">Build Guide</a></p>
+  </div>
+</div>
+
+<Story of={ProductSpotlightStories.TwoColumnWithPriceDetails} />
+
+
+## How to add Product Spotlight
+
+-	Add a new page or open any existing page where you want to add Product Spotlight component
+-	When we click on add a new component on page then one modal is opening **Select a Rendering** - 
+    - Select the **Product Spotlight** group.
+    -	Select Product Spotlight component
+    - <img src="/documentation/ProductSpotlight/showgroup.png" />
+-	Create a data source in the data folder or we will select existing one also.
+    - You can refer to this screenshot : 
+    - <img src="/documentation/ProductSpotlight/datasource.png" />
+-	Click on Title / Tag / Content - to update the Text
+-	Click on Main Image - to update the Image.Please follow this steps - 
+    - Click on image then you show some bar where some options are present like 
+        - First option is for **Choose a image**
+        - Second option is for **Modify image appearance**
+        - Third option is for **Remove the image**
+        - Select option as per your requirement <img src="/documentation/mainimage.png" />
+    - If you want to update the image , choose first option then modal is open where you will be able to edit image and choose any image as per your choice.<img src="/documentation/chooseimage.png" />
+- In this Component we have 2 other section, Price and Price Detail -
+    - Click on Price and Pricesubtext - to update the text in Price Section.
+    - Click on PriceDetail and PriceDetailsubtext - to update the text in Price Detail Section.
+    - **Note** - These Both section are optional.
+- For Editing some fields like font size of text and background color of component then you need to follow below steps - 
+    - Click on the component in experience editor then you show a **Bar**. Like this - <img src="/documentation/ProductSpotlight/bar.png" />
+    - Select **Bucket** icon from bar.
+    - Then modal is open in that we have different sections.
+        - For Background Color we have **Styling** name Section.
+        - For Font Size Change we have **Copy Overrides** name Section.
+- If we want to change background color of component then follow these steps - 
+    - Go to styling.
+    -	Select Background Color Variant as per your choice.
+    - <img src="/documentation/ProductSpotlight/background.png" />
+- If we want to change Title / Tag font sizes - 
+    - Go to Component Copy Overrides Section.
+    - Select as per your requirement we have some options  xxs, xs, sm, md, lg, xl, xxl.
+    - <img src="/documentation/fontsize.png" />
+-	Save and see your page in preview.
+
+## Props
+
+
+<ArgTypes of={ProductSpotlightStories} />
+
+## Source code
+
+<Source of={ProductSpotlightStories.TwoColumnWithPriceDetails} />

@@ -1,0 +1,66 @@
+import {
+  ArgTypes,
+  Canvas,
+  Title,
+  Meta,
+  Source,
+  Story,
+  Controls,
+} from "@storybook/blocks";
+import * as QuoteLogoFrameStories from "./QuoteLogoFrame.stories";
+
+<Meta of={QuoteLogoFrameStories} />
+<Title>ID30 - Quote Logo Frame</Title>
+<div
+class="doc-links"
+>
+  <div>
+    [See Demo](?path=/story/components-quotelogoframecard--dynamic-quote-logo-frame)
+  </div>
+  <div>
+   <p><a href="https://www.figma.com/design/gW1nS52aKSycB2EIEZwV6x/Core-Foundations?node-id=6393-76246" target="_blank" rel="noopener noreferrer" class='mid-link'>Figma</a></p>
+  </div>
+  <div>
+  <p><a href="https://buildguide-edge-r.gpn.saas.dataweavers.io/en-us/Testimonials/Quote%20Logo%20Frame" target="_blank" rel="noopener noreferrer">Build Guide</a></p>
+  </div>
+</div>
+
+<Story of={QuoteLogoFrameStories.DynamicQuoteLogoFrame} />
+
+## How to add Quote Logo Frame
+
+-	Add a new page or open any existing page where you want to add quote logo frame
+-	When we click on add a new component on page then one modal is opening **Select a Rendering** - 
+    - Select the **Testimonial** group.
+    -	Select Quote Logo Frame component
+    - <img src="/documentation/QuoteLogoFrame/showgroup1.png" />
+-	Create a data source in the data folder or we will select existing one also.
+    - You can refer to this screenshot : 
+    - <img src="/documentation/QuoteLogoFrame/datasource.png" />
+-	Click on Quote / Quote Author / Quote Author Tag - to update the Text
+-	Click on QuoteLogo - to update the Image
+- For Editing some fields like font size of text and background color of component then you need to follow below steps - 
+    - Click on the component in experience editor then you show a **Bar**. Like this - <img src="/documentation/QuoteLogoFrame/fontsizeoption.png" />
+    - Select **Bucket** icon from bar.
+    - Then modal is open in that we have different sections.
+        - For Background Color we have **Styling** name Section.
+        - For Font Size Change we have **Copy Overrides** name Section.
+- If we want to change background color of component then follow these steps - 
+    - Go to styling.
+    -	Select Background Color Variant as per your choice.
+    - <img src="/documentation/backgroundcolor.png" />
+- If we want to change Quote / Quote Author / Quote Author Tag font sizes - 
+    - Go to Component Copy Overrides Section.
+    - Select as per your requirement we have some options  xxs, xs, sm, md, lg, xl, xxl.
+    - <img src="/documentation/fontsize.png" />
+-	Save and see your page in preview.
+
+
+## Props
+
+
+<ArgTypes of={QuoteLogoFrameStories} />
+
+## Source code
+
+<Source of={QuoteLogoFrameStories.DynamicQuoteLogoFrame} />

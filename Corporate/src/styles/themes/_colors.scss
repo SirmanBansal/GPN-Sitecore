@@ -1,0 +1,56 @@
+// Note, the default colours below are the Corporate colour scheme
+$gpn-theme-white: #fff !default;
+$gpn-theme-subtle: #fbfbfb !default;
+$gpn-theme-subtle-2: #f8f8f8 !default;
+$gpn-theme-base: #2668ff !default;
+$gpn-theme-medium: #14ebff !default;
+$gpn-theme-bright: #07f285 !default;
+$gpn-theme-dark: #000 !default;
+$gpn-theme-black: #000 !default;
+$gpn-theme-red: #de0050 !default;
+
+// Primary Colors
+$gpn-theme-blue-500: #2668ff;
+$gpn-theme-green-100a: #07f285;
+$gpn-theme-blue-100a: #14e8ff;
+$gpn-theme-blue-300: #1cabff;
+$gpn-theme-green-300: #06bb67;
+
+$gpn-theme-colours: (
+  'white': $gpn-theme-white,
+  'subtle': $gpn-theme-subtle,
+  'subtle-2': $gpn-theme-subtle-2,
+  'base': $gpn-theme-base,
+  'medium': $gpn-theme-medium,
+  'bright': $gpn-theme-bright,
+  'dark': $gpn-theme-dark,
+  'black': $gpn-theme-black,
+  'light': $gpn-theme-white
+    //this need to be update in future, as we have no light color variant,,,,,,,,,,
+) !default;
+
+// these are used when we need a darker colour variant, ie, a base button on a base background
+$gpn-theme-darker-base: #1b49b3;
+$gpn-theme-darker-bright: #06c06a;
+
+$gpn-theme-grey-100: #fbfbfb !default;
+$gpn-theme-grey-110: #f8f8f8 !default;
+$gpn-theme-grey-200: #eee !default;
+$gpn-theme-grey-300: #ddd !default;
+$gpn-theme-grey-400: #c4c4c4 !default;
+$gpn-theme-grey-500: #909090 !default;
+$gpn-theme-grey-600: #595959 !default;
+
+$gpn-theme-neutral-100: $gpn-theme-grey-100;
+$gpn-theme-neutral-110: $gpn-theme-grey-110;
+$gpn-theme-neutral-200: $gpn-theme-grey-200;
+$gpn-theme-neutral-300: $gpn-theme-grey-300;
+$gpn-theme-neutral-400: $gpn-theme-grey-400;
+$gpn-theme-neutral-500: $gpn-theme-grey-500;
+$gpn-theme-neutral-600: $gpn-theme-grey-600;
+
+$gpn-theme-body-color: $gpn-theme-black !default;
+$gpn-theme-body-bg: $gpn-theme-white !default;
+// dark mode colours
+$gpn-theme-body-bg-dark: $gpn-theme-dark !default;
+$gpn-theme-body-color-dark: $gpn-theme-white !default;

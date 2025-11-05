@@ -1,0 +1,64 @@
+import {
+  ArgTypes,
+  Canvas,
+  Title,
+  Meta,
+  Source,
+  Story,
+  Controls,
+} from "@storybook/blocks";
+import * as DividerStories from "./Divider.stories";
+
+<Meta of={DividerStories} />
+<Title>ID16 - Divider</Title>
+<div
+class="doc-links"
+>
+  <div>
+    [See Demo](?path=/story/components-dividers--default)
+  </div>
+  <div>
+   <p><a href="https://www.figma.com/design/gW1nS52aKSycB2EIEZwV6x/Core-Foundations?node-id=1-1496&t=dRUwxbanH4N9jpUG-0" target="_blank" rel="noopener noreferrer" class='mid-link'>Figma</a></p>
+  </div>
+  <div>
+  <p><a href="https://buildguide-edge-r.gpn.saas.dataweavers.io/en-us/divider" target="_blank" rel="noopener noreferrer">Build Guide</a></p>
+  </div>
+</div>
+
+<Story of={DividerStories.Default} />
+
+## How to add Divider
+
+-	Add a new page or open any existing page where you want to add Divider
+-	When we click on add a new component on page then one modal is opening **Select a Rendering** - 
+    - Select the **Divider** group.
+    -	Select Divider component.
+    - <img src="/documentation/Divider/showgroup.png" /> 
+-	Create a data source in the data folder or we will select existing one also.
+    - You Can refer to this screenshot : 
+    - <img src="/documentation/Divider/datasource.png" />
+- For Editing some fields like background color and variant of component then you need to follow below steps - 
+    - Click on the component in experience editor then you show a **Bar**. Like this - <img src="/documentation/Divider/bar.png" />
+    - Select **Bucket** icon from bar.
+    - Then modal is open in that we have different sections.
+        - For Background Color and Component variants we have **Styling** name Section.
+- If we want to change background color , variant of component then follow these steps - 
+    - Go to styling.
+    - Select Background color variant as per your requirement.    
+    - <img src="/documentation/Divider/background.png" />
+    - Select any variant , We have these 4 variants 
+      - CentreRightLeftCurveGlow
+      - RightToLeftCurveGlow
+      - RightToLeftCurve
+      - CenterRightLeftCenterGlow
+    - <img src="/documentation/Divider/centerrightleftcenterglow.png" />
+-	Save and see your page in preview.
+
+## Props
+
+
+<ArgTypes of={DividerStories} />
+
+## Source code
+
+<Source of={DividerStories.Default} />

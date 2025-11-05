@@ -1,0 +1,778 @@
+@use 'sass:list';
+@import '@styles/utilities/functions';
+
+// Sass-Maps for different components
+
+// ************
+// Pill Link Table
+// ************
+$gpn-theme-pill-link-table: (
+  default-alignment: flex-start,
+  link-item-border-bottom-color: $gpn-theme-black,
+  darkmode-link-item-border-bottom-color: $gpn-theme-white,
+  media-aspect-ratio-base: list.slash(4, 3),
+) !default;
+
+// ************
+// Product Card
+// ************
+$gpn-theme-product-card: (
+  image-height: 32rem,
+  animation-transform: scale(1.02),
+  animation-transition: all 0.5s ease,
+) !default;
+// Accordions
+// ************
+$gpn-theme-accordions: (
+  opacity-hide-image: 0,
+  opacity-show-image: 1,
+  icon-height-size: 2rem,
+  icon-width-size: 2rem,
+  accordion-toggle-transition: all 0.25s ease-in-out,
+  accordion-icon-collapsed: $gpn-theme-icon-plus-base,
+  accordion-icon-not-collapsed: $gpn-theme-icon-minus-base,
+  accordion-icon-white-collapsed: $gpn-theme-icon-plus-white,
+  accordion-icon-white-not-collapsed: $gpn-theme-icon-minus-white,
+  accordion-title-color: $gpn-theme-black,
+  accordion-trayheading-color: $gpn-theme-black,
+) !default;
+
+// ************
+// Media Banner
+// ************
+$gpn-theme-media-banner: (
+  parallax-outline-color: $gpn-theme-bright,
+  parallax-border-width: 2px,
+  media-section-aspect-ratio: list.slash(1, 1),
+  callout-media-section-aspect-ratio: list.slash(8, 5),
+  widget-media-section-aspect-ratio: list.slash(8, 5),
+  video-size-default: cover,
+  copy-section-alignment: flex-start,
+  callout-media-section-left: 1.7rem,
+) !default;
+
+// ************
+// Logo Carousel
+// ************
+$gpn-theme-logo-carousel: (
+  'aspect-ratio': list.slash(3, 2),
+  'small-4x': (
+    'mobile': (
+      'width': px-to-rem(168),
+      'height': px-to-rem(105),
+      'gap': px-to-rem(40),
+    ),
+    'tablet': (
+      'width': px-to-rem(200),
+      'height': px-to-rem(100),
+      'gap': px-to-rem(40),
+    ),
+  ),
+  'small-6x': (
+    'mobile': (
+      'width': px-to-rem(168),
+      'height': px-to-rem(104),
+      'gap': px-to-rem(24),
+    ),
+    'tablet': (
+      'width': px-to-rem(232),
+      'height': px-to-rem(104),
+      'gap': px-to-rem(24),
+    ),
+  ),
+  'xtrasmall-8x': (
+    'mobile': (
+      'width': px-to-rem(72),
+      'height': px-to-rem(48),
+      'gap': px-to-rem(32),
+    ),
+    'tablet': (
+      'width': px-to-rem(72),
+      'height': px-to-rem(48),
+      'gap': px-to-rem(40),
+    ),
+  ),
+  'offset-outer-10-1': (
+    'mobile': (
+      'width': px-to-rem(72),
+      'height': px-to-rem(48),
+      'gap': px-to-rem(40),
+    ),
+  ),
+) !default;
+
+// ***********************
+// Image Inset Testimonial
+// ***********************
+$gpn-theme-image-inset-testimonial: (
+  content-section-animation: parallax-effect-top-bottom,
+  quote-icon-width: px-to-rem(28),
+  quote-icon-height: px-to-rem(20),
+  content-section-transition-tablet: all 500ms linear,
+  content-section-transition-mobile: transform 500ms linear,
+  content-section-default-background: $gpn-theme-white,
+  content-section-quote-image: $gpn-theme-icon-quote-open-base,
+  logo-max-width: px-to-rem(295),
+  logo-max-height: px-to-rem(104),
+  media-background-size: cover,
+  content-image-mobile-height: px-to-rem(416),
+  content-image-desktop-min-height: px-to-rem(560),
+  margin-bottom-desktop: px-to-rem(80),
+  margin-bottom-tablet: px-to-rem(72),
+  content-section-top-position: px-to-rem(416),
+) !default;
+
+// ======
+// Header
+// ======
+$gpn-theme-header: (
+  // Basic header settings
+  header-default-color: $gpn-theme-white,
+  header-container-transition: transform 0.3s ease-in-out,
+
+  // Sticky header settings
+  logo-container-padding: px-to-rem(12) 0 px-to-rem(14) 0,
+  language-dropdown-toggle-icon-mobile: $gpn-theme-icon-check-base,
+  language-dropdown-active-item-background-color: $gpn-theme-base,
+  language-dropdown-item-hover-background-color: $gpn-theme-darker-base,
+  language-dropdown-item-hover-text-color: $gpn-theme-white,
+  language-dropdown-flag-icon-size: px-to-rem(32),
+  language-dropdown-checked-icon-size: px-to-rem(24),
+  nav-link-color: $gpn-theme-black,
+  sticky-header-background-color: $gpn-theme-base,
+  sticky-nav-link-color: $gpn-theme-white,
+  sticky-search-icon: $gpn-theme-icon-search-white,
+  sticky-navbar-toggler-icon: $gpn-theme-icon-burgermenu-reverse,
+  sticky-header-cta-style: btn-outline-white,
+
+  // Navigation
+  cta-box-padding: px-to-rem(6) 0,
+  logo-container-max-width: 70%,
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)),
+  grid-template-rows: px-to-rem(50) px-to-rem(50),
+  utitlitymenu-navlist-padding: px-to-rem(1) 0 px-to-rem(3),
+  utility-nav-link-color: $gpn-theme-grey-600,
+  utility-nav-link-text-decoration-color: $gpn-theme-grey-600,
+
+  // Dropdown settings
+  dropdown:
+    (
+      dropdown-menu-zindex: $gpn-theme-zindex-header-mobile-dropdown,
+      dropdown-header-color: $gpn-theme-black,
+      dropdown-item-title-color: $gpn-theme-black,
+      dropdown-item-summary-color: $gpn-theme-neutral-600,
+      dropdown-column-flex: 1,
+      dropdown-column-width: px-to-rem(200),
+      dropdown-item-summary-lineclamp-limit: 2,
+      dropdown-item-summary-text-overflow: ellipsis,
+      dropdown-item-summary-whitespace: normal,
+      dropdown-menu-translate: translateX(-25%),
+      dropdown-item-title-hover-color: $gpn-theme-base,
+      dropdown-toggle-icon: $gpn-theme-icon-nav-down-base,
+      dropdown-toggle-icon-sticky: $gpn-theme-icon-nav-down,
+    ),
+
+  // Navbar toggler
+  navbar-toggler:
+    (
+      sticky-padding: px-to-rem(18) px-to-rem(8),
+      border: none,
+    ),
+
+  // Search popup
+  search-popup:
+    (
+      width: px-to-rem(850),
+      right-position: px-to-rem(100),
+      top-position: px-to-rem(107.5),
+      top-position-sticky: px-to-rem(67.5),
+      padding-vertical: px-to-rem(5) 0,
+      submenu-padding: px-to-rem(40) px-to-rem(60),
+    ),
+
+  // Search popup container
+  search-popup-container:
+    (
+      margin-top: gpn-spacing-size('sm', 'lg'),
+      margin-bottom: gpn-spacing-size('sm', 'lg'),
+    ),
+
+  // Search input
+  search-input:
+    (
+      padding: gpn-spacing-size('sm', 'xs') px-to-rem(70) gpn-spacing-size('sm', 'xs')
+        gpn-spacing-size('sm', 'lg'),
+      border-color: $gpn-theme-neutral-300,
+      border-radius: $gpn-theme-radius-xs,
+      background-color: $gpn-theme-subtle,
+      text-color: $gpn-theme-grey-600,
+    ),
+
+  // Search button
+  search-button:
+    (
+      right-position: px-to-rem(20),
+      top-position: 25%,
+    ),
+
+  // Search toggle
+  search-toggle:
+    (
+      padding: gpn-spacing-size('sm', 'xs') gpn-spacing-size('sm', 'xxs'),
+      icon-size: px-to-rem(16),
+    ),
+
+  // Search prompts
+  search-prompts:
+    (
+      title-margin-bottom: gpn-spacing-size('sm', 'xs'),
+      link-height: gpn-spacing-size('sm', 'xxl'),
+      link-margin-right: gpn-spacing-size('sm', 'sm'),
+      link-max-width: px-to-rem(146),
+    ),
+
+  // Mobile searchlinks
+  mobile-searchlinks:
+    (
+      list-padding-left: gpn-spacing-size('sm', 'sm'),
+    ),
+
+  // Offcanvas
+  offcanvas:
+    (
+      padding: calc(gpn-spacing-size('sm', 'sm') / 2) 0 gpn-spacing-size('sm', 'xs'),
+      close-btn-opacity: 1,
+      navigation-title-padding: 0 gpn-spacing-size('sm', 'micro') gpn-spacing-size('sm', 'xxs') 0,
+      navigation-title-font-weight: $gpn-theme-font-weight-medium,
+    ),
+  close-btn-dark: $gpn-theme-icon-close-base,
+  close-btn-light: $gpn-theme-icon-close-white,
+  banner-image-width: px-to-rem(299),
+  banner-image-height: px-to-rem(120),
+  banner-mobile-image-width: px-to-rem(160),
+  banner-mobile-image-height: px-to-rem(160),
+  landing-page: (
+    grid-template-rows: px-to-rem(50),
+    landing-page-contact-sticky-color: $gpn-theme-white,
+    landing-page-contact-sticky-arrow: $gpn-theme-icon-arrow-white-w,
+    landing-page-image-width: px-to-rem(120),
+    landing-page-image-height: px-to-rem(40),
+    landing-page-contact-icon-width: px-to-rem(32),
+    landing-page-contact-icon-height: px-to-rem(32),
+    landing-page-contact-box-padding-top: px-to-rem(4),
+    landing-page-contact-box-width: px-to-rem(32),
+    landing-page-contact-telephone: $gpn-theme-icon-telephone-black,
+    landing-page-contact-telephone-white: $gpn-theme-icon-telephone-white,
+  )
+) !default;
+
+// ************
+// Tab Nav Vertical
+// ************
+$gpn-theme-tab-nav-vertical: (
+  tab-content-section-padding-inline: px-to-rem(28),
+  image-and-video-height: auto,
+  image-and-video-width: 100%,
+  image-and-video-aspect-ratio: 2,
+  accordion-plus-icon: $gpn-theme-icon-plus-base,
+  accordion-plus-icon-on-bg-base: $gpn-theme-icon-plus-white,
+  accordion-minus-icon: $gpn-theme-icon-minus-base,
+  accordion-minus-icon-on-bg-base: $gpn-theme-icon-minus-white,
+  next-arrow-icon: $gpn-theme-icon-arrow-blue,
+  next-arrow-icon-on-bg-base: $gpn-theme-icon-arrow-white-w,
+  link-active-font-weight: $gpn-theme-font-weight-medium,
+  next-arrow-icon-margin-left: -3rem,
+) !default;
+// Testimonial
+// ************
+$gpn-theme-testimonial: (
+  large-image-default-aspect-ratio: list.slash(1, 1),
+  large-image-aspect-ratio: list.slash(2, 1),
+  logo-image-aspect-ratio: list.slash(2, 1),
+  opacity-slick-dots-button-hide: 0,
+  darkmode-color: $gpn-theme-black,
+  base-color: $gpn-theme-base,
+  logo-aspect-ratio: list.slash(2.84, 1),
+  logo-width: 29.5rem,
+  icon-aspect-ratio: list.slash(7, 5),
+  icon-width: 5.6rem,
+  icon-height: 4rem,
+  video-size-default: cover,
+) !default;
+
+// ************
+// Tabs
+// ************
+$gpn-theme-tabs: (
+  tab-item-border-bottom: px-to-rem(2) solid $gpn-theme-neutral-400,
+  tab-item-border-bottom-active: px-to-rem(2) solid $gpn-theme-base,
+  tabs-item-border-bottom-base: px-to-rem(2) solid $gpn-theme-subtle,
+  tabs-item-border-bottom-base-active: px-to-rem(2) solid $gpn-theme-white,
+  tab-row-variant-padding-block: px-to-rem(12),
+  tab-item-variant-border-radius: px-to-rem(800),
+  icon-height-plus: px-to-rem(20),
+  icon-width: px-to-rem(20),
+  icon-height-minus: px-to-rem(20),
+  pill-heading-row-bg-color: $gpn-theme-neutral-200,
+  pill-heading-row-border-color: $gpn-theme-neutral-200,
+  pill-heading-font-weight-active: $gpn-theme-font-weight-bold,
+  pill-heading-font-weight-hover: $gpn-theme-font-weight-bold,
+  accordion-header-title-active: $gpn-theme-font-weight-bold,
+  bar-slider-font-weight-active: $gpn-theme-font-weight-bold,
+  accordion-icon: $gpn-theme-icon-plus-base,
+  accordion-icon-active: $gpn-theme-icon-minus-base,
+  accordion-icon-bg-base: $gpn-theme-icon-plus-white,
+  accordion-icon-bg-base-active: $gpn-theme-icon-minus-white,
+  accordion-icon-bg-dark: $gpn-theme-icon-plus-medium,
+  accordion-icon-bg-dark-active: $gpn-theme-icon-minus-medium,
+  icon-transition: transform 0.3s,
+  tab-item-color: $gpn-theme-base,
+  bg-base-tab-item-color: $gpn-theme-white,
+  pill-heading-active-color: $gpn-theme-white,
+  pill-heading-active-bg-color: $gpn-theme-base,
+  tab-item-variant-bar-slider-padding-bottom: px-to-rem(6),
+) !default;
+
+// ************
+// Hero
+// ************
+$gpn-theme-heroes: (
+  background: $gpn-theme-base,
+  l1-tall-wide-container-color: $gpn-theme-white,
+  split50-media-min-height-sm: 25.6rem,
+  split50-media-min-height-md: 51.2rem,
+  split50-media-min-height-lg: 64rem,
+  split50-media-width: 50vw,
+  l1-tall-wide-container-height: 89.6rem,
+  l1-tall-wide-height: 64rem,
+  l1-wide-min-height: 64rem,
+  l1-tall-wide-mobile-height: 100vh,
+  l2-moment-curve-height: 64rem,
+  l2-moment-curve-height-md: 51.2rem,
+  l3-horizontal-color-hero-bg-height-sm: px-to-rem(60),
+  l3-horizontal-color-hero-bg-height-md: px-to-rem(110),
+  l3-horizontal-color-hero-bg-height-lg: px-to-rem(120),
+  l3-no-colour-breakout-width: px-to-rem(900),
+  l3-vert-media-height-sm: px-to-rem(80),
+  l3-vert-media-height-md: px-to-rem(160),
+  l3-vert-media-img-height: px-to-rem(40),
+  l3-padding-left-md: px-to-rem(32),
+  l3-padding-right-md: px-to-rem(32),
+  featured-horizontal-color-hero-bg-height-sm: px-to-rem(182),
+  featured-horizontal-color-hero-bg-height-md: px-to-rem(246),
+  featured-horizontal-color-hero-bg-height-lg: px-to-rem(296),
+  featured-padding-left-md: px-to-rem(32),
+  featured-padding-right-md: px-to-rem(32),
+  featured-hero-aspect-ratio: list.slash(16, 9),
+) !default;
+
+// ************
+// Promo card
+// ************
+$gpn-theme-promo-card: (
+  media-aspect-ratio: 2,
+  promo-card-color: $gpn-theme-black,
+  animation-transform: scale(1.02),
+  animation-transition: all 0.5s ease,
+) !default;
+
+// ======
+// featured hero
+// ======
+$gpn-theme-featured-hero: (
+  default-background-size: unset,
+  default-background-repeat: no-repeat,
+  default-background-position: top center,
+  default-playpause-width: 4rem,
+  default-playpause-height: 4rem,
+  default-playpause-right-position: 1.6rem,
+  default-playpause-line-height: 2.4rem,
+  default-container-height-desktop: 29.6rem,
+  default-container-height-tablet: 24.6rem,
+  default-container-height-mobile: 18.2rem,
+  default-container-position-bottom: -0.5rem,
+  default-playpause-width-large: 10rem,
+  default-playpause-height-large: 10rem,
+  default-playpause-translate-large: translate(-50%, -50%),
+  default-video-aspect-ratio: list.slash(16, 9),
+) !default;
+
+// ************
+// Blog Card
+// ************
+$gpn-theme-blog-card: (
+  media-section-aspect-ratio: list.slash(2, 1),
+) !default;
+
+// ************
+// Blog Cards Carousel
+// ************
+$gpn-theme-blog-cards-carousel: (
+  gradient-angle: 270deg,
+  gradient-start-color: $gpn-theme-white 15.58%,
+  gradient-end-color: rgba(251, 251, 251, 0) 70.13%,
+  transform-scale: scale(1.1),
+  category-color: $gpn-theme-grey-600,
+  card-overlap-background:
+    linear-gradient(var(--gradient-angle), var(--gradient-start-color), var(--gradient-end-color)),
+  media-transition: transform 0.3s ease,
+  title-transition: color 0.3s ease,
+  card-overlap-box-shadow: 6px 5px 4px 0px rgba(0, 0, 0, 0.25),
+  carousel-arrow-width: 3.2rem,
+  carousel-arrow-height: 3.2rem,
+  blog-card-width-lg: 42.1rem,
+  blog-card-width-md: 36rem,
+  slick-slide-hidden-opacity: 0.8,
+  slick-card-overlap-visible-percentage: 8%,
+  slick-card-overlap-width: 21.2rem,
+) !default;
+
+//Promo Cards
+$gpn-theme-promo-cards: (
+  media-transition: all 0.5s ease,
+) !default;
+
+$gpn-theme-ec-clickable-card: (
+  image-transform-scale-effect: scale(1.05),
+) !default;
+
+// ************
+// Content card
+// ************
+$gpn-theme-content-card: (
+  title-font-without-action: 500,
+) !default;
+
+//media-banner-icon-list
+$gpn-theme-media-banner-icon-list: (
+  icon-max-size: px-to-rem(96),
+) !default;
+// ************
+// Hi Lo Cards
+// ************
+$gpn-theme-hi-lo-cards: (
+  height: 32rem,
+  image-size: (
+    height: 100%,
+    width: 100%,
+    border-radius: 50%,
+    order: 13,
+  ),
+
+  action: (
+    background: $gpn-theme-subtle-2,
+    text-bg: $gpn-theme-white,
+    text-foreground: $gpn-theme-black,
+  ),
+) !default;
+
+// Featured Content
+// ************
+
+$gpn-theme-feature-content: (
+  aspect-ratio: 1 / 1,
+  max-width: 100%,
+  width: 100%,
+) !default;
+
+// =========================
+// Image Parallax Text Block
+// =========================
+$gpn-theme-image-parallax-text-block: (
+  content-wrapper-min-height: 56rem,
+  content-image-mobile-height: 36rem,
+  content-image-desktop-min-height: 56rem,
+  content-image-max-width: 100%,
+  content-section-animation: parallax-effect-left-right,
+) !default;
+
+// ============
+// ************
+// Quote Cards
+// ************
+$gpn-theme-quote-cards: (
+  background: $gpn-theme-subtle,
+  subtle: (
+    background: $gpn-theme-white,
+    color: $gpn-theme-black,
+  ),
+  subtle-2: (
+    background: $gpn-theme-white,
+    color: $gpn-theme-black,
+  ),
+  base: (
+    background: $gpn-theme-white,
+    color: $gpn-theme-black,
+  ),
+  dark: (
+    background: $gpn-theme-white,
+    color: $gpn-theme-black,
+  ),
+  white: (
+    background: $gpn-theme-subtle,
+    color: $gpn-theme-black,
+  ),
+) !default;
+// ************
+// Case Study
+// ************
+$gpn-theme-case-study: (
+  logo-width: 11.8rem,
+  logo-image-square-aspect-ratio: list.slash(1, 1),
+  logo-image-rectangle-aspect-ratio: list.slash(2, 1),
+  media-min-height-sm: 18rem,
+  media-min-height-md: 37.2rem,
+  media-min-height-lg: 66.8rem,
+  media-transition: all 0.5s ease,
+  media-transform: scale(1.05),
+) !default;
+
+// ************
+// Quote Logo Frame
+// ************
+$gpn-theme-testimonial: (
+  logo-image-aspect-ratio: list.slash(2, 1),
+  logo-width: 29.5rem,
+) !default;
+
+// ************
+// Content Logo Grid
+// ************
+$gpn-content-logo-grid: (
+  row-items-alignment: center,
+);
+
+// ===============
+// Plan price card
+// ===============
+$gpn-theme-plan-price-card: (
+  image-height: px-to-rem(424),
+  image-position-right: -11.2rem,
+  image-position-bottom: -5rem,
+  spotlight-border-radius: $gpn-theme-radius-lg,
+) !default;
+
+// ************
+// General Search Page
+// ************
+$gpn-theme-general-search: (
+  result-item: (
+    padding-vertical: gpn-spacing-size('sm', 'sm'),
+    border-bottom-width: 1px,
+    border-bottom-style: solid,
+    border-bottom-color: $gpn-theme-neutral-600,
+    url-margin-top: gpn-spacing-size('sm', 'xxs'),
+    url-margin-bottom: gpn-spacing-size('sm', 'xs'),
+    description-margin-top: calc(gpn-spacing-size('sm', 'xl') / 4),
+  ),
+  pagination: (
+    button: (
+      height: gpn-spacing-size('sm', 'xl'),
+      width: gpn-spacing-size('sm', 'xl'),
+      border-width: 1px,
+      border-style: solid,
+      border-radius: 50%,
+      transition: all 0.3s ease,
+      disabled-opacity: 0.5,
+    ),
+    margin-top: calc(gpn-spacing-size('sm', 'xl') / 2),
+    gap: gpn-spacing-size('sm', 'xxs'),
+    border-color: $gpn-theme-grey-300,
+    button-padding: gpn-spacing-size('sm', 'xxs') calc(gpn-spacing-size('sm', 'sm') / 2),
+    font-size: gpn-spacing-size('sm', 'xs'),
+    hover-bg: $gpn-theme-grey-200,
+    active-bg: $gpn-theme-base,
+    active-border: px-to-rem(1) solid $gpn-theme-base,
+    background: $gpn-theme-white,
+  ),
+) !default;
+
+// ************
+// Card Carousel with Tray
+// ************
+
+$gpn-theme-case-study-carousel: (
+  arrow-position-top: -7.5rem,
+  arrow-position-right: 90%,
+  arrow-position-right-lg: 97%,
+  arrow-position-right-md: 95%,
+  arrow-position-left: 76%,
+  arrow-position-left-lg: 93%,
+  arrow-position-left-md: 87%,
+  slide-partial-rendering-padding-md: 0 58% 0 0,
+  slide-partial-rendering-margin-lg: -3%,
+  slide-partial-rendering-margin-md: -34%,
+  card-border-radius: 0.8rem,
+  cardSlide-max-width: 42.4rem,
+  cardSlide-max-height: 42.4rem,
+  arrow-display: block !important,
+  overlay-gradient: linear-gradient(0deg, rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.2) 100%),
+  categoryTag-padding: 0.4rem 0.8rem,
+  categoryTag-min-width: 8.6rem,
+  overlay-padding: 3.2rem,
+  arrow-size: 3.2rem,
+  container-tray-padding: 1.5rem,
+  clipPath-left: inset(-100vw -100vw -100vw 0),
+) !default;
+
+// **********************
+// Feature Vertical Video
+// **********************
+$gpn-theme-feature-vertical-video: (
+  mobile-max-width: 30.8rem,
+  mobile-background-aspect-ratio: list.slash(1, 2),
+  video-border-radius: 39px,
+) !default;
+
+// =====================
+// Product Card Selector
+// =====================
+$gpn-theme-selector-bundle-card: (
+  product-image-height: auto,
+  border-radius: $gpn-theme-component-radius,
+  card-title-align: center,
+  card-subtitle-align: center,
+  card-background-color: $gpn-theme-white,
+  card-title-group-alignment: center,
+  product-details-align: center,
+  image-wrapper-text-align: center,
+  cta-box-background: $gpn-theme-white,
+) !default;
+
+// ************
+// Modal
+// ************
+$gpn-theme-modal: (
+  modal-dialog-maxWidth: 1440px,
+  modal-header-height: px-to-rem(60),
+  close-btn-position: (
+    top: px-to-rem(25),
+    right: px-to-rem(25),
+  ),
+  close-btn-size: (
+    width: px-to-rem(26),
+    height: px-to-rem(27),
+  ),
+  close-btn-icon: (
+    lightMode: $gpn-theme-icon-close-base,
+    darkMode: $gpn-theme-icon-close-white,
+  ),
+  modal-body-height: (
+    desktop: 80vh,
+    tablet: 100vh,
+  ),
+  spinner-box-height: 80vh,
+  spinner-border-color: (
+    lightMode: $gpn-theme-base,
+    darkMode: $gpn-theme-white,
+  ),
+  split-base-white-theme-modal-background:
+    linear-gradient(to right, $gpn-theme-base 40%, $gpn-theme-white 40%),
+  split-base-white-theme-background-mobile: $gpn-theme-base,
+  split-base-white-theme-background-desktop: $gpn-theme-neutral-500,
+  modal-background-mask-color-mobile: $gpn-theme-white,
+  modal-background-mask-color-desktop: $gpn-theme-neutral-500,
+);
+
+$gpn-theme-lottie-animation: (
+  width: 100%,
+  height: 100%,
+) !default;
+
+$gpn-theme-plan-selector-card: (
+  background-color-wrapper: $gpn-theme-subtle,
+  background-color-on-hover: $gpn-theme-base,
+  background-color: $gpn-theme-white,
+  color: $gpn-theme-white,
+) !default;
+
+// ************ // Table Offer Matrix // ************
+$gpn-theme-table-matrix: (
+  min-height: 8.8rem,
+  mobile-header-text-color: $gpn-theme-grey-500,
+) !default;
+
+// ===============
+// Chatbot
+// ===============
+$gpn-theme-chat-bot: (
+  chatbot-height: px-to-rem(470),
+  chatbot-width: px-to-rem(408),
+  chatbot-height-mobile: px-to-rem(470),
+  chatbot-chat-history-height: 42rem,
+  chatbot-width-mobile: px-to-rem(340),
+  chatbot-bottom-mobile: px-to-rem(32),
+  chatbot-right-mobile: px-to-rem(20),
+  chatbot-bottom: px-to-rem(32),
+  chatbot-right: px-to-rem(32),
+  chatbot-ctr-rotate: px-to-rem(183),
+  chatbot-border-width: px-to-rem(2px),
+  chatbot-navlink-box-shadow: 0 0 1px 2px $gpn-theme-base,
+  chatbot-close-chat-bottom: px-to-rem(-72),
+  chatbot-open-chat-bottom: px-to-rem(105),
+  chatbot-nav-link-backgroundColor: $gpn-theme-base,
+  chatbot-webchat-header-backgroundColor: $gpn-theme-base,
+  chatbot-ac-pushButton-color: $gpn-theme-black,
+  chatbot-closed-chat-height: px-to-rem(56),
+  chatbot-closed-chat-width: px-to-rem(56),
+  chatbot-navlink-chat-height: px-to-rem(56),
+  chatbot-navlink-chat-width: px-to-rem(56),
+  chatbot-open-chat-icon-bgSize: px-to-rem(27) px-to-rem(27),
+  chatbot-close-chat-icon-bgSize: px-to-rem(27) px-to-rem(27),
+  chatbot-navbar-icon-right: px-to-rem(12),
+  chatbot-navbar-icon-top: px-to-rem(20),
+  chatbot-navbar-icon-imag-width: px-to-rem(25),
+  chatbot-navbar-icon-imag-height: px-to-rem(20),
+  chatbot-webchat-margin-bottom: 3.2rem,
+  chatbot-loading-in-progress-width: px-to-rem(50),
+  chatbot-loading-in-progress-height: px-to-rem(50),
+  chatbot-loading-in-progress-top: 50%,
+  chatbot-loading-in-progress-margin: -4rem auto 0,
+  chatbot-webchat-imageAvatar-width: px-to-rem(24),
+  chatbot-webchat-imageAvatar-height: px-to-rem(24),
+  chatbot-webchat-stacked-layout-avatar-gutter-width: px-to-rem(24),
+  chatbot-webchat-stacked-layout-avatar-gutter-bg-width: px-to-rem(24),
+  chatbot-webchat-stacked-layout-avatar-gutter-bg-height: px-to-rem(24),
+  chatbot-webchat-bubble-nub-pad-width: px-to-rem(16),
+  chatbot-webchat-send-box-min-height: 4.7rem,
+  chatbot-openChat-box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.25),
+  chatbot-reply-time-icon-width: px-to-rem(12),
+  chatbot-reply-time-icon-height: px-to-rem(12),
+  chatbot-reply-time-icon-margin-right: px-to-rem(4),
+  chatbot-back-button-padding-left: px-to-rem(20),
+) !default;
+
+// ===============
+// Form Module
+// ===============
+$gpn-theme-forms: (
+  form-validation-color: $gpn-theme-red,
+  form-control-border-color: $gpn-theme-grey-400,
+  form-control-border-color-focus: $gpn-theme-base,
+  dropdown-bg-color: $gpn-theme-white,
+  dropdown-background-posiion: right 1.25rem center / 19px 12px no-repeat,
+  validation-error-form-weight: $gpn-theme-font-weight-regular,
+  validation-error-font-size: 1.4rem,
+  validation-error-line-height: 1.8rem,
+  validation-error-margin-top: 0.3rem,
+  disabled-option-color: $gpn-theme-grey-200,
+  form-group-padding-top-bottom: 1rem,
+  form-group-padding-left-right: 2rem,
+  submit-btn-padding-top-bottom: 2rem,
+  submit-btn-padding-left-right: 4rem,
+  form-group-icon-color: $gpn-theme-grey-600,
+  form-group-icon-color-on-hover: $gpn-theme-white,
+  form-input-box-radius: $gpn-theme-component-radius,
+  form-input-box-height: 4.4rem,
+  checkbox-input-width: 2.4rem,
+  checkbox-input-height: 2.4rem,
+  radio-input-width: 2.4rem,
+  radio-input-height: 2.4rem,
+) !default;
+
+$gpn-theme-location-listing: (
+  list-title-color: $gpn-theme-bright,
+  link-color: $gpn-theme-white,
+  arrow-icon-width: px-to-rem(36),
+  arrow-icon-height: px-to-rem(26),
+);

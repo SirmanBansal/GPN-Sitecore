@@ -1,0 +1,65 @@
+import {
+  ArgTypes,
+  Canvas,
+  Title,
+  Meta,
+  Source,
+  Story,
+  Controls,
+} from "@storybook/blocks";
+import * as CaseStudyHeroStories from "./CaseStudyHero.stories";
+
+<Meta of={CaseStudyHeroStories} />
+<Title>ID51 - Case Study Hero</Title>
+<div
+class="doc-links"
+>
+  <div>
+    [See Demo](?path=/story/components-casestudyhero--default)
+  </div>
+  <div>
+   <p><a href="https://www.figma.com/design/gW1nS52aKSycB2EIEZwV6x/Core-Foundations?node-id=15377-48437&t=QFhCqTzNRIUINi7y-0" target="_blank" rel="noopener noreferrer" class='mid-link'>Figma</a></p>
+  </div>
+  <div>
+  <p><a href="https://buildguide-edge-r.gpn.saas.dataweavers.io/en-us/Case%20Study%20Hero" target="_blank" rel="noopener noreferrer">Build Guide</a></p>
+  </div>
+</div>
+
+<Story of={CaseStudyHeroStories.Default} />
+
+## How to add Case study Hero 
+
+-	Add a new page or open any existing page where you want to add case study hero
+-	When we click on add a new component on page then one modal is opening **Select a Rendering** - 
+    - Select the **Case Study Hero** group.
+    -	Select Case Study Hero component
+    - <img src="/documentation/CaseStudyHero/showgroup.png" />
+-	Create a data source in the data folder or we will select existing one also.
+    - You can refer to this screenshot : 
+    - <img src="/documentation/CaseStudyHero/datasource.png" />
+-	Click on Title / Detail - to update the Text
+-	Click on MainImage / Logo - to update the Image
+- For Editing some fields like font size of text and background color of component then you need to follow below steps - 
+    - Click on the component in experience editor then you show a **Bar**. Like this - <img src="/documentation/CaseStudyHero/bar.png" />
+    - Select **Bucket** icon from bar.
+    - Then modal is open in that we have different sections.
+        - For Background Color we have **Styling** name Section.
+        - For Font Size Change we have **Copy Overrides** name Section.
+- If we want to change background color of component then follow these steps - 
+    - Go to styling.
+    -	Select Background Color Variant as per your choice.
+    - <img src="/documentation/CaseStudyHero/background.png" />
+- If we want to change Title / Detail font sizes - 
+    - Go to Component Copy Overrides Section.
+    - Select as per your requirement we have some options  xxs, xs, sm, md, lg, xl, xxl.
+    - <img src="/documentation/fontsize.png" />
+-	Save and see your page in preview.
+
+## Props
+
+
+<ArgTypes of={CaseStudyHeroStories} />
+
+## Source code
+
+<Source of={CaseStudyHeroStories.Default} />

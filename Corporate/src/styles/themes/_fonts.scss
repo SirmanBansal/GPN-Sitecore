@@ -1,0 +1,258 @@
+// =====
+// Fonts
+// =====
+
+$gpn-theme-font-include-light: true !default;
+$gpn-theme-font-include-regular: true !default;
+$gpn-theme-font-include-medium: true !default;
+$gpn-theme-font-include-black: true !default;
+$gpn-theme-font-include-bold: true !default;
+
+$gpn-theme-font-family-sans-serif: 'GPCommerce', 'Helvetica Neue' !default;
+
+$gpn-theme-font: 'GPCommerce' !default;
+$gpn-theme-font-weight-light: 300 !default;
+$gpn-theme-font-weight-regular: 400 !default;
+$gpn-theme-font-weight-medium: 500 !default;
+$gpn-theme-font-weight-bold: 700 !default;
+$gpn-theme-font-weight-black: 900 !default;
+
+$gpn-theme-headings-space-bottom: 'xs' !default;
+$gpn-theme-paragraphs-space-bottom: 'xs' !default;
+
+// h.xxl
+$gpn-theme-h-xxl-font-size: 64px !default;
+$gpn-theme-h-xxl-font-weight: 700 !default; // Or 300 depending on style
+$gpn-theme-h-xxl-line-height: 72px !default;
+$gpn-theme-h-xxl-pg-spacing: 24px !default;
+$gpn-theme-h-xxl-margin-bottom: 16px !default;
+
+// Headings
+//Using Column gaps as standard for typography and avoid extra margin bottoms
+$gpn-theme-headings-margin-bottom: 0 !default;
+
+$gpn-theme-h-display-font: (
+  weight: $gpn-theme-font-weight-light,
+  desktop-size: 6.4rem,
+  desktop-line-height: 7.2rem,
+  mobile-size: 4.8rem,
+  mobile-line-height: 5.6rem,
+  space-bottom: $gpn-theme-headings-space-bottom,
+) !default;
+
+$gpn-theme-h-xxl-font: (
+  font-size: $gpn-theme-h-xxl-font-size,
+  font-weight: $gpn-theme-h-xxl-font-weight,
+  line-height: $gpn-theme-h-xxl-line-height,
+  pg-spacing: $gpn-theme-h-xxl-pg-spacing,
+  margin-bottom: $gpn-theme-h-xxl-margin-bottom,
+) !default;
+
+$gpn-theme-h-xl-font: (
+  weight: $gpn-theme-font-weight-light,
+  desktop-size: 5.6rem,
+  desktop-line-height: 6.4rem,
+  mobile-size: 4rem,
+  mobile-line-height: 4.8rem,
+  space-bottom: $gpn-theme-headings-space-bottom,
+) !default;
+
+$gpn-theme-h-lg-font: (
+  weight: $gpn-theme-font-weight-bold,
+  desktop-size: 4.8rem,
+  desktop-line-height: 5.6rem,
+  mobile-size: 4rem,
+  mobile-line-height: 4.8rem,
+  space-bottom: $gpn-theme-headings-space-bottom,
+) !default;
+
+$gpn-theme-h-md-font: (
+  weight: $gpn-theme-font-weight-bold,
+  desktop-size: 4rem,
+  desktop-line-height: 4.8rem,
+  mobile-size: 3.2rem,
+  mobile-line-height: 4rem,
+  space-bottom: $gpn-theme-headings-space-bottom,
+) !default;
+
+$gpn-theme-h-sm-font: (
+  weight: $gpn-theme-font-weight-bold,
+  desktop-size: 3.2rem,
+  desktop-line-height: 4rem,
+  mobile-size: 2.8rem,
+  mobile-line-height: 3.2rem,
+  space-bottom: $gpn-theme-headings-space-bottom,
+) !default;
+
+$gpn-theme-h-xs-font: (
+  weight: $gpn-theme-font-weight-bold,
+  desktop-size: 2.4rem,
+  desktop-line-height: 3.2rem,
+  space-bottom: $gpn-theme-headings-space-bottom,
+) !default;
+
+$gpn-theme-h-xxs-font: (
+  weight: $gpn-theme-font-weight-bold,
+  desktop-size: 1.6rem,
+  desktop-line-height: 1.6rem,
+  space-bottom: $gpn-theme-headings-space-bottom,
+) !default;
+$gpn-theme-h-brow-font: (
+  weight: $gpn-theme-font-weight-bold,
+  desktop-size: 1.4rem,
+  desktop-line-height: 1.6rem,
+  space-bottom: $gpn-theme-headings-space-bottom,
+) !default;
+
+// statistic font details
+$gpn-theme-statistic-font: (
+  weight: $gpn-theme-font-weight-light,
+  desktop-size: 8rem,
+  desktop-line-height: 6.4rem,
+  mobile-size: 6.4rem,
+  mobile-line-height: 4.8rem,
+  space-bottom: $gpn-theme-headings-space-bottom,
+) !default;
+
+// Paragraph sizes
+//Using Column gaps as standard for typography and avoid extra margin bottoms
+$gpn-theme-paragraph-margin-bottom: 0 !default;
+
+$gpn-theme-p-font: (
+  weight: $gpn-theme-font-weight-regular,
+  desktop-size: 1.8rem,
+  desktop-line-height: 2.4rem,
+  desktop-link-weight: $gpn-theme-font-weight-medium,
+  space-bottom: $gpn-theme-paragraphs-space-bottom,
+) !default;
+
+$gpn-theme-p-md-font: $gpn-theme-p-font;
+
+$gpn-theme-p-lead-font: (
+  weight: $gpn-theme-font-weight-bold,
+  desktop-size: 1.8rem,
+  desktop-line-height: 2.4rem,
+  desktop-link-weight: $gpn-theme-font-weight-bold,
+  space-bottom: $gpn-theme-paragraphs-space-bottom,
+) !default;
+
+$gpn-theme-p-xl-font: (
+  desktop-size: 4rem,
+  desktop-line-height: 4.8rem,
+  mobile-size: 3.2rem,
+  mobile-line-height: 1.25,
+  desktop-link-weight: $gpn-theme-font-weight-medium,
+  space-bottom: $gpn-theme-paragraphs-space-bottom,
+) !default;
+
+$gpn-theme-p-lg-font: (
+  desktop-size: 2.4rem,
+  desktop-line-height: 3.2rem,
+  desktop-link-weight: $gpn-theme-font-weight-medium,
+  space-bottom: $gpn-theme-paragraphs-space-bottom,
+) !default;
+
+$gpn-theme-p-sm-font: (
+  weight: $gpn-theme-font-weight-regular,
+  desktop-size: 1.6rem,
+  desktop-line-height: 2.4rem,
+  desktop-link-weight: $gpn-theme-font-weight-medium,
+  space-bottom: $gpn-theme-paragraphs-space-bottom,
+) !default;
+
+$gpn-theme-p-xs-font: (
+  desktop-size: 1.4rem,
+  desktop-line-height: 2rem,
+  desktop-link-weight: $gpn-theme-font-weight-medium,
+  space-bottom: $gpn-theme-paragraphs-space-bottom,
+) !default;
+
+$gpn-theme-p-xxs-font: (
+  desktop-size: 1.2rem,
+  desktop-line-height: 1.6rem,
+  desktop-link-weight: $gpn-theme-font-weight-medium,
+  space-bottom: $gpn-theme-paragraphs-space-bottom,
+) !default;
+
+$gpn-theme-p-brow-font: (
+  weight: $gpn-theme-font-weight-bold,
+  desktop-size: 1.4rem,
+  desktop-line-height: 1.6rem,
+  desktop-link-weight: $gpn-theme-font-weight-bold,
+  space-bottom: $gpn-theme-paragraphs-space-bottom,
+) !default;
+
+$gpn-theme-label-xxl-font: (
+  weight: $gpn-theme-font-weight-light,
+  desktop-size: 8rem,
+  desktop-line-height: 6.4rem,
+  mobile-size: 6.4rem,
+  mobile-line-height: 5.6rem,
+) !default;
+
+$gpn-theme-label-xl-font: (
+  weight: $gpn-theme-font-weight-light,
+  desktop-size: 6.4rem,
+  desktop-line-height: 4.8rem,
+  mobile-size: 4.8rem,
+  mobile-line-height: 4rem,
+) !default;
+
+$gpn-theme-label-lg-font: (
+  weight: $gpn-theme-font-weight-light,
+  desktop-size: 5.6rem,
+  desktop-line-height: 4rem,
+  mobile-size: 4rem,
+  mobile-line-height: 3.2rem,
+) !default;
+
+$gpn-theme-label-md-font: (
+  weight: $gpn-theme-font-weight-light,
+  desktop-size: 4rem,
+  desktop-line-height: 4.8rem,
+  mobile-size: 3.2rem,
+  mobile-line-height: 4rem,
+) !default;
+
+$gpn-theme-label-sm-font: (
+  weight: $gpn-theme-font-weight-regular,
+  desktop-size: 2.4rem,
+  desktop-line-height: 3.2rem,
+) !default;
+
+$gpn-theme-label-brow-rg-font: (
+  weight: $gpn-theme-font-weight-light,
+  desktop-size: 3.2rem,
+  desktop-line-height: 4rem,
+  mobile-size: 2.8rem,
+  mobile-line-height: 3.2rem,
+) !default;
+
+$gpn-theme-label-xxs-font: (
+  weight: $gpn-theme-font-weight-regular,
+  desktop-size: 1.4rem,
+  desktop-line-height: 1.6rem,
+) !default;
+
+$gpn-theme-label-xxs-bold-font: (
+  weight: $gpn-theme-font-weight-bold,
+  desktop-size: 1.4rem,
+  desktop-line-height: 1.6rem,
+) !default;
+
+$gpn-theme-label-xs-font: (
+  weight: $gpn-theme-font-weight-regular,
+  desktop-size: 1.6rem,
+  desktop-line-height: 2.4rem,
+) !default;
+
+$gpn-theme-label-xs-bold-font: (
+  weight: $gpn-theme-font-weight-bold,
+  desktop-size: 1.6rem,
+  desktop-line-height: 2.4rem,
+) !default;
+
+$gpn-theme-p-font-size: map-get($gpn-theme-p-font, 'desktop-size') !default;
+$gpn-theme-p-lg-font-size: map-get($gpn-theme-p-lg-font, 'desktop-size') !default;
+$gpn-theme-p-sm-font-size: map-get($gpn-theme-p-sm-font, 'desktop-size') !default;
+$gpn-theme-p-xs-font-size: map-get($gpn-theme-p-xs-font, 'desktop-size') !default;

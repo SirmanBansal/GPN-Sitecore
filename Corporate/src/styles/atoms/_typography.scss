@@ -1,0 +1,309 @@
+// Headings
+// ========
+%h-lead,
+%h-xxl {
+  @include font-base($gpn-theme-h-display-font);
+}
+%h-xl {
+  @include font-base($gpn-theme-h-xl-font);
+}
+%h-lg {
+  @include font-base($gpn-theme-h-lg-font);
+}
+%h-md {
+  @include font-base($gpn-theme-h-md-font);
+}
+%h-sm {
+  @include font-base($gpn-theme-h-sm-font);
+}
+%h-xs {
+  @include font-base($gpn-theme-h-xs-font);
+}
+%h-xxs,
+%h-footer {
+  @include font-base($gpn-theme-h-xxs-font);
+}
+
+%h-statistic,
+%p-statistic {
+  @include font-base($gpn-theme-statistic-font);
+}
+
+%h-brow {
+  @include font-base($gpn-theme-h-brow-font);
+  text-transform: uppercase;
+}
+
+h1 {
+  @extend %h-xl;
+}
+h2 {
+  @extend %h-lg;
+}
+h3 {
+  @extend %h-md;
+}
+h4 {
+  @extend %h-sm;
+}
+h5 {
+  @extend %h-xs;
+}
+h6 {
+  @extend %h-xxs;
+}
+
+.h-lead,
+.h-xxl {
+  @include font-base($gpn-theme-h-display-font, true);
+}
+.h-xl {
+  @include font-base($gpn-theme-h-xl-font, true);
+}
+.h-lg {
+  @include font-base($gpn-theme-h-lg-font, true);
+}
+.h-md {
+  @include font-base($gpn-theme-h-md-font, true);
+}
+.h-sm {
+  @include font-base($gpn-theme-h-sm-font, true);
+}
+.h-xs {
+  @include font-base($gpn-theme-h-xs-font, true);
+}
+.h-xxs {
+  @include font-base($gpn-theme-h-xxs-font, true);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  // unfortunately we cannot just extend the %h-... classes because
+  // we need to override due to css specificity rules
+  &.display,
+  &.lead,
+  &.xxl {
+    @include font-base($gpn-theme-h-display-font, true);
+  }
+  &.xl {
+    @include font-base($gpn-theme-h-xl-font, true);
+  }
+  &.lg {
+    @include font-base($gpn-theme-h-lg-font, true);
+  }
+  &.md {
+    @include font-base($gpn-theme-h-md-font, true);
+  }
+  &.sm {
+    @include font-base($gpn-theme-h-sm-font, true);
+  }
+  &.xs {
+    @include font-base($gpn-theme-h-xs-font, true);
+  }
+  &.xxs,
+  &.footer {
+    @include font-base($gpn-theme-h-xxs-font, true);
+  }
+
+  &.brow {
+    @include font-base($gpn-theme-h-brow-font, true);
+    text-transform: uppercase;
+  }
+
+  &.uppercase {
+    text-transform: uppercase;
+  }
+
+  a:not(.btn):not(.link-glow) {
+    @include link;
+  }
+}
+
+// Paragraphs
+// ==========
+%p-lead,
+%p-xxl {
+  @include font-base($gpn-theme-p-lead-font);
+}
+%p-xl {
+  @include font-base($gpn-theme-p-xl-font);
+}
+%p-lg {
+  @include font-base($gpn-theme-p-lg-font);
+}
+%p-md {
+  @include font-base($gpn-theme-p-md-font);
+}
+%p-sm {
+  @include font-base($gpn-theme-p-sm-font);
+}
+%p-xs {
+  @include font-base($gpn-theme-p-xs-font);
+}
+%p-xxs {
+  @include font-base($gpn-theme-p-xxs-font);
+}
+%p-brow {
+  @include font-base($gpn-theme-p-brow-font);
+  text-transform: uppercase;
+}
+%label-xxl,
+%label-stat-xxl {
+  @include font-base($gpn-theme-label-xxl-font);
+}
+%label-xl,
+%label-stat-xl {
+  @include font-base($gpn-theme-label-xl-font);
+}
+%label-lg,
+%label-stat-lg {
+  @include font-base($gpn-theme-label-lg-font);
+}
+%label-md {
+  @include font-base($gpn-theme-label-md-font);
+}
+%label-sm {
+  @include font-base($gpn-theme-label-sm-font);
+}
+%label-brow-rg {
+  @include font-base($gpn-theme-label-brow-rg-font);
+}
+%label-xxs,
+%label-info {
+  @include font-base($gpn-theme-label-xxs-font);
+}
+%label-brow-cap {
+  @include font-base($gpn-theme-label-xxs-font);
+  text-transform: uppercase;
+}
+%label-xxs-bold {
+  @include font-base($gpn-theme-label-xxs-bold-font);
+}
+%label-xs,
+%label-footer {
+  @include font-base($gpn-theme-label-xs-font);
+}
+%label-xs-bold,
+%label-footer-bold {
+  @include font-base($gpn-theme-label-xs-bold-font);
+}
+
+p {
+  @include font-base($gpn-theme-p-font);
+
+  &.lead,
+  &.xxl {
+    @extend %p-xxl;
+  }
+  &.xl {
+    @extend %p-xl;
+  }
+  &.lg {
+    @extend %p-lg;
+  }
+  &.md {
+    @extend %p-md;
+  }
+  &.sm {
+    @extend %p-sm;
+  }
+  &.xs {
+    @extend %p-xs;
+  }
+  &.xxs {
+    @extend %p-xxs;
+  }
+  &.brow {
+    @extend %p-brow;
+  }
+
+  &.uppercase {
+    text-transform: uppercase;
+  }
+
+  a:not(.btn):not(.link-glow) {
+    @include link;
+  }
+}
+
+.p-lead,
+.p-xxl {
+  @include font-base($gpn-theme-p-lead-font, true);
+}
+.p-xl {
+  @include font-base($gpn-theme-p-xl-font, true);
+}
+.p-lg {
+  @include font-base($gpn-theme-p-lg-font, true);
+}
+.p-md {
+  @include font-base($gpn-theme-p-md-font, true);
+}
+.p-sm {
+  @include font-base($gpn-theme-p-sm-font, true);
+}
+.p-xs {
+  @include font-base($gpn-theme-p-xs-font, true);
+}
+.p-xxs {
+  @include font-base($gpn-theme-p-xxs-font, true);
+}
+
+@each $theme, $details in $gpn-theme-colour-themes {
+  .bg-#{$theme} {
+    $linkColour: map-get($details, 'link');
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6,
+    p {
+      a:not(.btn):not(.link-glow) {
+        @include link($linkColour);
+      }
+    }
+
+    a:not(.btn):not(.link-glow):not(.location-list *) {
+      @include link($linkColour);
+    }
+
+    // this is to cater when a theme is inside another theme
+    @each $innerTheme, $innerDetails in $gpn-theme-colour-themes {
+      @if ($innerTheme != $theme) {
+        .bg-#{$innerTheme} {
+          $linkColour: map-get($innerDetails, 'link');
+
+          h1,
+          h2,
+          h3,
+          h4,
+          h5,
+          h6,
+          p {
+            a:not(.btn):not(.link-glow) {
+              @include link($linkColour);
+            }
+          }
+        }
+      }
+
+      .bg-#{$innerTheme} {
+        $linkColour: map-get($innerDetails, 'link');
+        a:not(.btn):not(.link-glow):not(.location-list *) {
+          @include link($linkColour);
+        }
+      }
+    }
+  }
+}
+
+strong,
+b {
+  font-weight: $gpn-theme-font-weight-bold;
+}

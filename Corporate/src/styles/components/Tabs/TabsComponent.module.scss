@@ -1,0 +1,241 @@
+.tab-component {
+  @include gpn-spacing([ 'padding-top', 'padding-bottom'], 'xxl');
+  text-align: center;
+
+  @each $theme, $details in $gpn-theme-colour-themes {
+    &.bg-#{$theme} {
+      .accordion-header {
+        .accordion-header-title {
+          color: get-theme-colour-for($theme, $details);
+        }
+      }
+    }
+  }
+
+  .header-section {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    @include gpn-spacing([ 'gap'], 'xs');
+
+    .tabs-title {
+      @extend %h-lg;
+    }
+    .details {
+      @extend %p-md;
+      @include gpn-spacing('margin-bottom', 'md');
+    }
+  }
+
+  .tabs-row-variant {
+    &.pill-heading {
+      display: flex;
+      border: 1px solid map-get($gpn-theme-tabs, 'pill-heading-row-border-color');
+      border-radius: map-get($gpn-theme-tabs, 'tab-item-variant-border-radius');
+      @include gpn-spacing([ 'padding-left', 'padding-right'], 'xs');
+      padding-block: map-get($gpn-theme-tabs, 'tab-row-variant-padding-block');
+      background-color: map-get($gpn-theme-tabs, 'pill-heading-row-bg-color');
+
+      @include media-breakpoint-down(lg) {
+        display: none;
+      }
+
+      .tab-item-variant {
+        @include gpn-spacing([ 'padding-left', 'padding-right'], 'xxs');
+        @include gpn-spacing([ 'padding-top', 'padding-bottom'], 'xs');
+        cursor: pointer;
+        text-align: center;
+        flex: 1;
+        overflow: hidden;
+        @extend %p-sm;
+        border-radius: map-get($gpn-theme-tabs, 'tab-item-variant-border-radius');
+        &:hover {
+          font-weight: map-get($gpn-theme-tabs, 'pill-heading-font-weight-hover');
+        }
+        &.active {
+          color: map-get($gpn-theme-tabs, 'pill-heading-active-color');
+          background-color: map-get($gpn-theme-tabs, 'pill-heading-active-bg-color');
+          font-weight: map-get($gpn-theme-tabs, 'pill-heading-font-weight-active');
+        }
+      }
+    }
+    &.bar-slider {
+      display: flex;
+      justify-content: left;
+      overflow: hidden;
+
+      @include media-breakpoint-down(lg) {
+        display: none;
+      }
+
+      .tab-item-variant {
+        width: 100%;
+        padding-bottom: map-get($gpn-theme-tabs, 'tab-item-variant-bar-slider-padding-bottom');
+        text-align: center;
+        @extend %p-sm;
+        cursor: pointer;
+        border-bottom: map-get($gpn-theme-tabs, 'tab-item-border-bottom');
+
+        &.active {
+          font-weight: map-get($gpn-theme-tabs, 'bar-slider-font-weight-active');
+          border-bottom: map-get($gpn-theme-tabs, 'tab-item-border-bottom-active');
+          .tab-item {
+            color: map-get($gpn-theme-tabs, 'tab-item-color');
+          }
+        }
+      }
+    }
+  }
+
+  .tabs-accordion {
+    display: none;
+    @include media-breakpoint-down(lg) {
+      display: block;
+    }
+    .accordion-item {
+      @include gpn-spacing('margin-bottom', 'md');
+
+      .accordion-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        @extend %p-sm;
+        padding: gpn-spacing-size('sm', 'xxs');
+
+        &.active {
+          .accordion-header-title {
+            font-weight: map-get($gpn-theme-tabs, 'accordion-header-title-active');
+          }
+        }
+
+        .icon {
+          &::before {
+            content: '';
+            display: flex;
+            height: map-get($gpn-theme-tabs, 'icon-height-plus');
+            width: map-get($gpn-theme-tabs, 'icon-width');
+            background-repeat: no-repeat;
+            background-size: contain;
+            background-image: map-get($gpn-theme-tabs, 'accordion-icon');
+            transition: map-get($gpn-theme-tabs, 'icon-transition');
+          }
+        }
+
+        &.active {
+          .icon {
+            &::before {
+              height: map-get($gpn-theme-tabs, 'icon-height-minus');
+              width: map-get($gpn-theme-tabs, 'icon-width');
+              background-image: map-get($gpn-theme-tabs, 'accordion-icon-active');
+            }
+          }
+        }
+      }
+
+      .accordion-content {
+        @include gpn-spacing('padding-top', 'md');
+      }
+    }
+  }
+
+  .tabs-content {
+    @include media-breakpoint-down(lg) {
+      display: none;
+    }
+
+    .tab-content-item {
+      display: flex;
+      @include gpn-spacing('padding-top', 'md');
+      &.hide {
+        display: none;
+      }
+    }
+  }
+  .tab-placeholder-content {
+    @include media-breakpoint-down(lg) {
+      display: none;
+    }
+
+    .tab-placeholder-content-item {
+      &.hide {
+        display: none;
+      }
+    }
+  }
+  &.bg-base {
+    .tabs-row-variant {
+      &.pill-heading {
+        background-color: transparent;
+        .tab-item-variant {
+          background-color: transparent;
+          &.active {
+            background-color: $gpn-theme-dark;
+          }
+        }
+      }
+      &.bar-slider {
+        .tab-item-variant {
+          border-bottom: map-get($gpn-theme-tabs, 'tab-item-border-bottom-base');
+          &.active {
+            border-bottom: map-get($gpn-theme-tabs, 'tabs-item-border-bottom-base-active');
+            .tab-item {
+              color: map-get($gpn-theme-tabs, 'bg-base-tab-item-color');
+            }
+          }
+        }
+      }
+    }
+    .tabs-accordion {
+      .accordion-item {
+        .accordion-header {
+          .icon {
+            &::before {
+              content: '';
+              display: flex;
+              background-image: map-get($gpn-theme-tabs, 'accordion-icon-bg-base');
+            }
+          }
+          &.active {
+            .icon {
+              &::before {
+                background-image: map-get($gpn-theme-tabs, 'accordion-icon-bg-base-active');
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+  &.bg-dark,
+  &.bg-black {
+    .tabs-row-variant {
+      &.pill-heading {
+        background-color: transparent;
+        .tab-item-variant {
+          background-color: transparent;
+          &.active {
+            background-color: $gpn-theme-base;
+          }
+        }
+      }
+    }
+    .tabs-accordion {
+      .accordion-item {
+        .accordion-header {
+          .icon {
+            &::before {
+              background-image: map-get($gpn-theme-tabs, 'accordion-icon-bg-dark');
+            }
+          }
+          &.active {
+            .icon {
+              &::before {
+                background-image: map-get($gpn-theme-tabs, 'accordion-icon-bg-dark-active');
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

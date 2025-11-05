@@ -1,0 +1,93 @@
+.image-parallax-text-block {
+  .parallax-image {
+    position: relative;
+    @include gpn-spacing([ 'margin-top', 'margin-bottom'], 'lg');
+
+    .content-wrapper {
+      flex-direction: column;
+      @include media-breakpoint-up(md) {
+        flex-direction: row;
+      }
+    }
+
+    .content-image {
+      @include make-col(12);
+      @include media-breakpoint-up(md) {
+        @include make-col(8);
+      }
+      @include media-breakpoint-up(lg) {
+        @include make-col(10);
+      }
+    }
+    .content-section {
+      @include make-col(12);
+      @include media-breakpoint-up(md) {
+        @include make-col(8);
+      }
+      @include media-breakpoint-up(lg) {
+        @include make-col(5);
+      }
+    }
+
+    .content-wrapper {
+      min-height: map-get($gpn-theme-image-parallax-text-block, 'content-wrapper-min-height');
+
+      .content-image picture * {
+        height: map-get($gpn-theme-image-parallax-text-block, 'content-image-mobile-height');
+        min-height: auto;
+        max-width: map-get($gpn-theme-image-parallax-text-block, 'content-image-max-width');
+        object-fit: cover;
+        object-position: center center;
+
+        @include media-breakpoint-up(md) {
+          min-height: map-get(
+            $gpn-theme-image-parallax-text-block,
+            'content-image-desktop-min-height'
+          );
+        }
+      }
+
+      .content-section {
+        display: flex;
+        flex-direction: column;
+        @include gpn-spacing([ 'gap'], 'sm');
+        position: relative;
+        top: 0;
+        transform: none;
+
+        @include gpn-spacing([ 'padding-top', 'padding-bottom'], 'xxxl');
+        @include gpn-spacing([ 'padding-left', 'padding-right'], 'xl');
+
+        .title {
+          &,
+          * {
+            @extend %h-md;
+          }
+        }
+
+        .tag,
+        .details {
+          &,
+          p {
+            @extend %p-md;
+          }
+        }
+
+        @include media-breakpoint-up(md) {
+          position: absolute;
+          top: 50%;
+          transform: translateY(-50%);
+          transition: all 500ms linear;
+
+          @include parallax-set(
+            $animation-name:
+              map-get($gpn-theme-image-parallax-text-block, 'content-section-animation')
+          );
+          animation-timeline: scroll();
+        }
+      }
+    }
+  }
+
+  @import '../../styles/image/image.scss';
+}

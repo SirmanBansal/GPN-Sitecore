@@ -1,0 +1,66 @@
+import {
+  ArgTypes,
+  Canvas,
+  Title,
+  Meta,
+  Source,
+  Story,
+  Controls,
+} from "@storybook/blocks";
+import * as PageTemplatesStories from "./PageTemplates.stories";
+
+<Meta of={PageTemplatesStories} />
+<Title>ID39 - RTE Sub Layouts</Title>
+<div
+class="doc-links"
+>
+  <div>
+    [See Demo](?path=/story/components-pagetemplates--center)
+  </div>
+  <div>
+   <p><a href="https://www.figma.com/design/gW1nS52aKSycB2EIEZwV6x/Core-Foundations?node-id=6758-50307&t=1MIhJhwKbRpHZcCb-0" target="_blank" rel="noopener noreferrer" class='mid-link'>Figma</a></p>
+  </div>
+  <div>
+  <p><a href="https://buildguide-edge-r.gpn.saas.dataweavers.io/en-us/page-templates" target="_blank" rel="noopener noreferrer">Build Guide</a></p>
+  </div>
+</div>
+
+<Story of={PageTemplatesStories.Center} />
+
+## How to add RTE Sub Layouts
+
+-	Add a new page or open any existing page where you want to add Page Templates.
+-	When we click on add a new component on page then one modal is opening **Select a Rendering** - 
+    - Select the **Page Templates** group.
+    -	Select Page Templates component.
+    - <img src="/documentation/PageTemplate/showgroup.png" /> 
+- For Editing some fields like background color and variant of component then you need to follow below steps - 
+    - Click on the component in experience editor then you show a **Bar**. Like this - <img src="/documentation/PageTemplate/bar.png" />
+    - Select **Bucket** icon from bar.
+    - Then modal is open in that we have different sections.
+        - For Background Color and variants we have **Styling** name Section.
+- If we want to change background color and variant of component then follow these steps - 
+    - Go to styling.
+    - Select Background color variant as per your requirement.    
+    - <img src="/documentation/PageTemplate/background.png" />
+    - Select any Variant from the dropdown list as per your requirement.
+      - <img src="/documentation/PageTemplate/variant.png" /> 
+- When you select variant and save the changes. Then you see some placeholders.
+-	When we click on placeholders and then you see there is one option to add a new component on page click on that then one modal is opening **Select a Rendering** - 
+    - Select the **Page Content** group.
+    -	Select Rich Text component.
+    - <img src="/documentation/PageTemplate/showgroup2.png" /> 
+-	Create a data source in the data folder or we will select existing one also.
+    - You Can refer to this screenshot : 
+    - <img src="/documentation/PageTemplate/datasource.png" />    
+-	Save and see your page in preview.
+
+
+## Props
+
+
+<ArgTypes of={PageTemplatesStories} />
+
+## Source code
+
+<Source of={PageTemplatesStories.Center} />

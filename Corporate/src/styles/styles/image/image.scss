@@ -1,0 +1,12 @@
+.gp-img {
+  object-fit: var(--object-fit) !important;
+  object-position: var(--focus-x-sm, 50%) var(--focus-y-sm, 50%) !important;
+
+  @include media-breakpoint-up(md) {
+    object-position: var(--focus-x-md, 50%) var(--focus-y-md, 50%) !important;
+  }
+
+  @include media-breakpoint-up(lg) {
+    object-position: var(--focus-x-lg, 50%) var(--focus-y-lg, 50%) !important;
+  }
+}

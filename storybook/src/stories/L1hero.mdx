@@ -1,0 +1,86 @@
+import {
+  ArgTypes,
+  Canvas,
+  Title,
+  Meta,
+  Source,
+  Story,
+  Controls,
+} from "@storybook/blocks";
+import * as L1HeroStories from "./L1hero.stories";
+
+<Meta of={L1HeroStories} />
+<Title>ID4 - L1 Hero</Title>
+<div
+class="doc-links"
+>
+  <div>
+    [See Demo](?path=/story/components-l1hero--dynamic-l-1-hero)
+  </div>
+  <div>
+   <p><a href="https://www.figma.com/design/gW1nS52aKSycB2EIEZwV6x/Core-Foundations?node-id=4094-47927&node-type=symbol&t=nTuF4tmFBYbxmrSl-0" target="_blank" rel="noopener noreferrer" class='mid-link'>Figma</a></p>
+  </div>
+  <div>
+  <p><a href="https://buildguide-edge-r.gpn.saas.dataweavers.io/en-US/heroes/l1-hero" target="_blank" rel="noopener noreferrer">Build Guide</a></p>
+  </div>
+</div>
+
+<Story of={L1HeroStories.DynamicL1Hero} />
+
+## How to add L1 Hero
+
+-	Add a new page or open any existing page where you want to add l1 hero component.
+-	When we click on add a new component on page then one modal is opening **Select a Rendering** - 
+    - Select the **Hero** group.
+    - Select **L1 Hero** component
+    - <img src="/documentation/L1Hero/showgroup.png" />
+-	Create a data source in the data folder or we will select existing one also.
+    - You can refer to this screenshot : 
+    - <img src="/documentation/L1Hero/datasource.png" />
+-	Click on Title / Tag / Brow - to update the text
+- Click on CTA to update the cta's value. Please follow these Steps
+    - For edit cta links when we click on cta then some bar will show named as **CTA Links**.
+    - Choose first option to edit the cta links and edit the link properties.<img src="/documentation/ProductCard/ctaee.png" />
+-	Click on main image - to update the image.Please follow this steps (only for Split_50_50 variant) - 
+    - Click on image then you show some bar where some options are present like 
+        - First option is for **Choose a image**
+        - Second option is for **Modify image appearance**
+        - Third option is for **Remove the image**
+        - Select option as per your requirement <img src="/documentation/mainimage.png" />
+    - If you want to update the image , choose first option then modal is open where you will be able to edit image and choose any image as per your choice.<img src="/documentation/chooseimage.png" />
+-	For Re-ordering CTA'S we need to follow these steps - 
+    - Click on any CTA which we need to re order. 
+    - Then one Bar is open named **MOVE CTA ITEM**.
+    - You see two  &#8595; and &#8593; for moving cta up or down. Just select as per your requirement.Please refer this screenshot. <img src="/documentation/L1Hero/movecta.png" />
+- For Editing some fields like font size of text , variant and background color of component then you need to follow below steps - 
+    - Click on the component in experience editor then you show a **Bar**. Like this - <img src="/documentation/L1Hero/bar.png" />
+    - Select **Bucket** icon from bar.
+    - Then modal is open in that we have different sections.
+        - For background color and variants we have **Styling** name section.
+        - For font size change we have **Form Overrides** name section.
+- If we want to change **Background Color** and **Variant** then follow these steps - 
+    - Go to styling.
+    - Select background color as per your choice.
+    - <img src="/documentation/L1Hero/background.png" />
+    - Select any variant as per your requirement.
+    - <img src="/documentation/L1Hero/defvar.png" />
+- If we want to change title / tag font sizes - 
+    - Go to component form overrides section.
+    - Select as per your requirement we have some options  xxs, xs, sm, md, lg, xl, xxl.
+    - <img src="/documentation/fontsize.png" />
+- In this component we have option to add **lottie**.For configuration of lottie follow these steps -
+    - Go to datasource folder which you created or select existing one.
+    - In right section , when you scroll little down there is one section **Content Lottie**.
+    - In that section there is one field **Lottie Json Data**. <img src="/documentation/lottie.png" />
+    - Add your lottie json data in that field.  
+    - Note : Lottie we will add from content editor only not from experience editor.
+-	Save and see your page in preview.
+
+## Props
+
+
+<ArgTypes of={L1HeroStories} />
+
+## Source code
+
+<Source of={L1HeroStories.DynamicL1Hero} />

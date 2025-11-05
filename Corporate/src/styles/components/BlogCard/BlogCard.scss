@@ -1,0 +1,97 @@
+.blog-card {
+  display: flex;
+  flex-direction: column;
+  @include gpn-spacing([ 'gap'], 'sm');
+  color: $gpn-theme-black;
+  text-decoration: none;
+
+  .media-section {
+    overflow: hidden;
+    aspect-ratio: map-get($gpn-theme-blog-card, 'media-section-aspect-ratio');
+    align-items: center;
+    display: flex;
+    height: auto;
+    width: 100%;
+
+    img {
+      width: 100%;
+      height: auto;
+      @include transition(map-get($gpn-theme-blog-cards-carousel, 'media-transition'));
+    }
+
+    &:hover {
+      .image {
+        transform: map-get($gpn-theme-blog-cards-carousel, 'transform-scale');
+      }
+
+      ~ .copy-section .title {
+        color: $gpn-theme-base;
+      }
+    }
+  }
+
+  .copy-section {
+    display: flex;
+    flex-direction: column;
+    @include gpn-spacing([ 'gap'], 'xs');
+
+    .title,
+    .title p {
+      @extend %h-xs;
+      @include transition(map-get($gpn-theme-blog-cards-carousel, 'title-transition'));
+    }
+
+    .details,
+    .details p {
+      @extend %p-sm;
+    }
+
+    .text-breadcrumb {
+      display: flex;
+      align-items: center;
+      gap: gpn-spacing-size('sm', 'xxs');
+      z-index: $gpn-theme-zindex-blog-card-categories;
+
+      .btn-cta-secondary {
+        padding: gpn-spacing-size('sm', 'xxxx') gpn-spacing-size('sm', 'xs');
+      }
+
+      .breadcrumb-text {
+        display: flex;
+        align-items: center;
+
+        .tag {
+          @extend %p-xxs;
+          color: map-get($gpn-theme-blog-cards-carousel, 'category-color');
+          margin: 0;
+
+          &:first-child {
+            margin-right: gpn-spacing-size('sm', 'xxs');
+          }
+
+          &:after {
+            content: '|';
+            margin-left: gpn-spacing-size('sm', 'xxs');
+          }
+
+          &:last-child:after {
+            content: unset;
+            margin: 0;
+          }
+
+          a {
+            color: map-get($gpn-theme-blog-cards-carousel, 'category-color');
+            text-decoration: none;
+
+            &:hover {
+              text-decoration: underline;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  @import '@styles/styles/blog-card/themes';
+  @import '@styles/styles/clickable-cards/styles';
+}
